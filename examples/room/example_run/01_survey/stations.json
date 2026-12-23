@@ -1,0 +1,533 @@
+{
+  "scene": "room",
+  "free_area_h2": 0.3631250000000001,
+  "n_target": 6,
+  "camera_height_h": 0.55,
+  "invalid_thresholds": {
+    "transparent_fraction": 0.5,
+    "median_depth_h": 0.15
+  },
+  "stations": [
+    {
+      "id": "s01",
+      "position": [
+        0.11466823076832355,
+        0.400667899900196,
+        0.55
+      ],
+      "valid": true,
+      "refill": false,
+      "order": 0,
+      "distance_to_previous": 0.0,
+      "transparent_fraction": 0.0028072102864583333,
+      "median_depth_h": 0.6332718729972839,
+      "views": [
+        {
+          "id": "s01_v00",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.42633554339408875
+        },
+        {
+          "id": "s01_v01",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.5618220567703247
+        },
+        {
+          "id": "s01_v02",
+          "transparent_fraction": 0.005667317708333334,
+          "median_depth_h": 0.6824671030044556
+        },
+        {
+          "id": "s01_v03",
+          "transparent_fraction": 0.007083333333333333,
+          "median_depth_h": 0.7589312791824341
+        },
+        {
+          "id": "s01_v04",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.6446540355682373
+        },
+        {
+          "id": "s01_v05",
+          "transparent_fraction": 0.009661458333333333,
+          "median_depth_h": 0.7737751007080078
+        },
+        {
+          "id": "s01_v06",
+          "transparent_fraction": 4.557291666666667e-05,
+          "median_depth_h": 0.9974546432495117
+        },
+        {
+          "id": "s01_v07",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.5938946604728699
+        },
+        {
+          "id": "s01_v08",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.5311204195022583
+        },
+        {
+          "id": "s01_v09",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.6503688097000122
+        },
+        {
+          "id": "s01_v10",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.6391007900238037
+        },
+        {
+          "id": "s01_v11",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.7572925686836243
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "position": [
+        -0.08533176923167574,
+        -0.24933210009980433,
+        0.55
+      ],
+      "valid": true,
+      "refill": false,
+      "order": 2,
+      "distance_to_previous": 1.3777245733454864,
+      "transparent_fraction": 0.010736897786458333,
+      "median_depth_h": 0.7077710628509521,
+      "views": [
+        {
+          "id": "s02_v00",
+          "transparent_fraction": 0.0011263020833333333,
+          "median_depth_h": 0.6900571584701538
+        },
+        {
+          "id": "s02_v01",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.85361248254776
+        },
+        {
+          "id": "s02_v02",
+          "transparent_fraction": 0.037789713541666665,
+          "median_depth_h": 1.1092009544372559
+        },
+        {
+          "id": "s02_v03",
+          "transparent_fraction": 0.016223958333333333,
+          "median_depth_h": 0.563467800617218
+        },
+        {
+          "id": "s02_v04",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.42782846093177795
+        },
+        {
+          "id": "s02_v05",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.5560271739959717
+        },
+        {
+          "id": "s02_v06",
+          "transparent_fraction": 0.010198567708333333,
+          "median_depth_h": 0.816249430179596
+        },
+        {
+          "id": "s02_v07",
+          "transparent_fraction": 0.020556640625,
+          "median_depth_h": 0.8235024213790894
+        },
+        {
+          "id": "s02_v08",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.6459300518035889
+        },
+        {
+          "id": "s02_v09",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.78145432472229
+        },
+        {
+          "id": "s02_v10",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.5005593299865723
+        },
+        {
+          "id": "s02_v11",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.6625973582267761
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "position": [
+        0.3396682307683214,
+        0.0006678999001956676,
+        0.55
+      ],
+      "valid": true,
+      "refill": false,
+      "order": 3,
+      "distance_to_previous": 0.49307707308289805,
+      "transparent_fraction": 0.008130696614583334,
+      "median_depth_h": 0.728335976600647,
+      "views": [
+        {
+          "id": "s03_v00",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.26929163932800293
+        },
+        {
+          "id": "s03_v01",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.16560275852680206
+        },
+        {
+          "id": "s03_v02",
+          "transparent_fraction": 0.017503255208333332,
+          "median_depth_h": 0.89180988073349
+        },
+        {
+          "id": "s03_v03",
+          "transparent_fraction": 0.022711588541666668,
+          "median_depth_h": 0.988507091999054
+        },
+        {
+          "id": "s03_v04",
+          "transparent_fraction": 0.016829427083333334,
+          "median_depth_h": 0.8560231924057007
+        },
+        {
+          "id": "s03_v05",
+          "transparent_fraction": 0.008001302083333333,
+          "median_depth_h": 0.9758467674255371
+        },
+        {
+          "id": "s03_v06",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.9079231023788452
+        },
+        {
+          "id": "s03_v07",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.3089054226875305
+        },
+        {
+          "id": "s03_v08",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.32030290365219116
+        },
+        {
+          "id": "s03_v09",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.7158575057983398
+        },
+        {
+          "id": "s03_v10",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.79246586561203
+        },
+        {
+          "id": "s03_v11",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.6446985602378845
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "position": [
+        -0.010331769231676446,
+        0.8256678999001958,
+        0.55
+      ],
+      "valid": true,
+      "refill": false,
+      "order": 4,
+      "distance_to_previous": 0.8961724164467454,
+      "transparent_fraction": 0.004965413411458334,
+      "median_depth_h": 0.5365033745765686,
+      "views": [
+        {
+          "id": "s04_v00",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.5103321075439453
+        },
+        {
+          "id": "s04_v01",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.35284191370010376
+        },
+        {
+          "id": "s04_v02",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.39721763134002686
+        },
+        {
+          "id": "s04_v03",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.49081653356552124
+        },
+        {
+          "id": "s04_v04",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.49585890769958496
+        },
+        {
+          "id": "s04_v05",
+          "transparent_fraction": 0.017076822916666668,
+          "median_depth_h": 0.6786266565322876
+        },
+        {
+          "id": "s04_v06",
+          "transparent_fraction": 0.022275390625,
+          "median_depth_h": 1.000518560409546
+        },
+        {
+          "id": "s04_v07",
+          "transparent_fraction": 0.00037109375,
+          "median_depth_h": 0.6787527799606323
+        },
+        {
+          "id": "s04_v08",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.4621385931968689
+        },
+        {
+          "id": "s04_v09",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.36338329315185547
+        },
+        {
+          "id": "s04_v10",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.5011908411979675
+        },
+        {
+          "id": "s04_v11",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.736419677734375
+        }
+      ]
+    },
+    {
+      "id": "s05",
+      "position": [
+        0.36466823076832355,
+        0.6756678999001955,
+        0.55
+      ],
+      "valid": true,
+      "refill": false,
+      "order": 5,
+      "distance_to_previous": 0.40388736053508795,
+      "transparent_fraction": 0.0048388671875,
+      "median_depth_h": 0.34396880865097046,
+      "views": [
+        {
+          "id": "s05_v00",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.24878469109535217
+        },
+        {
+          "id": "s05_v01",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.24116189777851105
+        },
+        {
+          "id": "s05_v02",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.2550911009311676
+        },
+        {
+          "id": "s05_v03",
+          "transparent_fraction": 6.8359375e-05,
+          "median_depth_h": 0.6866753697395325
+        },
+        {
+          "id": "s05_v04",
+          "transparent_fraction": 0.0014583333333333334,
+          "median_depth_h": 0.8576412200927734
+        },
+        {
+          "id": "s05_v05",
+          "transparent_fraction": 0.032184244791666664,
+          "median_depth_h": 0.9941152334213257
+        },
+        {
+          "id": "s05_v06",
+          "transparent_fraction": 0.005,
+          "median_depth_h": 0.8090012073516846
+        },
+        {
+          "id": "s05_v07",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.24590124189853668
+        },
+        {
+          "id": "s05_v08",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.25677651166915894
+        },
+        {
+          "id": "s05_v09",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.2980349659919739
+        },
+        {
+          "id": "s05_v10",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.7224445343017578
+        },
+        {
+          "id": "s05_v11",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.6485284566879272
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "position": [
+        -0.010331769231676446,
+        0.07566789990019585,
+        0.55
+      ],
+      "valid": true,
+      "refill": true,
+      "order": 6,
+      "distance_to_previous": 0.707548584904245,
+      "transparent_fraction": 0.00709716796875,
+      "median_depth_h": 0.6900624632835388,
+      "views": [
+        {
+          "id": "s06_v00",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.5509117841720581
+        },
+        {
+          "id": "s06_v01",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.7267528772354126
+        },
+        {
+          "id": "s06_v02",
+          "transparent_fraction": 0.033434244791666665,
+          "median_depth_h": 0.9086145758628845
+        },
+        {
+          "id": "s06_v03",
+          "transparent_fraction": 0.015377604166666666,
+          "median_depth_h": 0.7223062515258789
+        },
+        {
+          "id": "s06_v04",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.5080060958862305
+        },
+        {
+          "id": "s06_v05",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.7062016129493713
+        },
+        {
+          "id": "s06_v06",
+          "transparent_fraction": 0.003167317708333333,
+          "median_depth_h": 1.008998155593872
+        },
+        {
+          "id": "s06_v07",
+          "transparent_fraction": 0.004798177083333333,
+          "median_depth_h": 0.7291830778121948
+        },
+        {
+          "id": "s06_v08",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.5907145738601685
+        },
+        {
+          "id": "s06_v09",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.8200963735580444
+        },
+        {
+          "id": "s06_v10",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.5146518349647522
+        },
+        {
+          "id": "s06_v11",
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.7555190324783325
+        }
+      ]
+    }
+  ],
+  "invalid_attempts": [
+    {
+      "attempt": 2,
+      "order": 1,
+      "position": [
+        -0.36033176923167787,
+        1.1006678999001962,
+        0.55
+      ],
+      "transparent_fraction": 0.0,
+      "median_depth_h": 0.11819551885128021,
+      "valid": false,
+      "reason": "too_close",
+      "views": [
+        {
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.4532206952571869
+        },
+        {
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.4630280137062073
+        },
+        {
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.09756986796855927
+        },
+        {
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.03655923157930374
+        },
+        {
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.11444716155529022
+        },
+        {
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.028087079524993896
+        },
+        {
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.12724879384040833
+        },
+        {
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.8843989372253418
+        },
+        {
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.35212790966033936
+        },
+        {
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.18859755992889404
+        },
+        {
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.03561833128333092
+        },
+        {
+          "transparent_fraction": 0.0,
+          "median_depth_h": 0.08337284624576569
+        }
+      ]
+    }
+  ]
+}

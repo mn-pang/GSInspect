@@ -1,0 +1,1921 @@
+{
+  "station": "s01",
+  "model": "deepseek-flash",
+  "text": "{\n  \"objects\": [\n    {\n      \"view_id\": \"s01_v00\",\n      \"name\": \"blurred foreground artifact\",\n      \"bbox\": [0, 0, 150, 480],\n      \"materials\": [\"other\"],\n      \"kind_hint\": \"region\",\n      \"anomaly\": {\"type\": \"blur\", \"description\": \"large blurred colorful foreground artifact\"},\n      \"confidence\": 0.9\n    },\n    {\n      \"view_id\": \"s01_v00\",\n      \"name\": \"wall\",\n      \"bbox\": [150, 0, 640, 480],\n      \"materials\": [\"textureless\"],\n      \"kind_hint\": \"wall\",\n      \"anomaly\": null,\n      \"confidence\": 0.8\n    },\n    {\n      \"view_id\": \"s01_v00\",\n      \"name\": \"light switch\",\n      \"bbox\": [190, 142, 239, 181],\n      \"materials\": [\"plastic\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.9\n    },\n    {\n      \"view_id\": \"s01_v00\",\n      \"name\": \"white cylinder\",\n      \"bbox\": [405, 235, 456, 480],\n      \"materials\": [\"paper\", \"plastic\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.65\n    },\n    {\n      \"view_id\": \"s01_v00\",\n      \"name\": \"sofa\",\n      \"bbox\": [510, 365, 640, 480],\n      \"materials\": [\"fabric\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.7\n    },\n    {\n      \"view_id\": \"s01_v01\",\n      \"name\": \"piano\",\n      \"bbox\": [0, 290, 90, 480],\n      \"materials\": [\"wood\", \"plastic\", \"metal\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.6\n    },\n    {\n      \"view_id\": \"s01_v01\",\n      \"name\": \"door\",\n      \"bbox\": [70, 68, 335, 480],\n      \"materials\": [\"wood\", \"plastic\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.95\n    },\n    {\n      \"view_id\": \"s01_v01\",\n      \"name\": \"blurred multicolored artifact\",\n      \"bbox\": [310, 0, 505, 480],\n      \"materials\": [\"other\"],\n      \"kind_hint\": \"region\",\n      \"anomaly\": {\"type\": \"blur\", \"description\": \"large blurred multicolored artifact beside door\"},\n      \"confidence\": 0.9\n    },\n    {\n      \"view_id\": \"s01_v01\",\n      \"name\": \"wall\",\n      \"bbox\": [500, 0, 640, 480],\n      \"materials\": [\"textureless\"],\n      \"kind_hint\": \"wall\",\n      \"anomaly\": null,\n      \"confidence\": 0.75\n    },\n    {\n      \"view_id\": \"s01_v01\",\n      \"name\": \"light switch\",\n      \"bbox\": [540, 138, 593, 178],\n      \"materials\": [\"plastic\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.85\n    },\n    {\n      \"view_id\": \"s01_v02\",\n      \"name\": \"window\",\n      \"bbox\": [125, 145, 267, 285],\n      \"materials\": [\"glass\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.9\n    },\n    {\n      \"view_id\": \"s01_v02\",\n      \"name\": \"piano\",\n      \"bbox\": [92, 262, 432, 480],\n      \"materials\": [\"wood\", \"plastic\", \"metal\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.95\n    },\n    {\n      \"view_id\": \"s01_v02\",\n      \"name\": \"sheet music\",\n      \"bbox\": [204, 261, 332, 351],\n      \"materials\": [\"paper\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.9\n    },\n    {\n      \"view_id\": \"s01_v02\",\n      \"name\": \"book stack\",\n      \"bbox\": [112, 285, 190, 321],\n      \"materials\": [\"paper\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.85\n    },\n    {\n      \"view_id\": \"s01_v02\",\n      \"name\": \"book stack\",\n      \"bbox\": [293, 318, 375, 349],\n      \"materials\": [\"paper\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.85\n    },\n    {\n      \"view_id\": \"s01_v02\",\n      \"name\": \"door\",\n      \"bbox\": [430, 48, 640, 480],\n      \"materials\": [\"wood\", \"plastic\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.95\n    },\n    {\n      \"view_id\": \"s01_v02\",\n      \"name\": \"blurred hole above window\",\n      \"bbox\": [40, 0, 280, 155],\n      \"materials\": [\"other\"],\n      \"kind_hint\": \"region\",\n      \"anomaly\": {\"type\": \"hole\", \"description\": \"blurred hole/artifact above window\"},\n      \"confidence\": 0.8\n    },\n    {\n      \"view_id\": \"s01_v03\",\n      \"name\": \"bookshelf\",\n      \"bbox\": [0, 36, 230, 480],\n      \"materials\": [\"wood\", \"paper\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.95\n    },\n    {\n      \"view_id\": \"s01_v03\",\n      \"name\": \"wall\",\n      \"bbox\": [220, 35, 485, 480],\n      \"materials\": [\"textureless\"],\n      \"kind_hint\": \"wall\",\n      \"anomaly\": null,\n      \"confidence\": 0.8\n    },\n    {\n      \"view_id\": \"s01_v03\",\n      \"name\": \"window\",\n      \"bbox\": [480, 133, 615, 285],\n      \"materials\": [\"glass\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.9\n    },\n    {\n      \"view_id\": \"s01_v03\",\n      \"name\": \"piano\",\n      \"bbox\": [442, 272, 640, 480],\n      \"materials\": [\"wood\", \"plastic\", \"metal\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.9\n    },\n    {\n      \"view_id\": \"s01_v03\",\n      \"name\": \"sheet music\",\n      \"bbox\": [546, 265, 640, 384],\n      \"materials\": [\"paper\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.85\n    },\n    {\n      \"view_id\": \"s01_v03\",\n      \"name\": \"book stack\",\n      \"bbox\": [466, 284, 542, 318],\n      \"materials\": [\"paper\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.8\n    },\n    {\n      \"view_id\": \"s01_v03\",\n      \"name\": \"smeared ceiling artifacts\",\n      \"bbox\": [255, 0, 640, 175],\n      \"materials\": [\"other\"],\n      \"kind_hint\": \"region\",\n      \"anomaly\": {\"type\": \"blur\", \"description\": \"smeared dark ceiling artifacts\"},\n      \"confidence\": 0.85\n    },\n    {\n      \"view_id\": \"s01_v04\",\n      \"name\": \"white bookshelf\",\n      \"bbox\": [62, 82, 310, 480],\n      \"materials\": [\"wood\", \"paper\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.9\n    },\n    {\n      \"view_id\": \"s01_v04\",\n      \"name\": \"wooden bookshelf\",\n      \"bbox\": [370, 70, 615, 480],\n      \"materials\": [\"wood\", \"paper\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.95\n    },\n    {\n      \"view_id\": \"s01_v04\",\n      \"name\": \"potted plant\",\n      \"bbox\": [95, 265, 315, 480],\n      \"materials\": [\"other\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.9\n    },\n    {\n      \"view_id\": \"s01_v04\",\n      \"name\": \"picture frame\",\n      \"bbox\": [28, 265, 132, 352],\n      \"materials\": [\"wood\", \"glass\", \"paper\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.85\n    },\n    {\n      \"view_id\": \"s01_v04\",\n      \"name\": \"globe\",\n      \"bbox\": [370, 10, 434, 71],\n      \"materials\": [\"plastic\", \"metal\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.8\n    },\n    {\n      \"view_id\": \"s01_v05\",\n      \"name\": \"curtain\",\n      \"bbox\": [0, 115, 113, 480],\n      \"materials\": [\"fabric\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.9\n    },\n    {\n      \"view_id\": \"s01_v05\",\n      \"name\": \"shelf\",\n      \"bbox\": [156, 126, 245, 262],\n      \"materials\": [\"wood\", \"paper\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.8\n    },\n    {\n      \"view_id\": \"s01_v05\",\n      \"name\": \"television\",\n      \"bbox\": [178, 249, 334, 405],\n      \"materials\": [\"plastic\", \"glass\", \"metal\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.95\n    },\n    {\n      \"view_id\": \"s01_v05\",\n      \"name\": \"speaker\",\n      \"bbox\": [119, 298, 170, 390],\n      \"materials\": [\"plastic\", \"metal\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.85\n    },\n    {\n      \"view_id\": \"s01_v05\",\n      \"name\": \"speaker\",\n      \"bbox\": [340, 349, 452, 480],\n      \"materials\": [\"plastic\", \"metal\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.9\n    },\n    {\n      \"view_id\": \"s01_v05\",\n      \"name\": \"subwoofer\",\n      \"bbox\": [64, 379, 134, 477],\n      \"materials\": [\"plastic\", \"wood\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.8\n    },\n    {\n      \"view_id\": \"s01_v05\",\n      \"name\": \"AV receiver\",\n      \"bbox\": [157, 386, 334, 480],\n      \"materials\": [\"metal\", \"plastic\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.8\n    },\n    {\n      \"view_id\": \"s01_v05\",\n      \"name\": \"white bookshelf\",\n      \"bbox\": [412, 58, 640, 480],\n      \"materials\": [\"wood\", \"paper\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.85\n    },\n    {\n      \"view_id\": \"s01_v05\",\n      \"name\": \"potted plant\",\n      \"bbox\": [399, 274, 640, 480],\n      \"materials\": [\"other\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.9\n    },\n    {\n      \"view_id\": \"s01_v05\",\n      \"name\": \"floral picture\",\n      \"bbox\": [218, 267, 257, 310],\n      \"materials\": [\"paper\", \"wood\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.8\n    },\n    {\n      \"view_id\": \"s01_v05\",\n      \"name\": \"decorative plate\",\n      \"bbox\": [262, 258, 304, 311],\n      \"materials\": [\"wood\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.75\n    },\n    {\n      \"view_id\": \"s01_v05\",\n      \"name\": \"portrait frame\",\n      \"bbox\": [317, 267, 381, 331],\n      \"materials\": [\"wood\", \"glass\", \"paper\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.8\n    },\n    {\n      \"view_id\": \"s01_v05\",\n      \"name\": \"potted flowers\",\n      \"bbox\": [334, 303, 382, 353],\n      \"materials\": [\"other\", \"plastic\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.8\n    },\n    {\n      \"view_id\": \"s01_v05\",\n      \"name\": \"smeared ceiling artifacts\",\n      \"bbox\": [0, 0, 640, 118],\n      \"materials\": [\"other\"],\n      \"kind_hint\": \"region\",\n      \"anomaly\": {\"type\": \"ghosting\", \"description\": \"smeared ceiling and floating artifacts\"},\n      \"confidence\": 0.9\n    },\n    {\n      \"view_id\": \"s01_v06\",\n      \"name\": \"smeared ceiling artifacts\",\n      \"bbox\": [0, 0, 640, 140],\n      \"materials\": [\"other\"],\n      \"kind_hint\": \"region\",\n      \"anomaly\": {\"type\": \"blur\", \"description\": \"large smeared ceiling/floating artifacts\"},\n      \"confidence\": 0.9\n    },\n    {\n      \"view_id\": \"s01_v06\",\n      \"name\": \"curtain\",\n      \"bbox\": [224, 124, 291, 394],\n      \"materials\": [\"fabric\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.9\n    },\n    {\n      \"view_id\": \"s01_v06\",\n      \"name\": \"curtain\",\n      \"bbox\": [383, 119, 455, 383],\n      \"materials\": [\"fabric\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.9\n    },\n    {\n      \"view_id\": \"s01_v06\",\n      \"name\": \"window\",\n      \"bbox\": [281, 125, 381, 276],\n      \"materials\": [\"glass\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.9\n    },\n    {\n      \"view_id\": \"s01_v06\",\n      \"name\": \"sofa\",\n      \"bbox\": [0, 303, 169, 480],\n      \"materials\": [\"fabric\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.9\n    },\n    {\n      \"view_id\": \"s01_v06\",\n      \"name\": \"coffee table\",\n      \"bbox\": [80, 421, 261, 480],\n      \"materials\": [\"wood\", \"metal\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.85\n    },\n    {\n      \"view_id\": \"s01_v06\",\n      \"name\": \"bowl\",\n      \"bbox\": [143, 431, 203, 470],\n      \"materials\": [\"metal\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.85\n    },\n    {\n      \"view_id\": \"s01_v06\",\n      \"name\": \"bottle\",\n      \"bbox\": [214, 388, 246, 480],\n      \"materials\": [\"glass\", \"plastic\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.8\n    },\n    {\n      \"view_id\": \"s01_v06\",\n      \"name\": \"glass\",\n      \"bbox\": [103, 408, 141, 448],\n      \"materials\": [\"glass\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.75\n    },\n    {\n      \"view_id\": \"s01_v06\",\n      \"name\": \"armchair\",\n      \"bbox\": [285, 278, 394, 410],\n      \"materials\": [\"fabric\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.9\n    },\n    {\n      \"view_id\": \"s01_v06\",\n      \"name\": \"stuffed animal\",\n      \"bbox\": [304, 315, 383, 357],\n      \"materials\": [\"fabric\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.85\n    },\n    {\n      \"view_id\": \"s01_v06\",\n      \"name\": \"ottoman\",\n      \"bbox\": [247, 375, 330, 449],\n      \"materials\": [\"fabric\", \"wood\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.85\n    },\n    {\n      \"view_id\": \"s01_v06\",\n      \"name\": \"dark rug\",\n      \"bbox\": [214, 322, 640, 480],\n      \"materials\": [\"fabric\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.9\n    },\n    {\n      \"view_id\": \"s01_v06\",\n      \"name\": \"light rug\",\n      \"bbox\": [256, 354, 412, 480],\n      \"materials\": [\"fabric\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.9\n    },\n    {\n      \"view_id\": \"s01_v06\",\n      \"name\": \"slippers\",\n      \"bbox\": [336, 434, 410, 461],\n      \"materials\": [\"fabric\", \"other\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.85\n    },\n    {\n      \"view_id\": \"s01_v06\",\n      \"name\": \"television\",\n      \"bbox\": [528, 252, 640, 452],\n      \"materials\": [\"plastic\", \"glass\", \"metal\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.9\n    },\n    {\n      \"view_id\": \"s01_v06\",\n      \"name\": \"subwoofer\",\n      \"bbox\": [414, 365, 471, 470],\n      \"materials\": [\"plastic\", \"metal\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.85\n    },\n    {\n      \"view_id\": \"s01_v06\",\n      \"name\": \"speaker\",\n      \"bbox\": [468, 276, 512, 432],\n      \"materials\": [\"plastic\", \"metal\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.8\n    },\n    {\n      \"view_id\": \"s01_v06\",\n      \"name\": \"shelf\",\n      \"bbox\": [507, 110, 625, 276],\n      \"materials\": [\"wood\", \"paper\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.8\n    },\n    {\n      \"view_id\": \"s01_v07\",\n      \"name\": \"wall\",\n      \"bbox\": [0, 0, 545, 480],\n      \"materials\": [\"textureless\"],\n      \"kind_hint\": \"wall\",\n      \"anomaly\": null,\n      \"confidence\": 0.8\n    },\n    {\n      \"view_id\": \"s01_v07\",\n      \"name\": \"white cylinder\",\n      \"bbox\": [34, 231, 123, 480],\n      \"materials\": [\"paper\", \"plastic\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.7\n    },\n    {\n      \"view_id\": \"s01_v07\",\n      \"name\": \"sofa\",\n      \"bbox\": [166, 298, 640, 480],\n      \"materials\": [\"fabric\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.9\n    },\n    {\n      \"view_id\": \"s01_v07\",\n      \"name\": \"patterned cushion\",\n      \"bbox\": [465, 315, 518, 382],\n      \"materials\": [\"fabric\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.8\n    },\n    {\n      \"view_id\": \"s01_v07\",\n      \"name\": \"red pillow\",\n      \"bbox\": [493, 331, 568, 366],\n      \"materials\": [\"fabric\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.8\n    },\n    {\n      \"view_id\": \"s01_v07\",\n      \"name\": \"blanket\",\n      \"bbox\": [342, 388, 458, 480],\n      \"materials\": [\"fabric\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.8\n    },\n    {\n      \"view_id\": \"s01_v07\",\n      \"name\": \"coffee table\",\n      \"bbox\": [375, 398, 640, 480],\n      \"materials\": [\"wood\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.85\n    },\n    {\n      \"view_id\": \"s01_v07\",\n      \"name\": \"bowl\",\n      \"bbox\": [486, 433, 536, 479],\n      \"materials\": [\"metal\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.85\n    },\n    {\n      \"view_id\": \"s01_v07\",\n      \"name\": \"bottle\",\n      \"bbox\": [546, 399, 581, 480],\n      \"materials\": [\"glass\", \"plastic\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.8\n    },\n    {\n      \"view_id\": \"s01_v07\",\n      \"name\": \"curtain\",\n      \"bbox\": [575, 115, 640, 480],\n      \"materials\": [\"fabric\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.85\n    },\n    {\n      \"view_id\": \"s01_v07\",\n      \"name\": \"blurred upper-right artifacts\",\n      \"bbox\": [505, 0, 640, 118],\n      \"materials\": [\"other\"],\n      \"kind_hint\": \"region\",\n      \"anomaly\": {\"type\": \"blur\", \"description\": \"blurred ceiling/curtain artifacts\"},\n      \"confidence\": 0.7\n    },\n    {\n      \"view_id\": \"s01_v08\",\n      \"name\": \"blurred foreground artifact\",\n      \"bbox\": [0, 0, 140, 480],\n      \"materials\": [\"other\"],\n      \"kind_hint\": \"region\",\n      \"anomaly\": {\"type\": \"blur\", \"description\": \"large blurry foreground artifact\"},\n      \"confidence\": 0.9\n    },\n    {\n      \"view_id\": \"s01_v08\",\n      \"name\": \"wall\",\n      \"bbox\": [130, 0, 395, 405],\n      \"materials\": [\"textureless\"],\n      \"kind_hint\": \"wall\",\n      \"anomaly\": null,\n      \"confidence\": 0.8\n    },\n    {\n      \"view_id\": \"s01_v08\",\n      \"name\": \"floor\",\n      \"bbox\": [0, 280, 640, 480],\n      \"materials\": [\"wood\"],\n      \"kind_hint\": \"floor\",\n      \"anomaly\": null,\n      \"confidence\": 0.9\n    },\n    {\n      \"view_id\": \"s01_v08\",\n      \"name\": \"white cylinder\",\n      \"bbox\": [419, 88, 477, 422],\n      \"materials\": [\"paper\", \"plastic\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.75\n    },\n    {\n      \"view_id\": \"s01_v08\",\n      \"name\": \"armchair\",\n      \"bbox\": [470, 98, 640, 480],\n      \"materials\": [\"fabric\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.9\n    },\n    {\n      \"view_id\": \"s01_v08\",\n      \"name\": \"tablet\",\n      \"bbox\": [478, 303, 610, 370],\n      \"materials\": [\"glass\", \"metal\", \"plastic\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.75\n    },\n    {\n      \"view_id\": \"s01_v08\",\n      \"name\": \"black bag\",\n      \"bbox\": [333, 330, 472, 456],\n      \"materials\": [\"fabric\", \"plastic\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.75\n    },\n    {\n      \"view_id\": \"s01_v08\",\n      \"name\": \"cardboard box\",\n      \"bbox\": [430, 315, 492, 375],\n      \"materials\": [\"paper\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.8\n    },\n    {\n      \"view_id\": \"s01_v08\",\n      \"name\": \"box\",\n      \"bbox\": [434, 412, 491, 461],\n      \"materials\": [\"paper\", \"plastic\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.75\n    },\n    {\n      \"view_id\": \"s01_v09\",\n      \"name\": \"piano\",\n      \"bbox\": [86, 0, 437, 341],\n      \"materials\": [\"wood\", \"plastic\", \"metal\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.95\n    },\n    {\n      \"view_id\": \"s01_v09\",\n      \"name\": \"sheet music\",\n      \"bbox\": [190, 0, 334, 126],\n      \"materials\": [\"paper\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.9\n    },\n    {\n      \"view_id\": \"s01_v09\",\n      \"name\": \"left book stack\",\n      \"bbox\": [91, 11, 192, 49],\n      \"materials\": [\"paper\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.85\n    },\n    {\n      \"view_id\": \"s01_v09\",\n      \"name\": \"right book stack\",\n      \"bbox\": [294, 58, 392, 93],\n      \"materials\": [\"paper\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.85\n    },\n    {\n      \"view_id\": \"s01_v09\",\n      \"name\": \"piano bench\",\n      \"bbox\": [34, 189, 213, 360],\n      \"materials\": [\"fabric\", \"wood\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.9\n    },\n    {\n      \"view_id\": \"s01_v09\",\n      \"name\": \"rug\",\n      \"bbox\": [147, 203, 406, 350],\n      \"materials\": [\"fabric\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.85\n    },\n    {\n      \"view_id\": \"s01_v09\",\n      \"name\": \"door\",\n      \"bbox\": [412, 0, 640, 480],\n      \"materials\": [\"wood\", \"plastic\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.95\n    },\n    {\n      \"view_id\": \"s01_v09\",\n      \"name\": \"floor\",\n      \"bbox\": [0, 245, 640, 480],\n      \"materials\": [\"wood\"],\n      \"kind_hint\": \"floor\",\n      \"anomaly\": null,\n      \"confidence\": 0.9\n    },\n    {\n      \"view_id\": \"s01_v10\",\n      \"name\": \"floor\",\n      \"bbox\": [0, 252, 640, 480],\n      \"materials\": [\"wood\"],\n      \"kind_hint\": \"floor\",\n      \"anomaly\": null,\n      \"confidence\": 0.9\n    },\n    {\n      \"view_id\": \"s01_v10\",\n      \"name\": \"potted plant\",\n      \"bbox\": [37, 0, 309, 431],\n      \"materials\": [\"other\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.9\n    },\n    {\n      \"view_id\": \"s01_v10\",\n      \"name\": \"white bookshelf\",\n      \"bbox\": [70, 0, 342, 347],\n      \"materials\": [\"wood\", \"paper\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.8\n    },\n    {\n      \"view_id\": \"s01_v10\",\n      \"name\": \"picture frame\",\n      \"bbox\": [0, 0, 142, 96],\n      \"materials\": [\"wood\", \"glass\", \"paper\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.8\n    },\n    {\n      \"view_id\": \"s01_v10\",\n      \"name\": \"speaker\",\n      \"bbox\": [0, 166, 120, 392],\n      \"materials\": [\"plastic\", \"metal\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.8\n    },\n    {\n      \"view_id\": \"s01_v10\",\n      \"name\": \"wooden bookshelf\",\n      \"bbox\": [370, 0, 624, 351],\n      \"materials\": [\"wood\", \"paper\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.95\n    },\n    {\n      \"view_id\": \"s01_v10\",\n      \"name\": \"guitar\",\n      \"bbox\": [310, 66, 379, 299],\n      \"materials\": [\"wood\", \"metal\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.9\n    },\n    {\n      \"view_id\": \"s01_v10\",\n      \"name\": \"book\",\n      \"bbox\": [386, 253, 432, 300],\n      \"materials\": [\"paper\", \"plastic\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.8\n    },\n    {\n      \"view_id\": \"s01_v11\",\n      \"name\": \"floor\",\n      \"bbox\": [0, 195, 640, 480],\n      \"materials\": [\"wood\"],\n      \"kind_hint\": \"floor\",\n      \"anomaly\": null,\n      \"confidence\": 0.9\n    },\n    {\n      \"view_id\": \"s01_v11\",\n      \"name\": \"sofa\",\n      \"bbox\": [0, 39, 243, 480],\n      \"materials\": [\"fabric\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.9\n    },\n    {\n      \"view_id\": \"s01_v11\",\n      \"name\": \"coffee table\",\n      \"bbox\": [80, 170, 250, 358],\n      \"materials\": [\"wood\", \"metal\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.85\n    },\n    {\n      \"view_id\": \"s01_v11\",\n      \"name\": \"bowl\",\n      \"bbox\": [122, 192, 176, 239],\n      \"materials\": [\"metal\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.85\n    },\n    {\n      \"view_id\": \"s01_v11\",\n      \"name\": \"bottle\",\n      \"bbox\": [202, 155, 234, 255],\n      \"materials\": [\"glass\", \"plastic\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.8\n    },\n    {\n      \"view_id\": \"s01_v11\",\n      \"name\": \"glass\",\n      \"bbox\": [110, 184, 143, 223],\n      \"materials\": [\"glass\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.75\n    },\n    {\n      \"view_id\": \"s01_v11\",\n      \"name\": \"armchair\",\n      \"bbox\": [282, 0, 400, 151],\n      \"materials\": [\"fabric\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.9\n    },\n    {\n      \"view_id\": \"s01_v11\",\n      \"name\": \"stuffed animal\",\n      \"bbox\": [303, 40, 371, 85],\n      \"materials\": [\"fabric\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.85\n    },\n    {\n      \"view_id\": \"s01_v11\",\n      \"name\": \"ottoman\",\n      \"bbox\": [240, 115, 323, 205],\n      \"materials\": [\"fabric\", \"wood\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.85\n    },\n    {\n      \"view_id\": \"s01_v11\",\n      \"name\": \"light rug\",\n      \"bbox\": [252, 246, 422, 367],\n      \"materials\": [\"fabric\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.9\n    },\n    {\n      \"view_id\": \"s01_v11\",\n      \"name\": \"dark rug\",\n      \"bbox\": [214, 315, 640, 480],\n      \"materials\": [\"fabric\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.9\n    },\n    {\n      \"view_id\": \"s01_v11\",\n      \"name\": \"slippers\",\n      \"bbox\": [348, 315, 408, 346],\n      \"materials\": [\"fabric\", \"other\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.85\n    },\n    {\n      \"view_id\": \"s01_v11\",\n      \"name\": \"speaker\",\n      \"bbox\": [414, 105, 481, 243],\n      \"materials\": [\"plastic\", \"metal\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.85\n    },\n    {\n      \"view_id\": \"s01_v11\",\n      \"name\": \"television\",\n      \"bbox\": [528, 34, 640, 323],\n      \"materials\": [\"plastic\", \"glass\", \"metal\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.9\n    },\n    {\n      \"view_id\": \"s01_v11\",\n      \"name\": \"TV stand\",\n      \"bbox\": [521, 269, 640, 393],\n      \"materials\": [\"wood\", \"glass\", \"metal\"],\n      \"kind_hint\": \"object\",\n      \"anomaly\": null,\n      \"confidence\": 0.8\n    }\n  ]\n}",
+  "data": {
+    "objects": [
+      {
+        "view_id": "s01_v00",
+        "name": "blurred foreground artifact",
+        "bbox": [
+          0,
+          0,
+          150,
+          480
+        ],
+        "materials": [
+          "other"
+        ],
+        "kind_hint": "region",
+        "anomaly": {
+          "type": "blur",
+          "description": "large blurred colorful foreground artifact"
+        },
+        "confidence": 0.9
+      },
+      {
+        "view_id": "s01_v00",
+        "name": "wall",
+        "bbox": [
+          150,
+          0,
+          640,
+          480
+        ],
+        "materials": [
+          "textureless"
+        ],
+        "kind_hint": "wall",
+        "anomaly": null,
+        "confidence": 0.8
+      },
+      {
+        "view_id": "s01_v00",
+        "name": "light switch",
+        "bbox": [
+          190,
+          142,
+          239,
+          181
+        ],
+        "materials": [
+          "plastic"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.9
+      },
+      {
+        "view_id": "s01_v00",
+        "name": "white cylinder",
+        "bbox": [
+          405,
+          235,
+          456,
+          480
+        ],
+        "materials": [
+          "paper",
+          "plastic"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.65
+      },
+      {
+        "view_id": "s01_v00",
+        "name": "sofa",
+        "bbox": [
+          510,
+          365,
+          640,
+          480
+        ],
+        "materials": [
+          "fabric"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.7
+      },
+      {
+        "view_id": "s01_v01",
+        "name": "piano",
+        "bbox": [
+          0,
+          290,
+          90,
+          480
+        ],
+        "materials": [
+          "wood",
+          "plastic",
+          "metal"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.6
+      },
+      {
+        "view_id": "s01_v01",
+        "name": "door",
+        "bbox": [
+          70,
+          68,
+          335,
+          480
+        ],
+        "materials": [
+          "wood",
+          "plastic"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.95
+      },
+      {
+        "view_id": "s01_v01",
+        "name": "blurred multicolored artifact",
+        "bbox": [
+          310,
+          0,
+          505,
+          480
+        ],
+        "materials": [
+          "other"
+        ],
+        "kind_hint": "region",
+        "anomaly": {
+          "type": "blur",
+          "description": "large blurred multicolored artifact beside door"
+        },
+        "confidence": 0.9
+      },
+      {
+        "view_id": "s01_v01",
+        "name": "wall",
+        "bbox": [
+          500,
+          0,
+          640,
+          480
+        ],
+        "materials": [
+          "textureless"
+        ],
+        "kind_hint": "wall",
+        "anomaly": null,
+        "confidence": 0.75
+      },
+      {
+        "view_id": "s01_v01",
+        "name": "light switch",
+        "bbox": [
+          540,
+          138,
+          593,
+          178
+        ],
+        "materials": [
+          "plastic"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.85
+      },
+      {
+        "view_id": "s01_v02",
+        "name": "window",
+        "bbox": [
+          125,
+          145,
+          267,
+          285
+        ],
+        "materials": [
+          "glass"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.9
+      },
+      {
+        "view_id": "s01_v02",
+        "name": "piano",
+        "bbox": [
+          92,
+          262,
+          432,
+          480
+        ],
+        "materials": [
+          "wood",
+          "plastic",
+          "metal"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.95
+      },
+      {
+        "view_id": "s01_v02",
+        "name": "sheet music",
+        "bbox": [
+          204,
+          261,
+          332,
+          351
+        ],
+        "materials": [
+          "paper"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.9
+      },
+      {
+        "view_id": "s01_v02",
+        "name": "book stack",
+        "bbox": [
+          112,
+          285,
+          190,
+          321
+        ],
+        "materials": [
+          "paper"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.85
+      },
+      {
+        "view_id": "s01_v02",
+        "name": "book stack",
+        "bbox": [
+          293,
+          318,
+          375,
+          349
+        ],
+        "materials": [
+          "paper"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.85
+      },
+      {
+        "view_id": "s01_v02",
+        "name": "door",
+        "bbox": [
+          430,
+          48,
+          640,
+          480
+        ],
+        "materials": [
+          "wood",
+          "plastic"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.95
+      },
+      {
+        "view_id": "s01_v02",
+        "name": "blurred hole above window",
+        "bbox": [
+          40,
+          0,
+          280,
+          155
+        ],
+        "materials": [
+          "other"
+        ],
+        "kind_hint": "region",
+        "anomaly": {
+          "type": "hole",
+          "description": "blurred hole/artifact above window"
+        },
+        "confidence": 0.8
+      },
+      {
+        "view_id": "s01_v03",
+        "name": "bookshelf",
+        "bbox": [
+          0,
+          36,
+          230,
+          480
+        ],
+        "materials": [
+          "wood",
+          "paper"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.95
+      },
+      {
+        "view_id": "s01_v03",
+        "name": "wall",
+        "bbox": [
+          220,
+          35,
+          485,
+          480
+        ],
+        "materials": [
+          "textureless"
+        ],
+        "kind_hint": "wall",
+        "anomaly": null,
+        "confidence": 0.8
+      },
+      {
+        "view_id": "s01_v03",
+        "name": "window",
+        "bbox": [
+          480,
+          133,
+          615,
+          285
+        ],
+        "materials": [
+          "glass"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.9
+      },
+      {
+        "view_id": "s01_v03",
+        "name": "piano",
+        "bbox": [
+          442,
+          272,
+          640,
+          480
+        ],
+        "materials": [
+          "wood",
+          "plastic",
+          "metal"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.9
+      },
+      {
+        "view_id": "s01_v03",
+        "name": "sheet music",
+        "bbox": [
+          546,
+          265,
+          640,
+          384
+        ],
+        "materials": [
+          "paper"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.85
+      },
+      {
+        "view_id": "s01_v03",
+        "name": "book stack",
+        "bbox": [
+          466,
+          284,
+          542,
+          318
+        ],
+        "materials": [
+          "paper"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.8
+      },
+      {
+        "view_id": "s01_v03",
+        "name": "smeared ceiling artifacts",
+        "bbox": [
+          255,
+          0,
+          640,
+          175
+        ],
+        "materials": [
+          "other"
+        ],
+        "kind_hint": "region",
+        "anomaly": {
+          "type": "blur",
+          "description": "smeared dark ceiling artifacts"
+        },
+        "confidence": 0.85
+      },
+      {
+        "view_id": "s01_v04",
+        "name": "white bookshelf",
+        "bbox": [
+          62,
+          82,
+          310,
+          480
+        ],
+        "materials": [
+          "wood",
+          "paper"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.9
+      },
+      {
+        "view_id": "s01_v04",
+        "name": "wooden bookshelf",
+        "bbox": [
+          370,
+          70,
+          615,
+          480
+        ],
+        "materials": [
+          "wood",
+          "paper"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.95
+      },
+      {
+        "view_id": "s01_v04",
+        "name": "potted plant",
+        "bbox": [
+          95,
+          265,
+          315,
+          480
+        ],
+        "materials": [
+          "other"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.9
+      },
+      {
+        "view_id": "s01_v04",
+        "name": "picture frame",
+        "bbox": [
+          28,
+          265,
+          132,
+          352
+        ],
+        "materials": [
+          "wood",
+          "glass",
+          "paper"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.85
+      },
+      {
+        "view_id": "s01_v04",
+        "name": "globe",
+        "bbox": [
+          370,
+          10,
+          434,
+          71
+        ],
+        "materials": [
+          "plastic",
+          "metal"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.8
+      },
+      {
+        "view_id": "s01_v05",
+        "name": "curtain",
+        "bbox": [
+          0,
+          115,
+          113,
+          480
+        ],
+        "materials": [
+          "fabric"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.9
+      },
+      {
+        "view_id": "s01_v05",
+        "name": "shelf",
+        "bbox": [
+          156,
+          126,
+          245,
+          262
+        ],
+        "materials": [
+          "wood",
+          "paper"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.8
+      },
+      {
+        "view_id": "s01_v05",
+        "name": "television",
+        "bbox": [
+          178,
+          249,
+          334,
+          405
+        ],
+        "materials": [
+          "plastic",
+          "glass",
+          "metal"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.95
+      },
+      {
+        "view_id": "s01_v05",
+        "name": "speaker",
+        "bbox": [
+          119,
+          298,
+          170,
+          390
+        ],
+        "materials": [
+          "plastic",
+          "metal"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.85
+      },
+      {
+        "view_id": "s01_v05",
+        "name": "speaker",
+        "bbox": [
+          340,
+          349,
+          452,
+          480
+        ],
+        "materials": [
+          "plastic",
+          "metal"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.9
+      },
+      {
+        "view_id": "s01_v05",
+        "name": "subwoofer",
+        "bbox": [
+          64,
+          379,
+          134,
+          477
+        ],
+        "materials": [
+          "plastic",
+          "wood"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.8
+      },
+      {
+        "view_id": "s01_v05",
+        "name": "AV receiver",
+        "bbox": [
+          157,
+          386,
+          334,
+          480
+        ],
+        "materials": [
+          "metal",
+          "plastic"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.8
+      },
+      {
+        "view_id": "s01_v05",
+        "name": "white bookshelf",
+        "bbox": [
+          412,
+          58,
+          640,
+          480
+        ],
+        "materials": [
+          "wood",
+          "paper"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.85
+      },
+      {
+        "view_id": "s01_v05",
+        "name": "potted plant",
+        "bbox": [
+          399,
+          274,
+          640,
+          480
+        ],
+        "materials": [
+          "other"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.9
+      },
+      {
+        "view_id": "s01_v05",
+        "name": "floral picture",
+        "bbox": [
+          218,
+          267,
+          257,
+          310
+        ],
+        "materials": [
+          "paper",
+          "wood"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.8
+      },
+      {
+        "view_id": "s01_v05",
+        "name": "decorative plate",
+        "bbox": [
+          262,
+          258,
+          304,
+          311
+        ],
+        "materials": [
+          "wood"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.75
+      },
+      {
+        "view_id": "s01_v05",
+        "name": "portrait frame",
+        "bbox": [
+          317,
+          267,
+          381,
+          331
+        ],
+        "materials": [
+          "wood",
+          "glass",
+          "paper"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.8
+      },
+      {
+        "view_id": "s01_v05",
+        "name": "potted flowers",
+        "bbox": [
+          334,
+          303,
+          382,
+          353
+        ],
+        "materials": [
+          "other",
+          "plastic"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.8
+      },
+      {
+        "view_id": "s01_v05",
+        "name": "smeared ceiling artifacts",
+        "bbox": [
+          0,
+          0,
+          640,
+          118
+        ],
+        "materials": [
+          "other"
+        ],
+        "kind_hint": "region",
+        "anomaly": {
+          "type": "ghosting",
+          "description": "smeared ceiling and floating artifacts"
+        },
+        "confidence": 0.9
+      },
+      {
+        "view_id": "s01_v06",
+        "name": "smeared ceiling artifacts",
+        "bbox": [
+          0,
+          0,
+          640,
+          140
+        ],
+        "materials": [
+          "other"
+        ],
+        "kind_hint": "region",
+        "anomaly": {
+          "type": "blur",
+          "description": "large smeared ceiling/floating artifacts"
+        },
+        "confidence": 0.9
+      },
+      {
+        "view_id": "s01_v06",
+        "name": "curtain",
+        "bbox": [
+          224,
+          124,
+          291,
+          394
+        ],
+        "materials": [
+          "fabric"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.9
+      },
+      {
+        "view_id": "s01_v06",
+        "name": "curtain",
+        "bbox": [
+          383,
+          119,
+          455,
+          383
+        ],
+        "materials": [
+          "fabric"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.9
+      },
+      {
+        "view_id": "s01_v06",
+        "name": "window",
+        "bbox": [
+          281,
+          125,
+          381,
+          276
+        ],
+        "materials": [
+          "glass"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.9
+      },
+      {
+        "view_id": "s01_v06",
+        "name": "sofa",
+        "bbox": [
+          0,
+          303,
+          169,
+          480
+        ],
+        "materials": [
+          "fabric"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.9
+      },
+      {
+        "view_id": "s01_v06",
+        "name": "coffee table",
+        "bbox": [
+          80,
+          421,
+          261,
+          480
+        ],
+        "materials": [
+          "wood",
+          "metal"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.85
+      },
+      {
+        "view_id": "s01_v06",
+        "name": "bowl",
+        "bbox": [
+          143,
+          431,
+          203,
+          470
+        ],
+        "materials": [
+          "metal"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.85
+      },
+      {
+        "view_id": "s01_v06",
+        "name": "bottle",
+        "bbox": [
+          214,
+          388,
+          246,
+          480
+        ],
+        "materials": [
+          "glass",
+          "plastic"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.8
+      },
+      {
+        "view_id": "s01_v06",
+        "name": "glass",
+        "bbox": [
+          103,
+          408,
+          141,
+          448
+        ],
+        "materials": [
+          "glass"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.75
+      },
+      {
+        "view_id": "s01_v06",
+        "name": "armchair",
+        "bbox": [
+          285,
+          278,
+          394,
+          410
+        ],
+        "materials": [
+          "fabric"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.9
+      },
+      {
+        "view_id": "s01_v06",
+        "name": "stuffed animal",
+        "bbox": [
+          304,
+          315,
+          383,
+          357
+        ],
+        "materials": [
+          "fabric"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.85
+      },
+      {
+        "view_id": "s01_v06",
+        "name": "ottoman",
+        "bbox": [
+          247,
+          375,
+          330,
+          449
+        ],
+        "materials": [
+          "fabric",
+          "wood"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.85
+      },
+      {
+        "view_id": "s01_v06",
+        "name": "dark rug",
+        "bbox": [
+          214,
+          322,
+          640,
+          480
+        ],
+        "materials": [
+          "fabric"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.9
+      },
+      {
+        "view_id": "s01_v06",
+        "name": "light rug",
+        "bbox": [
+          256,
+          354,
+          412,
+          480
+        ],
+        "materials": [
+          "fabric"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.9
+      },
+      {
+        "view_id": "s01_v06",
+        "name": "slippers",
+        "bbox": [
+          336,
+          434,
+          410,
+          461
+        ],
+        "materials": [
+          "fabric",
+          "other"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.85
+      },
+      {
+        "view_id": "s01_v06",
+        "name": "television",
+        "bbox": [
+          528,
+          252,
+          640,
+          452
+        ],
+        "materials": [
+          "plastic",
+          "glass",
+          "metal"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.9
+      },
+      {
+        "view_id": "s01_v06",
+        "name": "subwoofer",
+        "bbox": [
+          414,
+          365,
+          471,
+          470
+        ],
+        "materials": [
+          "plastic",
+          "metal"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.85
+      },
+      {
+        "view_id": "s01_v06",
+        "name": "speaker",
+        "bbox": [
+          468,
+          276,
+          512,
+          432
+        ],
+        "materials": [
+          "plastic",
+          "metal"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.8
+      },
+      {
+        "view_id": "s01_v06",
+        "name": "shelf",
+        "bbox": [
+          507,
+          110,
+          625,
+          276
+        ],
+        "materials": [
+          "wood",
+          "paper"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.8
+      },
+      {
+        "view_id": "s01_v07",
+        "name": "wall",
+        "bbox": [
+          0,
+          0,
+          545,
+          480
+        ],
+        "materials": [
+          "textureless"
+        ],
+        "kind_hint": "wall",
+        "anomaly": null,
+        "confidence": 0.8
+      },
+      {
+        "view_id": "s01_v07",
+        "name": "white cylinder",
+        "bbox": [
+          34,
+          231,
+          123,
+          480
+        ],
+        "materials": [
+          "paper",
+          "plastic"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.7
+      },
+      {
+        "view_id": "s01_v07",
+        "name": "sofa",
+        "bbox": [
+          166,
+          298,
+          640,
+          480
+        ],
+        "materials": [
+          "fabric"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.9
+      },
+      {
+        "view_id": "s01_v07",
+        "name": "patterned cushion",
+        "bbox": [
+          465,
+          315,
+          518,
+          382
+        ],
+        "materials": [
+          "fabric"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.8
+      },
+      {
+        "view_id": "s01_v07",
+        "name": "red pillow",
+        "bbox": [
+          493,
+          331,
+          568,
+          366
+        ],
+        "materials": [
+          "fabric"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.8
+      },
+      {
+        "view_id": "s01_v07",
+        "name": "blanket",
+        "bbox": [
+          342,
+          388,
+          458,
+          480
+        ],
+        "materials": [
+          "fabric"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.8
+      },
+      {
+        "view_id": "s01_v07",
+        "name": "coffee table",
+        "bbox": [
+          375,
+          398,
+          640,
+          480
+        ],
+        "materials": [
+          "wood"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.85
+      },
+      {
+        "view_id": "s01_v07",
+        "name": "bowl",
+        "bbox": [
+          486,
+          433,
+          536,
+          479
+        ],
+        "materials": [
+          "metal"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.85
+      },
+      {
+        "view_id": "s01_v07",
+        "name": "bottle",
+        "bbox": [
+          546,
+          399,
+          581,
+          480
+        ],
+        "materials": [
+          "glass",
+          "plastic"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.8
+      },
+      {
+        "view_id": "s01_v07",
+        "name": "curtain",
+        "bbox": [
+          575,
+          115,
+          640,
+          480
+        ],
+        "materials": [
+          "fabric"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.85
+      },
+      {
+        "view_id": "s01_v07",
+        "name": "blurred upper-right artifacts",
+        "bbox": [
+          505,
+          0,
+          640,
+          118
+        ],
+        "materials": [
+          "other"
+        ],
+        "kind_hint": "region",
+        "anomaly": {
+          "type": "blur",
+          "description": "blurred ceiling/curtain artifacts"
+        },
+        "confidence": 0.7
+      },
+      {
+        "view_id": "s01_v08",
+        "name": "blurred foreground artifact",
+        "bbox": [
+          0,
+          0,
+          140,
+          480
+        ],
+        "materials": [
+          "other"
+        ],
+        "kind_hint": "region",
+        "anomaly": {
+          "type": "blur",
+          "description": "large blurry foreground artifact"
+        },
+        "confidence": 0.9
+      },
+      {
+        "view_id": "s01_v08",
+        "name": "wall",
+        "bbox": [
+          130,
+          0,
+          395,
+          405
+        ],
+        "materials": [
+          "textureless"
+        ],
+        "kind_hint": "wall",
+        "anomaly": null,
+        "confidence": 0.8
+      },
+      {
+        "view_id": "s01_v08",
+        "name": "floor",
+        "bbox": [
+          0,
+          280,
+          640,
+          480
+        ],
+        "materials": [
+          "wood"
+        ],
+        "kind_hint": "floor",
+        "anomaly": null,
+        "confidence": 0.9
+      },
+      {
+        "view_id": "s01_v08",
+        "name": "white cylinder",
+        "bbox": [
+          419,
+          88,
+          477,
+          422
+        ],
+        "materials": [
+          "paper",
+          "plastic"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.75
+      },
+      {
+        "view_id": "s01_v08",
+        "name": "armchair",
+        "bbox": [
+          470,
+          98,
+          640,
+          480
+        ],
+        "materials": [
+          "fabric"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.9
+      },
+      {
+        "view_id": "s01_v08",
+        "name": "tablet",
+        "bbox": [
+          478,
+          303,
+          610,
+          370
+        ],
+        "materials": [
+          "glass",
+          "metal",
+          "plastic"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.75
+      },
+      {
+        "view_id": "s01_v08",
+        "name": "black bag",
+        "bbox": [
+          333,
+          330,
+          472,
+          456
+        ],
+        "materials": [
+          "fabric",
+          "plastic"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.75
+      },
+      {
+        "view_id": "s01_v08",
+        "name": "cardboard box",
+        "bbox": [
+          430,
+          315,
+          492,
+          375
+        ],
+        "materials": [
+          "paper"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.8
+      },
+      {
+        "view_id": "s01_v08",
+        "name": "box",
+        "bbox": [
+          434,
+          412,
+          491,
+          461
+        ],
+        "materials": [
+          "paper",
+          "plastic"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.75
+      },
+      {
+        "view_id": "s01_v09",
+        "name": "piano",
+        "bbox": [
+          86,
+          0,
+          437,
+          341
+        ],
+        "materials": [
+          "wood",
+          "plastic",
+          "metal"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.95
+      },
+      {
+        "view_id": "s01_v09",
+        "name": "sheet music",
+        "bbox": [
+          190,
+          0,
+          334,
+          126
+        ],
+        "materials": [
+          "paper"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.9
+      },
+      {
+        "view_id": "s01_v09",
+        "name": "left book stack",
+        "bbox": [
+          91,
+          11,
+          192,
+          49
+        ],
+        "materials": [
+          "paper"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.85
+      },
+      {
+        "view_id": "s01_v09",
+        "name": "right book stack",
+        "bbox": [
+          294,
+          58,
+          392,
+          93
+        ],
+        "materials": [
+          "paper"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.85
+      },
+      {
+        "view_id": "s01_v09",
+        "name": "piano bench",
+        "bbox": [
+          34,
+          189,
+          213,
+          360
+        ],
+        "materials": [
+          "fabric",
+          "wood"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.9
+      },
+      {
+        "view_id": "s01_v09",
+        "name": "rug",
+        "bbox": [
+          147,
+          203,
+          406,
+          350
+        ],
+        "materials": [
+          "fabric"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.85
+      },
+      {
+        "view_id": "s01_v09",
+        "name": "door",
+        "bbox": [
+          412,
+          0,
+          640,
+          480
+        ],
+        "materials": [
+          "wood",
+          "plastic"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.95
+      },
+      {
+        "view_id": "s01_v09",
+        "name": "floor",
+        "bbox": [
+          0,
+          245,
+          640,
+          480
+        ],
+        "materials": [
+          "wood"
+        ],
+        "kind_hint": "floor",
+        "anomaly": null,
+        "confidence": 0.9
+      },
+      {
+        "view_id": "s01_v10",
+        "name": "floor",
+        "bbox": [
+          0,
+          252,
+          640,
+          480
+        ],
+        "materials": [
+          "wood"
+        ],
+        "kind_hint": "floor",
+        "anomaly": null,
+        "confidence": 0.9
+      },
+      {
+        "view_id": "s01_v10",
+        "name": "potted plant",
+        "bbox": [
+          37,
+          0,
+          309,
+          431
+        ],
+        "materials": [
+          "other"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.9
+      },
+      {
+        "view_id": "s01_v10",
+        "name": "white bookshelf",
+        "bbox": [
+          70,
+          0,
+          342,
+          347
+        ],
+        "materials": [
+          "wood",
+          "paper"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.8
+      },
+      {
+        "view_id": "s01_v10",
+        "name": "picture frame",
+        "bbox": [
+          0,
+          0,
+          142,
+          96
+        ],
+        "materials": [
+          "wood",
+          "glass",
+          "paper"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.8
+      },
+      {
+        "view_id": "s01_v10",
+        "name": "speaker",
+        "bbox": [
+          0,
+          166,
+          120,
+          392
+        ],
+        "materials": [
+          "plastic",
+          "metal"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.8
+      },
+      {
+        "view_id": "s01_v10",
+        "name": "wooden bookshelf",
+        "bbox": [
+          370,
+          0,
+          624,
+          351
+        ],
+        "materials": [
+          "wood",
+          "paper"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.95
+      },
+      {
+        "view_id": "s01_v10",
+        "name": "guitar",
+        "bbox": [
+          310,
+          66,
+          379,
+          299
+        ],
+        "materials": [
+          "wood",
+          "metal"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.9
+      },
+      {
+        "view_id": "s01_v10",
+        "name": "book",
+        "bbox": [
+          386,
+          253,
+          432,
+          300
+        ],
+        "materials": [
+          "paper",
+          "plastic"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.8
+      },
+      {
+        "view_id": "s01_v11",
+        "name": "floor",
+        "bbox": [
+          0,
+          195,
+          640,
+          480
+        ],
+        "materials": [
+          "wood"
+        ],
+        "kind_hint": "floor",
+        "anomaly": null,
+        "confidence": 0.9
+      },
+      {
+        "view_id": "s01_v11",
+        "name": "sofa",
+        "bbox": [
+          0,
+          39,
+          243,
+          480
+        ],
+        "materials": [
+          "fabric"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.9
+      },
+      {
+        "view_id": "s01_v11",
+        "name": "coffee table",
+        "bbox": [
+          80,
+          170,
+          250,
+          358
+        ],
+        "materials": [
+          "wood",
+          "metal"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.85
+      },
+      {
+        "view_id": "s01_v11",
+        "name": "bowl",
+        "bbox": [
+          122,
+          192,
+          176,
+          239
+        ],
+        "materials": [
+          "metal"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.85
+      },
+      {
+        "view_id": "s01_v11",
+        "name": "bottle",
+        "bbox": [
+          202,
+          155,
+          234,
+          255
+        ],
+        "materials": [
+          "glass",
+          "plastic"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.8
+      },
+      {
+        "view_id": "s01_v11",
+        "name": "glass",
+        "bbox": [
+          110,
+          184,
+          143,
+          223
+        ],
+        "materials": [
+          "glass"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.75
+      },
+      {
+        "view_id": "s01_v11",
+        "name": "armchair",
+        "bbox": [
+          282,
+          0,
+          400,
+          151
+        ],
+        "materials": [
+          "fabric"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.9
+      },
+      {
+        "view_id": "s01_v11",
+        "name": "stuffed animal",
+        "bbox": [
+          303,
+          40,
+          371,
+          85
+        ],
+        "materials": [
+          "fabric"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.85
+      },
+      {
+        "view_id": "s01_v11",
+        "name": "ottoman",
+        "bbox": [
+          240,
+          115,
+          323,
+          205
+        ],
+        "materials": [
+          "fabric",
+          "wood"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.85
+      },
+      {
+        "view_id": "s01_v11",
+        "name": "light rug",
+        "bbox": [
+          252,
+          246,
+          422,
+          367
+        ],
+        "materials": [
+          "fabric"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.9
+      },
+      {
+        "view_id": "s01_v11",
+        "name": "dark rug",
+        "bbox": [
+          214,
+          315,
+          640,
+          480
+        ],
+        "materials": [
+          "fabric"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.9
+      },
+      {
+        "view_id": "s01_v11",
+        "name": "slippers",
+        "bbox": [
+          348,
+          315,
+          408,
+          346
+        ],
+        "materials": [
+          "fabric",
+          "other"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.85
+      },
+      {
+        "view_id": "s01_v11",
+        "name": "speaker",
+        "bbox": [
+          414,
+          105,
+          481,
+          243
+        ],
+        "materials": [
+          "plastic",
+          "metal"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.85
+      },
+      {
+        "view_id": "s01_v11",
+        "name": "television",
+        "bbox": [
+          528,
+          34,
+          640,
+          323
+        ],
+        "materials": [
+          "plastic",
+          "glass",
+          "metal"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.9
+      },
+      {
+        "view_id": "s01_v11",
+        "name": "TV stand",
+        "bbox": [
+          521,
+          269,
+          640,
+          393
+        ],
+        "materials": [
+          "wood",
+          "glass",
+          "metal"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.8
+      }
+    ]
+  },
+  "usage": {
+    "completion_tokens": 32247,
+    "prompt_tokens": 3515,
+    "total_tokens": 35762,
+    "completion_tokens_details": {
+      "reasoning_tokens": 23591,
+      "safety_tokens": 0
+    },
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 3515
+  },
+  "latency_s": 283.89439630508423,
+  "cached": false,
+  "n_requests": 1
+}

@@ -8,14 +8,14 @@ import pytest
 
 from conftest import DATA, ROOT
 
-EXAMPLE_PLY = ROOT / "examples" / "example_scene" / "example.ply"
+EXAMPLE_PLY = ROOT / "data" / "room.ply"
 
 pytestmark = [pytest.mark.realdata, pytest.mark.gpu, pytest.mark.slow]
 
 
 def test_run_normalize_repeatable(tmp_path):
     if not EXAMPLE_PLY.exists():
-        pytest.skip("example scene not available")
+        pytest.skip("room scene not available")
     try:
         import torch
         if not torch.cuda.is_available():
@@ -27,10 +27,10 @@ def test_run_normalize_repeatable(tmp_path):
     for _ in range(2):
         subprocess.run(
             [sys.executable, str(ROOT / "scripts" / "run_normalize.py"),
-             "--scene", "example", "--out-root", str(tmp_path)],
+             "--scene", "room", "--out-root", str(tmp_path)],
             check=True, env=env, capture_output=True, text=True,
         )
-    runs = sorted((tmp_path / "example").iterdir())
+    runs = sorted((tmp_path / "room").iterdir())
     assert len(runs) == 2
     frames = [json.loads((r / "00_normalize" / "frame.json").read_text()) for r in runs]
     a, b = frames

@@ -1,0 +1,1535 @@
+{
+  "scene": "room",
+  "states": [
+    {
+      "target_id": "o40",
+      "name": "bottle",
+      "kind": "object",
+      "status": "pass",
+      "verdict": "pass",
+      "termination_reason": "close_target",
+      "finding_ids": [],
+      "directions_checked": [
+        {
+          "azimuth_deg": 90.0,
+          "elevation_deg": 10.0,
+          "view_id": "o40_v02_e+10",
+          "view_ids": [
+            "o40_v02_e+10",
+            "o40_zoom01"
+          ]
+        },
+        {
+          "azimuth_deg": 100.0,
+          "elevation_deg": 5.0,
+          "view_id": "o40_a100_e+05",
+          "view_ids": [
+            "o40_a100_e+05",
+            "o40_zoom02"
+          ]
+        }
+      ],
+      "views_used": 5,
+      "api_calls_used": 11,
+      "summary": "The glass bottle is visible from the two reachable low-elevation viewpoints with a consistent dark cap, neck and translucent body standing on the table. Local primitive stats show no needle, sparsity or oversize anomalies, and the multi-layer depth reading is consistent with the transparent glass material; no defect is supported by measurements."
+    },
+    {
+      "target_id": "o63",
+      "name": "window",
+      "kind": "object",
+      "status": "unreachable",
+      "verdict": "unreachable",
+      "termination_reason": "close_target",
+      "finding_ids": [],
+      "directions_checked": [],
+      "views_used": 0,
+      "api_calls_used": 7,
+      "summary": "No reachable, unoccluded viewpoint exists around the window target: the full orbit and four look_from directions were all rejected as unreachable_freespace, likely because the low-confidence target centre sits outside the scanned free space. The window could only be seen in the two survey views, so no in-model inspection or findings were possible."
+    },
+    {
+      "target_id": "o06",
+      "name": "window",
+      "kind": "object",
+      "status": "unreachable",
+      "verdict": "unreachable",
+      "termination_reason": "close_target",
+      "finding_ids": [],
+      "directions_checked": [],
+      "views_used": 0,
+      "api_calls_used": 4,
+      "summary": "All orbit poses and several look_from directions around the registered window centre were rejected as unreachable free space, likely because the low-confidence centre (y≈2.97) sits beyond the room boundary; no view could be rendered in this session, so no defect could be assessed."
+    },
+    {
+      "target_id": "o100",
+      "name": "mirror",
+      "kind": "object",
+      "status": "pass",
+      "verdict": "pass",
+      "termination_reason": "close_target",
+      "finding_ids": [],
+      "directions_checked": [
+        {
+          "azimuth_deg": 270.0,
+          "elevation_deg": 0.0,
+          "view_id": "o100_v06_e+00",
+          "view_ids": [
+            "o100_v06_e+00",
+            "o100_zoom01"
+          ]
+        },
+        {
+          "azimuth_deg": 270.0,
+          "elevation_deg": 20.0,
+          "view_id": "o100_v06_e+20",
+          "view_ids": [
+            "o100_v06_e+20"
+          ]
+        }
+      ],
+      "views_used": 7,
+      "api_calls_used": 8,
+      "summary": "The mirror reconstructs as a uniform, planar beige reflective panel on the wall right of the window above the piano, consistent across both reachable viewpoints (color diff median 3%, forward depth inconsistency 2.2%). Local primitive stats show no long-needle, oversize, low-opacity or sparsity flags, and the only multi-layer signature is a thin expected layer pair from the mirror panel sitting on the wall; no defects found."
+    },
+    {
+      "target_id": "o68",
+      "name": "TV",
+      "kind": "object",
+      "status": "suspected",
+      "verdict": "suspected",
+      "termination_reason": "close_target",
+      "finding_ids": [
+        "F001"
+      ],
+      "directions_checked": [
+        {
+          "azimuth_deg": 45.0,
+          "elevation_deg": 0.0,
+          "view_id": "o68_v01_e+00",
+          "view_ids": [
+            "o68_v01_e+00",
+            "o68_zoom01",
+            "o68_zoom04"
+          ]
+        },
+        {
+          "azimuth_deg": 45.0,
+          "elevation_deg": 20.0,
+          "view_id": "o68_v01_e+20",
+          "view_ids": [
+            "o68_v01_e+20"
+          ]
+        }
+      ],
+      "views_used": 6,
+      "api_calls_used": 10,
+      "summary": "The TV panel is structurally coherent (flat dark rectangle, clean silhouette, no holes or primitive-level anomalies), but its upper screen shows a smeared, low-opacity whitish haze that depth_layers flags as multi_layer (19%) and cross_view_check flags as depth-inconsistent (26%) with view-dependent color change. This is likely a specular reflection of the room reconstructed as semi-transparent Gaussians (mild ghosting), registered as suspected because the screen is glossy."
+    },
+    {
+      "target_id": "o38",
+      "name": "coffee table",
+      "kind": "object",
+      "status": "pass",
+      "verdict": "pass",
+      "termination_reason": "close_target",
+      "finding_ids": [],
+      "directions_checked": [
+        {
+          "azimuth_deg": 90.0,
+          "elevation_deg": 10.0,
+          "view_id": "o38_v02_e+10",
+          "view_ids": [
+            "o38_v02_e+10"
+          ]
+        },
+        {
+          "azimuth_deg": 135.0,
+          "elevation_deg": 35.0,
+          "view_id": "o38_v03_e+35",
+          "view_ids": [
+            "o38_v03_e+35"
+          ]
+        },
+        {
+          "azimuth_deg": 180.0,
+          "elevation_deg": 10.0,
+          "view_id": "o38_v04_e+10",
+          "view_ids": [
+            "o38_v04_e+10",
+            "o38_zoom01"
+          ]
+        },
+        {
+          "azimuth_deg": 180.0,
+          "elevation_deg": 35.0,
+          "view_id": "o38_v04_e+35",
+          "view_ids": [
+            "o38_v04_e+35"
+          ]
+        }
+      ],
+      "views_used": 8,
+      "api_calls_used": 7,
+      "summary": "The coffee/side table with a wooden top and black metal frame reconstructs coherently: the tabletop is a single thin depth layer, cross-view reprojection between two elevated views shows 5-12% depth inconsistency with no color jump flags, and local primitive statistics on the smeared bowl/glassware region show no abnormal needle, oversize or sparse flags. The wispy look seen from a grazing low angle is expected for the thin glass and metal items sitting on the table, not a reconstruction defect."
+    },
+    {
+      "target_id": "o67",
+      "name": "window",
+      "kind": "object",
+      "status": "unreachable",
+      "verdict": "unreachable",
+      "termination_reason": "close_target",
+      "finding_ids": [],
+      "directions_checked": [],
+      "views_used": 0,
+      "api_calls_used": 7,
+      "summary": "Every orbit and look_from candidate (azimuths -45/-90/-135, elevations 0/10/20, radius factors 2.0-10.0, all clamped to 3.5) was rejected as unreachable_freespace, indicating the registered window centre lies slightly outside the reconstructed free space at the exterior wall. No view of the target could be rendered, so no defect assessment was possible."
+    },
+    {
+      "target_id": "o04",
+      "name": "piano",
+      "kind": "object",
+      "status": "unreachable",
+      "verdict": "unreachable",
+      "termination_reason": "close_target",
+      "finding_ids": [],
+      "directions_checked": [],
+      "views_used": 0,
+      "api_calls_used": 10,
+      "summary": "The piano target could not be rendered from any tool-selected pose: the orbit (24 poses) and repeated look_from probes across azimuth 90-340 and elevations -10 to 50 were all rejected as either outside free space (radius clamped to 3.5) or occluded with visibility stuck at 0.444, consistent with the low position confidence and a centre partially buried in the corner. No in-session evidence view exists, so the survey-stage ghosting hint could not be verified and no findings were registered."
+    },
+    {
+      "target_id": "o51",
+      "name": "tablet",
+      "kind": "object",
+      "status": "pass",
+      "verdict": "pass",
+      "termination_reason": "close_target",
+      "finding_ids": [],
+      "directions_checked": [
+        {
+          "azimuth_deg": 135.0,
+          "elevation_deg": -20.0,
+          "view_id": "o51_v03_e-20",
+          "view_ids": [
+            "o51_v03_e-20"
+          ]
+        },
+        {
+          "azimuth_deg": 135.0,
+          "elevation_deg": 20.0,
+          "view_id": "o51_v03_e+20",
+          "view_ids": [
+            "o51_v03_e+20"
+          ]
+        },
+        {
+          "azimuth_deg": 135.0,
+          "elevation_deg": 50.0,
+          "view_id": "o51_v03_e+50",
+          "view_ids": [
+            "o51_v03_e+50"
+          ]
+        },
+        {
+          "azimuth_deg": 180.0,
+          "elevation_deg": -20.0,
+          "view_id": "o51_v04_e-20",
+          "view_ids": [
+            "o51_v04_e-20"
+          ]
+        },
+        {
+          "azimuth_deg": 180.0,
+          "elevation_deg": 20.0,
+          "view_id": "o51_v04_e+20",
+          "view_ids": [
+            "o51_v04_e+20"
+          ]
+        },
+        {
+          "azimuth_deg": 180.0,
+          "elevation_deg": 50.0,
+          "view_id": "o51_v04_e+50",
+          "view_ids": [
+            "o51_v04_e+50"
+          ]
+        },
+        {
+          "azimuth_deg": 225.0,
+          "elevation_deg": 20.0,
+          "view_id": "o51_v05_e+20",
+          "view_ids": [
+            "o51_v05_e+20"
+          ]
+        },
+        {
+          "azimuth_deg": 225.0,
+          "elevation_deg": 50.0,
+          "view_id": "o51_v05_e+50",
+          "view_ids": [
+            "o51_v05_e+50"
+          ]
+        }
+      ],
+      "views_used": 10,
+      "api_calls_used": 4,
+      "summary": "The tablet is a coherent flat slate with a thin reflective rim resting on the sofa arm across all visible viewpoints. Cross-view depth consistency is good, and its primitive statistics show no needle, oversize, low-opacity or sparsity abnormalities."
+    },
+    {
+      "target_id": "o33",
+      "name": "portrait frame",
+      "kind": "object",
+      "status": "defect",
+      "verdict": "defect",
+      "termination_reason": "close_target",
+      "finding_ids": [
+        "F002",
+        "F003"
+      ],
+      "directions_checked": [
+        {
+          "azimuth_deg": 0.0,
+          "elevation_deg": 0.0,
+          "view_id": "o33_v00_e+00",
+          "view_ids": [
+            "o33_v00_e+00"
+          ]
+        },
+        {
+          "azimuth_deg": 0.0,
+          "elevation_deg": 20.0,
+          "view_id": "o33_v00_e+20",
+          "view_ids": [
+            "o33_v00_e+20",
+            "o33_zoom01"
+          ]
+        },
+        {
+          "azimuth_deg": 0.0,
+          "elevation_deg": 30.0,
+          "view_id": "o33_a000_e+30",
+          "view_ids": [
+            "o33_a000_e+30"
+          ]
+        }
+      ],
+      "views_used": 9,
+      "api_calls_used": 11,
+      "summary": "Only one orbit direction (azimuth 0) is reachable, and from there the portrait frame area behind the TV edge renders as a dark, streaky smear. Local stats confirm needle_abnormal (long-needle fraction 0.14 vs scene p90 0.107, anisotropy p95 ~878) with multi_layer/diffuse_depth layering, so a needle artifact is registered as confirmed and the blurry, poorly-observed region as suspected_unobserved_region."
+    },
+    {
+      "target_id": "o26",
+      "name": "television",
+      "kind": "object",
+      "status": "suspected",
+      "verdict": "suspected",
+      "termination_reason": "close_target",
+      "finding_ids": [
+        "F004"
+      ],
+      "directions_checked": [
+        {
+          "azimuth_deg": 45.0,
+          "elevation_deg": 0.0,
+          "view_id": "o26_v01_e+00",
+          "view_ids": [
+            "o26_v01_e+00",
+            "o26_zoom04"
+          ]
+        },
+        {
+          "azimuth_deg": 45.0,
+          "elevation_deg": 25.0,
+          "view_id": "o26_v01_e+25",
+          "view_ids": [
+            "o26_v01_e+25"
+          ]
+        },
+        {
+          "azimuth_deg": 35.0,
+          "elevation_deg": 20.0,
+          "view_id": "o26_a035_e+20",
+          "view_ids": [
+            "o26_a035_e+20"
+          ]
+        }
+      ],
+      "views_used": 8,
+      "api_calls_used": 12,
+      "summary": "The television is structurally complete and plausible from the reachable orbit views (screen, bezel, stand and centre speaker all present; no needle, oversize or alpha-hole flags; cross-view colour and depth agree well outside the plant occlusion). The only issue is a low-severity suspected float: the glossy upper panel is reconstructed as a diffuse, multi-layered haze (multi_layer + diffuse_depth, depth spread at the 95th scene percentile), which may be an artifact of the screen's room reflections rather than a true structural defect."
+    },
+    {
+      "target_id": "o65",
+      "name": "framed picture",
+      "kind": "object",
+      "status": "unreachable",
+      "verdict": "unreachable",
+      "termination_reason": "close_target",
+      "finding_ids": [],
+      "directions_checked": [],
+      "views_used": 0,
+      "api_calls_used": 8,
+      "summary": "All 16 orbit positions and 13 look-from directions were rejected: most are outside free space, and the only reachable candidates (azimuth ~0 deg, elevation 6-25 deg, radius 4.25-4.8x) are occluded with visibility capped at 0.333 because the dark piano in front hides most of the framed picture. No view could be rendered in-session, so no finding was registered."
+    },
+    {
+      "target_id": "o69",
+      "name": "left framed picture",
+      "kind": "object",
+      "status": "unreachable",
+      "verdict": "unreachable",
+      "termination_reason": "close_target",
+      "finding_ids": [],
+      "directions_checked": [],
+      "views_used": 0,
+      "api_calls_used": 5,
+      "summary": "All orbit and look_from candidates for this small wall-mounted framed picture were rejected as unreachable free space (radius clamped to 3.5x the tiny bounding sphere), so no view could be rendered. In the survey context the picture appears as a pink-flower photo half hidden behind the TV; no defect could be assessed."
+    },
+    {
+      "target_id": "o64",
+      "name": "TV",
+      "kind": "object",
+      "status": "defect",
+      "verdict": "defect",
+      "termination_reason": "close_target",
+      "finding_ids": [
+        "F005"
+      ],
+      "directions_checked": [
+        {
+          "azimuth_deg": 0.0,
+          "elevation_deg": 10.0,
+          "view_id": "o64_v00_e+10",
+          "view_ids": [
+            "o64_v00_e+10"
+          ]
+        },
+        {
+          "azimuth_deg": 30.0,
+          "elevation_deg": 0.0,
+          "view_id": "o64_a030_e+00",
+          "view_ids": [
+            "o64_a030_e+00"
+          ]
+        }
+      ],
+      "views_used": 5,
+      "api_calls_used": 8,
+      "summary": "The TV screen shows a confirmed hazy floating/diffuse layer in its dark interior, with multi-layer depth and cross-view depth inconsistency. Local primitive statistics showed no needle or sparse anomalies, so the defect is recorded as a medium-severity floater."
+    },
+    {
+      "target_id": "r25",
+      "name": "dark blurred area",
+      "kind": "region",
+      "status": "defect",
+      "verdict": "defect",
+      "termination_reason": "close_target",
+      "finding_ids": [
+        "F006"
+      ],
+      "directions_checked": [
+        {
+          "azimuth_deg": 258.7437682647423,
+          "elevation_deg": -24.635969843035078,
+          "view_id": "r25_zoom01",
+          "view_ids": [
+            "r25_zoom01"
+          ]
+        }
+      ],
+      "views_used": 3,
+      "api_calls_used": 7,
+      "summary": "The dark region above the window valance is an empty void: depth/opacity inspection of the zoomed view (m01, alpha_hole) shows ~89% low-opacity pixels with no geometry, so background shows through where wall/ceiling should be. A confirmed medium-severity hole (F006) is registered; the surrounding smear is low-density blur adjacent to the missing surface."
+    },
+    {
+      "target_id": "o71",
+      "name": "side table",
+      "kind": "object",
+      "status": "pass",
+      "verdict": "pass",
+      "termination_reason": "close_target",
+      "finding_ids": [],
+      "directions_checked": [
+        {
+          "azimuth_deg": 115.0,
+          "elevation_deg": 28.0,
+          "view_id": "o71_a115_e+28",
+          "view_ids": [
+            "o71_a115_e+28",
+            "o71_zoom01"
+          ]
+        }
+      ],
+      "views_used": 3,
+      "api_calls_used": 11,
+      "summary": "The side table — a light-wood top with a translucent glass stand and mouse, and a lower wire/glass shelf — renders coherently from the only reachable, unoccluded viewpoint (orbit and most look_from directions are blocked by the sofa/corner). Local primitive statistics show no needle/oversize/sparsity flags and depth-layer analysis shows no abnormal multi-layer ghosting or depth spread, so no defect exceeding normal reconstruction noise was found."
+    },
+    {
+      "target_id": "r21",
+      "name": "artifact region",
+      "kind": "region",
+      "status": "defect",
+      "verdict": "defect",
+      "termination_reason": "close_target",
+      "finding_ids": [
+        "F007",
+        "F008"
+      ],
+      "directions_checked": [
+        {
+          "azimuth_deg": 104.362567245815,
+          "elevation_deg": -19.1697311248654,
+          "view_id": "r21_zoom01",
+          "view_ids": [
+            "r21_zoom01"
+          ]
+        }
+      ],
+      "views_used": 2,
+      "api_calls_used": 12,
+      "summary": "The artifact region near the wall corner is a confirmed high-severity floater: a zoom of survey view s03_v07 shows a non-coherent patch of streaky splats, and depth_layers reports 39.7% multi-layer pixels with depth spread p90 = 0.535 (97th scene percentile, multi_layer/diffuse_depth). A suspected needle_artifact (spiky streaks, local anisotropy p95 ≈ 215, sparse) is also present in the same patch; orbit/look_from poses were all unreachable, so inspection relied on zoomed survey views."
+    },
+    {
+      "target_id": "o72",
+      "name": "side table",
+      "kind": "object",
+      "status": "pass",
+      "verdict": "pass",
+      "termination_reason": "close_target",
+      "finding_ids": [],
+      "directions_checked": [
+        {
+          "azimuth_deg": 180.0,
+          "elevation_deg": 45.0,
+          "view_id": "o72_a180_e+45",
+          "view_ids": [
+            "o72_a180_e+45",
+            "o72_zoom01"
+          ]
+        }
+      ],
+      "views_used": 5,
+      "api_calls_used": 10,
+      "summary": "The side table is reconstructed coherently from the only reachable direction (az 180°, el 45°): wooden top, metal frame and legs are continuous and opaque, with no alpha holes in depth/opacity checks. Local Gaussian statistics show no abnormal long needles (0.007 vs 0.107 baseline p90) and no significant multi-layer depth beyond what the transparent glass items naturally produce, so no defect is supported."
+    },
+    {
+      "target_id": "o61",
+      "name": "tablet",
+      "kind": "object",
+      "status": "defect",
+      "verdict": "defect",
+      "termination_reason": "close_target",
+      "finding_ids": [
+        "F009"
+      ],
+      "directions_checked": [
+        {
+          "azimuth_deg": 180.0,
+          "elevation_deg": 10.0,
+          "view_id": "o61_v04_e+10",
+          "view_ids": [
+            "o61_v04_e+10"
+          ]
+        },
+        {
+          "azimuth_deg": 180.0,
+          "elevation_deg": 30.0,
+          "view_id": "o61_v04_e+30",
+          "view_ids": [
+            "o61_v04_e+30",
+            "o61_zoom01"
+          ]
+        },
+        {
+          "azimuth_deg": 160.0,
+          "elevation_deg": 15.0,
+          "view_id": "o61_a160_e+15",
+          "view_ids": [
+            "o61_a160_e+15"
+          ]
+        }
+      ],
+      "views_used": 8,
+      "api_calls_used": 10,
+      "summary": "The tablet target resolves as a black stand-like object (thin vertical pole with a flat horizontal bar on top) beside the sofa; from the azimuth 160 view it reads as a clean, thin rod, but from the azimuth 180 views it becomes a wide, ragged, multi-strand smear that fails to reproject consistently (cross-view depth inconsistency 33%), so a confirmed medium ghosting finding (F009) was registered. No needle, hole, blur or depth-layer anomalies were supported by the measurements."
+    },
+    {
+      "target_id": "r03",
+      "name": "blurred hole above window",
+      "kind": "region",
+      "status": "defect",
+      "verdict": "defect",
+      "termination_reason": "close_target",
+      "finding_ids": [
+        "F010",
+        "F011"
+      ],
+      "directions_checked": [
+        {
+          "azimuth_deg": 290.98998482554657,
+          "elevation_deg": -19.99147309277549,
+          "view_id": "r03_zoom01",
+          "view_ids": [
+            "r03_zoom01"
+          ]
+        }
+      ],
+      "views_used": 6,
+      "api_calls_used": 12,
+      "summary": "The area above the window contains a confirmed see-through hole (42.3% low-opacity pixels, alpha_hole flag) where the wall/ceiling was not reconstructed. The surrounding brown smeared mass shows multiple depth layers (37% multi-layer pixels) and detached patches, registered as a suspected floater."
+    },
+    {
+      "target_id": "o82",
+      "name": "picture frame",
+      "kind": "object",
+      "status": "pass",
+      "verdict": "pass",
+      "termination_reason": "close_target",
+      "finding_ids": [],
+      "directions_checked": [],
+      "views_used": 5,
+      "api_calls_used": 10,
+      "summary": "The picture frame is self-consistent: depth layers are clean (0.23% multi-layer), opacity is 100% in the frame region (no holes), local Gaussian statistics show no needle/sparsity/oversize abnormalities, and cross-view reprojection between s03_v04, s03_v05 and s06_v05 shows near-zero depth inconsistency and low color difference. No defects found."
+    },
+    {
+      "target_id": "o22",
+      "name": "picture frame",
+      "kind": "object",
+      "status": "pass",
+      "verdict": "pass",
+      "termination_reason": "close_target",
+      "finding_ids": [],
+      "directions_checked": [
+        {
+          "azimuth_deg": 0.0,
+          "elevation_deg": 0.0,
+          "view_id": "o22_v00_e+00",
+          "view_ids": [
+            "o22_v00_e+00",
+            "o22_zoom01"
+          ]
+        }
+      ],
+      "views_used": 5,
+      "api_calls_used": 8,
+      "summary": "The picture frame (white-matted photo standing against the wall, lower part occluded by the TV) is self-consistent in the only reachable viewpoint: opacity is complete with no holes, depth is single-layered with no ghosting or floaters, needle and long-needle fractions are normal, density is high and no blur/sparse flags appear. No defect found."
+    },
+    {
+      "target_id": "o60",
+      "name": "TV stand",
+      "kind": "object",
+      "status": "pass",
+      "verdict": "pass",
+      "termination_reason": "close_target",
+      "finding_ids": [],
+      "directions_checked": [
+        {
+          "azimuth_deg": 45.0,
+          "elevation_deg": 45.0,
+          "view_id": "o60_a045_e+45",
+          "view_ids": [
+            "o60_a045_e+45"
+          ]
+        }
+      ],
+      "views_used": 2,
+      "api_calls_used": 11,
+      "summary": "The TV stand was only reachable from a steep downward azimuth-45 viewpoint (other orbit directions fell in walls or behind the TV); that view shows a coherent glass shelf, wooden front beam and AV equipment. Depth-layer, depth-spread and primitive statistics show no abnormal flags, so no defect is registered."
+    },
+    {
+      "target_id": "o83",
+      "name": "glass",
+      "kind": "object",
+      "status": "pass",
+      "verdict": "pass",
+      "termination_reason": "close_target",
+      "finding_ids": [],
+      "directions_checked": [
+        {
+          "azimuth_deg": 100.85971927252514,
+          "elevation_deg": 17.03044905518081,
+          "view_id": "o83_zoom01",
+          "view_ids": [
+            "o83_zoom01",
+            "o83_zoom02",
+            "o83_zoom04"
+          ]
+        }
+      ],
+      "views_used": 4,
+      "api_calls_used": 9,
+      "summary": "The glass is reconstructed as a faint, translucent tapered tumbler on the side table; local low-opacity (62%) and multi-layer depth (15.7%) flags match the expected appearance of a transparent material, while target-level statistics show no abnormal flags and no long-needle issue. No holes, floaters, or structural implausibility were observed."
+    },
+    {
+      "target_id": "o80",
+      "name": "cabinet",
+      "kind": "object",
+      "status": "pass",
+      "verdict": "pass",
+      "termination_reason": "close_target",
+      "finding_ids": [],
+      "directions_checked": [
+        {
+          "azimuth_deg": 0.0,
+          "elevation_deg": 30.0,
+          "view_id": "o80_v00_e+30",
+          "view_ids": [
+            "o80_v00_e+30",
+            "o80_zoom01"
+          ]
+        }
+      ],
+      "views_used": 5,
+      "api_calls_used": 9,
+      "summary": "The white two-door cabinet (with beveled door panels, knobs and plinth) is coherent in the only reachable elevated front view: local long-needle fraction 0.056 is below the scene baseline, opacity is fully solid (no alpha holes), and depth-layer spread and multi-layer fraction are within normal range with the extra layers attributable to the occluding plant in front. No defect was confirmed from the available viewpoints."
+    },
+    {
+      "target_id": "r01",
+      "name": "blurred foreground artifact",
+      "kind": "region",
+      "status": "defect",
+      "verdict": "defect",
+      "termination_reason": "close_target",
+      "finding_ids": [
+        "F012",
+        "F013"
+      ],
+      "directions_checked": [
+        {
+          "azimuth_deg": 210.43358513084794,
+          "elevation_deg": 0.0,
+          "view_id": "r01_zoom01",
+          "view_ids": [
+            "r01_zoom01"
+          ]
+        }
+      ],
+      "views_used": 2,
+      "api_calls_used": 12,
+      "summary": "The region could not be orbited (all candidate viewpoints were occluded or outside free space), but zooming the survey view revealed a heavily smeared, semi-transparent foreground blob in front of the wall. Depth-layer analysis confirmed a multi-layer diffuse volume (21% multi-layer pixels, 42% low-opacity Gaussians), registered as a medium floater (F012), with the smeared texture additionally noted as suspected blur (F013)."
+    },
+    {
+      "target_id": "r11",
+      "name": "blurred region",
+      "kind": "region",
+      "status": "defect",
+      "verdict": "defect",
+      "termination_reason": "close_target",
+      "finding_ids": [
+        "F014"
+      ],
+      "directions_checked": [
+        {
+          "azimuth_deg": 250.0,
+          "elevation_deg": -30.0,
+          "view_id": "r11_a250_e-30",
+          "view_ids": [
+            "r11_a250_e-30"
+          ]
+        }
+      ],
+      "views_used": 2,
+      "api_calls_used": 12,
+      "summary": "The blurred region near the ceiling is a diffuse cloud of sparse, low-opacity, elongated Gaussians rather than a coherent surface; depth_layers confirms multi-layer structure (28.6% multi-layer pixels, ~0.13H layer gap, only 7.4% valid pixels) with visible smears and colored streaks floating in mid-air, registered as a confirmed floater (F014)."
+    },
+    {
+      "target_id": "r23",
+      "name": "blurred region",
+      "kind": "region",
+      "status": "defect",
+      "verdict": "defect",
+      "termination_reason": "close_target",
+      "finding_ids": [
+        "F015",
+        "F016"
+      ],
+      "directions_checked": [
+        {
+          "azimuth_deg": 180.0,
+          "elevation_deg": 0.0,
+          "view_id": "r23_v04_e+00",
+          "view_ids": [
+            "r23_v04_e+00"
+          ]
+        },
+        {
+          "azimuth_deg": 225.0,
+          "elevation_deg": 0.0,
+          "view_id": "r23_v05_e+00",
+          "view_ids": [
+            "r23_v05_e+00",
+            "r23_zoom04"
+          ]
+        }
+      ],
+      "views_used": 7,
+      "api_calls_used": 9,
+      "summary": "The region behind the door opening is a diffuse dark haze with drifting colored blobs: depth_layers reports 18% multi-layer pixels and cross_view_check reports depth inconsistency (22% forward, 65% reverse), confirming a mid-air floater (F015). The smeared texture itself is registered as a suspected blur (F016); there are no alpha holes, and local primitive statistics show no sparse or oversize anomalies."
+    },
+    {
+      "target_id": "o28",
+      "name": "speaker",
+      "kind": "object",
+      "status": "pass",
+      "verdict": "pass",
+      "termination_reason": "close_target",
+      "finding_ids": [],
+      "directions_checked": [
+        {
+          "azimuth_deg": 0.0,
+          "elevation_deg": 0.0,
+          "view_id": "o28_v00_e+00",
+          "view_ids": [
+            "o28_v00_e+00"
+          ]
+        },
+        {
+          "azimuth_deg": 45.0,
+          "elevation_deg": 15.0,
+          "view_id": "o28_a045_e+15",
+          "view_ids": [
+            "o28_a045_e+15"
+          ]
+        },
+        {
+          "azimuth_deg": 0.0,
+          "elevation_deg": 30.0,
+          "view_id": "o28_a000_e+30",
+          "view_ids": [
+            "o28_a000_e+30"
+          ]
+        }
+      ],
+      "views_used": 4,
+      "api_calls_used": 7,
+      "summary": "The speaker was inspected from three reachable viewpoints (front, side at +15° elevation, top-down at +30° elevation); the cabinet, cone and stand appear complete and structurally coherent. Local primitive statistics showed no needle anomalies (long-needle 0.020 vs p90 0.107) and the cross-view reprojection was depth- and color-consistent with no flags, so no defect was found."
+    },
+    {
+      "target_id": "o29",
+      "name": "subwoofer",
+      "kind": "object",
+      "status": "pass",
+      "verdict": "pass",
+      "termination_reason": "close_target",
+      "finding_ids": [],
+      "directions_checked": [
+        {
+          "azimuth_deg": 65.0,
+          "elevation_deg": 25.0,
+          "view_id": "o29_a065_e+25",
+          "view_ids": [
+            "o29_a065_e+25",
+            "o29_zoom01"
+          ]
+        },
+        {
+          "azimuth_deg": 65.0,
+          "elevation_deg": 40.0,
+          "view_id": "o29_a065_e+40",
+          "view_ids": [
+            "o29_a065_e+40"
+          ]
+        }
+      ],
+      "views_used": 5,
+      "api_calls_used": 11,
+      "summary": "The subwoofer renders as a solid, plausible black cabinet on the floor beside the TV stand; local primitive stats (no needle/oversize/sparse flags), depth-layer analysis (single layer, spread p90 0.035) and cross-view reprojection (depth inconsistency ~0.7%, no color jump) all indicate a self-consistent, stable reconstruction."
+    },
+    {
+      "target_id": "r09",
+      "name": "blurred region",
+      "kind": "region",
+      "status": "defect",
+      "verdict": "defect",
+      "termination_reason": "close_target",
+      "finding_ids": [
+        "F017",
+        "F018"
+      ],
+      "directions_checked": [
+        {
+          "azimuth_deg": 152.72673004631642,
+          "elevation_deg": -17.72901555744483,
+          "view_id": "r09_zoom01",
+          "view_ids": [
+            "r09_zoom01"
+          ]
+        }
+      ],
+      "views_used": 3,
+      "api_calls_used": 8,
+      "summary": "The target region in the upper corner renders as an amorphous, smeared patch with only 34 Gaussians (sparse and needle_abnormal flags, long-needle 0.31 vs baseline p90 0.107) and a diffuse depth field spanning ~1.3 H, confirming a medium-severity blur. Every orbit and look_from direction was rejected as outside free space and the area appears in only one survey view, so the blur is very likely an essentially unobserved region reconstructed from a single grazing viewpoint (registered separately as suspected)."
+    },
+    {
+      "target_id": "r08",
+      "name": "blurred foreground artifact",
+      "kind": "region",
+      "status": "unreachable",
+      "verdict": "unreachable",
+      "termination_reason": "close_target",
+      "finding_ids": [],
+      "directions_checked": [],
+      "views_used": 0,
+      "api_calls_used": 9,
+      "summary": "All camera placements for r08 were rejected (orbit: unreachable_freespace at radius 3.5, occluded at radius 1.5; look_from at azimuths 0/180/200/225/270 all unreachable or occluded with visibility ≤0.33). The target is a blurred foreground artifact in a tight corner seen only in survey view s01_v08, so it could not be rendered or inspected."
+    },
+    {
+      "target_id": "r05",
+      "name": "smeared ceiling artifacts",
+      "kind": "region",
+      "status": "unreachable",
+      "verdict": "unreachable",
+      "termination_reason": "close_target",
+      "finding_ids": [],
+      "directions_checked": [],
+      "views_used": 0,
+      "api_calls_used": 9,
+      "summary": "The target is a ceiling-height region above the bookcase; an orbit and 20+ look_from probes (az 20-135, el -15 to -70, rf 1.5-3.5) were all rejected because the camera positions were outside free space, below the z range, or occluded by the shelving (best visibility 0.22). No view could be rendered in this session, so no findings are registered and the suspected ghosting could not be verified."
+    },
+    {
+      "target_id": "r16",
+      "name": "artifact region",
+      "kind": "region",
+      "status": "defect",
+      "verdict": "defect",
+      "termination_reason": "close_target",
+      "finding_ids": [
+        "F019",
+        "F020"
+      ],
+      "directions_checked": [
+        {
+          "azimuth_deg": 270.0,
+          "elevation_deg": 0.0,
+          "view_id": "r16_a270_e+00",
+          "view_ids": [
+            "r16_a270_e+00"
+          ]
+        },
+        {
+          "azimuth_deg": 270.0,
+          "elevation_deg": -15.0,
+          "view_id": "r16_a270_e-15",
+          "view_ids": [
+            "r16_a270_e-15"
+          ]
+        }
+      ],
+      "views_used": 3,
+      "api_calls_used": 12,
+      "summary": "This ceiling-corner region above the piano wall is largely unreconstructed: it renders as an empty black void above the wall top with almost no valid depth pixels (1.7%), and the few Gaussians present are needle-abnormal (long-needle fraction 0.139 vs baseline p90 0.107, anisotropy p95 80.7), showing as colored streak artifacts floating into mid-air. One confirmed needle_artifact finding and one suspected_unobserved_region were registered."
+    },
+    {
+      "target_id": "r04",
+      "name": "smeared ceiling artifacts",
+      "kind": "region",
+      "status": "unreachable",
+      "verdict": "unreachable",
+      "termination_reason": "close_target",
+      "finding_ids": [],
+      "directions_checked": [],
+      "views_used": 0,
+      "api_calls_used": 8,
+      "summary": "The near-ceiling region r04 could not be viewed: the orbit planner rejected all 24 poses across 8 azimuths x 3 elevations, and all subsequent look_from attempts were rejected as unreachable_freespace because the clamped orbit radius places cameras outside the room's free space. Target-level primitive_stats (m01) does flag the region as sparse with high anisotropy, but with no rendered evidence view no finding could be registered, so the smeared-ceiling suspicion remains unverified here."
+    },
+    {
+      "target_id": "r19",
+      "name": "artifact region",
+      "kind": "region",
+      "status": "defect",
+      "verdict": "defect",
+      "termination_reason": "close_target",
+      "finding_ids": [
+        "F021"
+      ],
+      "directions_checked": [
+        {
+          "azimuth_deg": 44.99999999999999,
+          "elevation_deg": -24.72116310969462,
+          "view_id": "r19_zoom02",
+          "view_ids": [
+            "r19_zoom02"
+          ]
+        }
+      ],
+      "views_used": 4,
+      "api_calls_used": 10,
+      "summary": "The artifact band along the wall/ceiling/curtain-top junction shows clear ghosting: depth_layers reports 32.5% multi-layer pixels and a smeared, duplicated contour in the zoomed view, while the band's depth spans 0.37–2.39 H. No needle, oversize or hole flags were raised, so the single confirmed defect is ghosting of medium severity."
+    },
+    {
+      "target_id": "o39",
+      "name": "bowl",
+      "kind": "object",
+      "status": "pass",
+      "verdict": "pass",
+      "termination_reason": "close_target",
+      "finding_ids": [],
+      "directions_checked": [
+        {
+          "azimuth_deg": 90.0,
+          "elevation_deg": 10.0,
+          "view_id": "o39_v02_e+10",
+          "view_ids": [
+            "o39_v02_e+10"
+          ]
+        },
+        {
+          "azimuth_deg": 90.0,
+          "elevation_deg": 35.0,
+          "view_id": "o39_v02_e+35",
+          "view_ids": [
+            "o39_v02_e+35"
+          ]
+        }
+      ],
+      "views_used": 4,
+      "api_calls_used": 5,
+      "summary": "The metal bowl is coherent and self-consistent: local primitive stats show no abnormal flags (long-needle fraction 0.0016), depth layering is single-surface (multi-layer 0.94%), and cross-view reprojection is consistent (depth inconsistency 2-4%, low color difference). The slight brightening at low elevation is normal specular behavior on metal, so no defect is registered."
+    },
+    {
+      "target_id": "r15",
+      "name": "blurred region",
+      "kind": "region",
+      "status": "defect",
+      "verdict": "defect",
+      "termination_reason": "close_target",
+      "finding_ids": [
+        "F022",
+        "F023"
+      ],
+      "directions_checked": [
+        {
+          "azimuth_deg": 153.55718821971846,
+          "elevation_deg": -20.845063874068913,
+          "view_id": "r15_zoom01",
+          "view_ids": [
+            "r15_zoom01"
+          ]
+        }
+      ],
+      "views_used": 4,
+      "api_calls_used": 11,
+      "summary": "The upper wall/ceiling corner above the sofa (r15) is a large smeared haze covered by only ~17 oversized Gaussians (density at the ~1.5th scene percentile, local sparse flag), with multi-layer/diffuse depth and no resolvable structure — confirmed medium blur. It is also likely a poorly captured region seen from only one grazing survey viewpoint, registered separately as suspected_unobserved_region."
+    },
+    {
+      "target_id": "r10",
+      "name": "blurred region",
+      "kind": "region",
+      "status": "defect",
+      "verdict": "defect",
+      "termination_reason": "close_target",
+      "finding_ids": [
+        "F024",
+        "F025",
+        "F026"
+      ],
+      "directions_checked": [
+        {
+          "azimuth_deg": 241.68542415875623,
+          "elevation_deg": -22.74297267060062,
+          "view_id": "r10_zoom01",
+          "view_ids": [
+            "r10_zoom01"
+          ]
+        }
+      ],
+      "views_used": 4,
+      "api_calls_used": 12,
+      "summary": "The blurred region is the upper wall/ceiling corner near the doorway, observed in only one survey view. It contains confirmed floaters (multi-layer colored hazy streaks, F024), a confirmed alpha hole where the dark background shows through at the top (F025), and a visually smeared blur texture registered as suspected (F026)."
+    },
+    {
+      "target_id": "r24",
+      "name": "doorway",
+      "kind": "region",
+      "status": "defect",
+      "verdict": "defect",
+      "termination_reason": "close_target",
+      "finding_ids": [
+        "F027"
+      ],
+      "directions_checked": [
+        {
+          "azimuth_deg": 228.70434291063017,
+          "elevation_deg": 6.416845334757545,
+          "view_id": "r24_zoom01",
+          "view_ids": [
+            "r24_zoom01"
+          ]
+        }
+      ],
+      "views_used": 2,
+      "api_calls_used": 11,
+      "summary": "The doorway (open aperture next to the door panel) contains bright multicolor streaks / floaters hovering inside the opening, confirmed by depth_layers (m01, multi_layer flag, ~22% multi-layer pixels localized on the streak band). The dark interior of the opening is also a blurred, poorly observed area, likely because the doorway was only captured from a single survey station."
+    },
+    {
+      "target_id": "r02",
+      "name": "blurred multicolored artifact",
+      "kind": "region",
+      "status": "unreachable",
+      "verdict": "unreachable",
+      "termination_reason": "close_target",
+      "finding_ids": [],
+      "directions_checked": [],
+      "views_used": 0,
+      "api_calls_used": 8,
+      "summary": "The registered centre of the blurred multicolored artifact appears to lie at or beyond a wall; orbit and multiple look_from attempts (azimuths 160°–315°, various elevations) were all rejected as either occluded (max visibility 0.33) or outside free space, so no view with target_visible=true could be rendered. The survey view s01_v01 shows a smear-like multicolored region next to the door, consistent with a poorly reconstructed area outside the captured room volume, but it could not be verified with tool evidence."
+    },
+    {
+      "target_id": "o11",
+      "name": "speaker",
+      "kind": "object",
+      "status": "pass",
+      "verdict": "pass",
+      "termination_reason": "close_target",
+      "finding_ids": [],
+      "directions_checked": [
+        {
+          "azimuth_deg": 0.0,
+          "elevation_deg": 0.0,
+          "view_id": "o11_v00_e+00",
+          "view_ids": [
+            "o11_v00_e+00"
+          ]
+        },
+        {
+          "azimuth_deg": 0.0,
+          "elevation_deg": 20.0,
+          "view_id": "o11_v00_e+20",
+          "view_ids": [
+            "o11_v00_e+20"
+          ]
+        },
+        {
+          "azimuth_deg": 0.0,
+          "elevation_deg": 40.0,
+          "view_id": "o11_v00_e+40",
+          "view_ids": [
+            "o11_v00_e+40"
+          ]
+        },
+        {
+          "azimuth_deg": 315.0,
+          "elevation_deg": 0.0,
+          "view_id": "o11_v07_e+00",
+          "view_ids": [
+            "o11_v07_e+00"
+          ]
+        },
+        {
+          "azimuth_deg": 315.0,
+          "elevation_deg": 20.0,
+          "view_id": "o11_v07_e+20",
+          "view_ids": [
+            "o11_v07_e+20"
+          ]
+        }
+      ],
+      "views_used": 8,
+      "api_calls_used": 5,
+      "summary": "The speaker is a black box-style cabinet with a front knob and a round light-coloured driver/port at the bottom; it renders as a solid, well-formed box from the reachable azimuths. Depth/opacity shows no hole (alpha_low_fraction 0.0), local primitive stats show no needle/oversize/sparse flags (long-needle fraction 0.027 vs scene p90 0.107), and cross-view reprojection between two azimuths shows consistent depth and colour (no flags), so the high global needle fraction reflects thin-edge/silhouette Gaussians rather than an artifact."
+    },
+    {
+      "target_id": "r22",
+      "name": "blurred region",
+      "kind": "region",
+      "status": "defect",
+      "verdict": "defect",
+      "termination_reason": "close_target",
+      "finding_ids": [
+        "F028",
+        "F029"
+      ],
+      "directions_checked": [
+        {
+          "azimuth_deg": 163.8774504750772,
+          "elevation_deg": 0.0,
+          "view_id": "r22_zoom01",
+          "view_ids": [
+            "r22_zoom01",
+            "r22_zoom04"
+          ]
+        }
+      ],
+      "views_used": 5,
+      "api_calls_used": 10,
+      "summary": "r22 is a near-camera smeared panel/region seen from only one viewpoint, where the surface is heavily blurred with a ragged streaked fringe against an otherwise sharp wall; depth_layers confirms 24% multi-layer pixels (median layer gap 0.13 H) over a 0.55-0.81 H depth range, so ghosting is confirmed and the sparse, largely unobserved coverage is flagged separately."
+    },
+    {
+      "target_id": "r06",
+      "name": "smeared ceiling artifacts",
+      "kind": "region",
+      "status": "defect",
+      "verdict": "defect",
+      "termination_reason": "close_target",
+      "finding_ids": [
+        "F030"
+      ],
+      "directions_checked": [
+        {
+          "azimuth_deg": 90.0,
+          "elevation_deg": -25.0,
+          "view_id": "r06_a090_e-25",
+          "view_ids": [
+            "r06_a090_e-25",
+            "r06_zoom01"
+          ]
+        }
+      ],
+      "views_used": 3,
+      "api_calls_used": 12,
+      "summary": "The ceiling region shows a large smeared, blurry band of translucent overlaid Gaussian patches hanging below the ceiling; depth_layers confirmed multi-layer depth over the smeared area (multi_layer flag, 18.3% two-plus-layer pixels, only ~36% valid pixels), so a high-severity floater defect was registered. The smear was only seen in a single survey view and local primitive stats showed no needle/oversize flags, so the residual smear appearance is consistent with poorly observed ceiling geometry."
+    },
+    {
+      "target_id": "o02",
+      "name": "white cylinder",
+      "kind": "object",
+      "status": "unreachable",
+      "verdict": "unreachable",
+      "termination_reason": "close_target",
+      "finding_ids": [],
+      "directions_checked": [],
+      "views_used": 0,
+      "api_calls_used": 6,
+      "summary": "The white cylinder is wedged in the narrow gap between the wall and the sofa; an orbit and 12 targeted look_from attempts all failed (either outside free space or occluded with visibility ≤0.33), so no valid evidence view could be rendered and no findings are registered."
+    },
+    {
+      "target_id": "o77",
+      "name": "electronic device",
+      "kind": "object",
+      "status": "pass",
+      "verdict": "pass",
+      "termination_reason": "close_target",
+      "finding_ids": [],
+      "directions_checked": [
+        {
+          "azimuth_deg": 45.0,
+          "elevation_deg": 30.0,
+          "view_id": "o77_a045_e+30",
+          "view_ids": [
+            "o77_a045_e+30"
+          ]
+        },
+        {
+          "azimuth_deg": 45.0,
+          "elevation_deg": 25.0,
+          "view_id": "o77_v01_e+25",
+          "view_ids": [
+            "o77_v01_e+25",
+            "o77_zoom01"
+          ]
+        },
+        {
+          "azimuth_deg": 45.0,
+          "elevation_deg": 15.0,
+          "view_id": "o77_a045_e+15",
+          "view_ids": [
+            "o77_a045_e+15"
+          ]
+        },
+        {
+          "azimuth_deg": 45.0,
+          "elevation_deg": 40.0,
+          "view_id": "o77_a045_e+40",
+          "view_ids": [
+            "o77_a045_e+40"
+          ]
+        }
+      ],
+      "views_used": 6,
+      "api_calls_used": 11,
+      "summary": "The black centre-channel speaker under the TV is self-consistent: the cabinet and three circular drivers are intact across the reachable 45° azimuth at 15–40° elevation. Local Gaussian statistics showed no needle/oversize/opacity flags and the cross-view check found no depth or color inconsistency, so no defect was confirmed."
+    },
+    {
+      "target_id": "r20",
+      "name": "artifact region",
+      "kind": "region",
+      "status": "defect",
+      "verdict": "defect",
+      "termination_reason": "close_target",
+      "finding_ids": [
+        "F031",
+        "F032"
+      ],
+      "directions_checked": [
+        {
+          "azimuth_deg": 89.99999999999999,
+          "elevation_deg": -22.647559048721238,
+          "view_id": "r20_zoom01",
+          "view_ids": [
+            "r20_zoom01"
+          ]
+        }
+      ],
+      "views_used": 2,
+      "api_calls_used": 11,
+      "summary": "The artifact region is the ceiling/upper-wall band above the window curtains; the registered centre itself lies behind the surface (all orbit/look_from directions were occluded or unreachable), but the survey-view zoom shows it clearly. Confirmed heavy ghosting (multi_layer, diffuse_depth, depth spread at the 97th scene percentile) and protruding needle-like streaks (needle_abnormal) in this band, which is very sparsely observed and reconstructed into dark smears and spikes."
+    },
+    {
+      "target_id": "r27",
+      "name": "blurred area",
+      "kind": "region",
+      "status": "defect",
+      "verdict": "defect",
+      "termination_reason": "close_target",
+      "finding_ids": [
+        "F033",
+        "F034"
+      ],
+      "directions_checked": [
+        {
+          "azimuth_deg": 113.35425162481273,
+          "elevation_deg": -19.399756080643282,
+          "view_id": "r27_zoom01",
+          "view_ids": [
+            "r27_zoom01"
+          ]
+        }
+      ],
+      "views_used": 4,
+      "api_calls_used": 10,
+      "summary": "The upper wall/ceiling corner near the curtain is a defective reconstruction area: an unstructured translucent Gaussian mass floats mid-air in front of the wall (47.6% of pixels in the region show multiple depth layers, depth spread at the 95th scene percentile, depth spanning ~0.44–1.95 H), registered as a confirmed floater, with the surrounding wall texture smeared into a soft haze (suspected blur)."
+    },
+    {
+      "target_id": "o87",
+      "name": "media player",
+      "kind": "object",
+      "status": "pass",
+      "verdict": "pass",
+      "termination_reason": "close_target",
+      "finding_ids": [],
+      "directions_checked": [
+        {
+          "azimuth_deg": 45.0,
+          "elevation_deg": 30.0,
+          "view_id": "o87_v01_e+30",
+          "view_ids": [
+            "o87_v01_e+30"
+          ]
+        },
+        {
+          "azimuth_deg": 45.0,
+          "elevation_deg": 10.0,
+          "view_id": "o87_a045_e+10",
+          "view_ids": [
+            "o87_a045_e+10",
+            "o87_zoom01"
+          ]
+        },
+        {
+          "azimuth_deg": 30.0,
+          "elevation_deg": 30.0,
+          "view_id": "o87_a030_e+30",
+          "view_ids": [
+            "o87_a030_e+30"
+          ]
+        }
+      ],
+      "views_used": 7,
+      "api_calls_used": 8,
+      "summary": "The media player (a black three-driver center speaker on the fireplace hearth) reconstructs as a coherent rectangular box visible from three reachable views. Local primitive stats show only low_opacity_abnormal with long-needle fraction 0.023 (below scene p90), opacity/depth show zero low-opacity pixels and no alpha_hole, and the cross-view check between two angles reports no depth or color inconsistency, so no defect is registered."
+    },
+    {
+      "target_id": "o89",
+      "name": "remote control",
+      "kind": "object",
+      "status": "suspected",
+      "verdict": "suspected",
+      "termination_reason": "close_target",
+      "finding_ids": [
+        "F035"
+      ],
+      "directions_checked": [
+        {
+          "azimuth_deg": 96.4088174825461,
+          "elevation_deg": 57.77768012469613,
+          "view_id": "o89_zoom01",
+          "view_ids": [
+            "o89_zoom01",
+            "o89_zoom03"
+          ]
+        }
+      ],
+      "views_used": 5,
+      "api_calls_used": 12,
+      "summary": "The remote control is a small thin bar on the wooden tray next to the glass bowl, visible only from the single survey viewpoint s03_v11 (orbit/look_from all rejected as unreachable freespace). Its structure is geometrically coherent (solid alpha ~1.0, single depth layer, no holes, long-needle fraction 0.002), but the rendered texture is smeared into streaks with 60% low-opacity anisotropic Gaussians (low_opacity_abnormal) and orange Gaussians bleed onto the bowl surface; this is registered as a suspected blur since only one viewpoint observed the object."
+    },
+    {
+      "target_id": "r26",
+      "name": "blurred ceiling area",
+      "kind": "region",
+      "status": "defect",
+      "verdict": "defect",
+      "termination_reason": "close_target",
+      "finding_ids": [
+        "F036",
+        "F037"
+      ],
+      "directions_checked": [
+        {
+          "azimuth_deg": 89.99999999999999,
+          "elevation_deg": -21.705071865817306,
+          "view_id": "r26_zoom01",
+          "view_ids": [
+            "r26_zoom01"
+          ]
+        }
+      ],
+      "views_used": 2,
+      "api_calls_used": 11,
+      "summary": "The ceiling area near the window wall is severely under-constrained: orbit/look_from cameras are all rejected as unreachable in free space, so inspection relied on a zoom of the single survey view. There the ceiling renders as large, strongly anisotropic, translucent smears; depth layering confirms multi-layer floating haze (22.5% of pixels, 0.08 H layer gaps), registered as a confirmed floater plus a suspected high-severity blur."
+    },
+    {
+      "target_id": "o05",
+      "name": "door",
+      "kind": "object",
+      "status": "unreachable",
+      "verdict": "unreachable",
+      "termination_reason": "close_target",
+      "finding_ids": [],
+      "directions_checked": [],
+      "views_used": 0,
+      "api_calls_used": 11,
+      "summary": "No reachable, unoccluded view of the door could be rendered: the default orbit was entirely outside free space, and all look_from probes were either unreachable or occluded (best visibility only 0.33 along the 240-245 degree corridor). Since no target view was produced, no inspection finding can be registered."
+    },
+    {
+      "target_id": "r18",
+      "name": "artifact region",
+      "kind": "region",
+      "status": "unreachable",
+      "verdict": "unreachable",
+      "termination_reason": "close_target",
+      "finding_ids": [],
+      "directions_checked": [],
+      "views_used": 0,
+      "api_calls_used": 10,
+      "summary": "The artifact region sits at the room boundary near the ceiling (x ≈ -0.50 H, z ≈ 0.92 H) with a long 1.28 H bounding sphere that partly penetrates the wall, so every orbit and look_from candidate was either in unreachable free space or occluded (max geometry visibility 0.22). No rendered view could be obtained, so no findings were registered; the survey view hints at smearing at the ceiling edge, but this could not be verified."
+    },
+    {
+      "target_id": "r17",
+      "name": "artifact region",
+      "kind": "region",
+      "status": "defect",
+      "verdict": "defect",
+      "termination_reason": "close_target",
+      "finding_ids": [
+        "F038"
+      ],
+      "directions_checked": [
+        {
+          "azimuth_deg": 315.0,
+          "elevation_deg": -24.15178416870838,
+          "view_id": "r17_zoom01",
+          "view_ids": [
+            "r17_zoom01"
+          ]
+        }
+      ],
+      "views_used": 4,
+      "api_calls_used": 8,
+      "summary": "The top band is an almost unobserved ceiling/upper-wall area: alpha_hole is flagged with 47% low-opacity pixels and local Gaussian statistics are sparse, so the black background shows through where structure should be, with only a few blurry stray blobs at depths up to ~4.9 H. Registered as a confirmed medium-severity hole (F038)."
+    },
+    {
+      "target_id": "r12",
+      "name": "blurred region",
+      "kind": "region",
+      "status": "not_inspected",
+      "verdict": null,
+      "termination_reason": "budget_exhausted",
+      "finding_ids": [],
+      "directions_checked": [],
+      "views_used": 0,
+      "api_calls_used": 0,
+      "summary": "scene API-call budget exhausted"
+    },
+    {
+      "target_id": "r13",
+      "name": "blurred region",
+      "kind": "region",
+      "status": "not_inspected",
+      "verdict": null,
+      "termination_reason": "budget_exhausted",
+      "finding_ids": [],
+      "directions_checked": [],
+      "views_used": 0,
+      "api_calls_used": 0,
+      "summary": "scene API-call budget exhausted"
+    },
+    {
+      "target_id": "r07",
+      "name": "blurred upper-right artifacts",
+      "kind": "region",
+      "status": "not_inspected",
+      "verdict": null,
+      "termination_reason": "budget_exhausted",
+      "finding_ids": [],
+      "directions_checked": [],
+      "views_used": 0,
+      "api_calls_used": 0,
+      "summary": "scene API-call budget exhausted"
+    },
+    {
+      "target_id": "o66",
+      "name": "cabinet",
+      "kind": "object",
+      "status": "not_inspected",
+      "verdict": null,
+      "termination_reason": "budget_exhausted",
+      "finding_ids": [],
+      "directions_checked": [],
+      "views_used": 0,
+      "api_calls_used": 0,
+      "summary": "scene API-call budget exhausted"
+    },
+    {
+      "target_id": "r14",
+      "name": "blurred region",
+      "kind": "region",
+      "status": "not_inspected",
+      "verdict": null,
+      "termination_reason": "budget_exhausted",
+      "finding_ids": [],
+      "directions_checked": [],
+      "views_used": 0,
+      "api_calls_used": 0,
+      "summary": "scene API-call budget exhausted"
+    },
+    {
+      "target_id": "o37",
+      "name": "sofa",
+      "kind": "object",
+      "status": "not_inspected",
+      "verdict": null,
+      "termination_reason": "budget_exhausted",
+      "finding_ids": [],
+      "directions_checked": [],
+      "views_used": 0,
+      "api_calls_used": 0,
+      "summary": "scene API-call budget exhausted"
+    },
+    {
+      "target_id": "floor",
+      "name": "floor",
+      "kind": "surface",
+      "status": "not_inspected",
+      "verdict": null,
+      "termination_reason": "budget_exhausted",
+      "finding_ids": [],
+      "directions_checked": [],
+      "views_used": 0,
+      "api_calls_used": 0,
+      "summary": "scene API-call budget exhausted"
+    },
+    {
+      "target_id": "w01",
+      "name": "wall",
+      "kind": "surface",
+      "status": "not_inspected",
+      "verdict": null,
+      "termination_reason": "budget_exhausted",
+      "finding_ids": [],
+      "directions_checked": [],
+      "views_used": 0,
+      "api_calls_used": 0,
+      "summary": "scene API-call budget exhausted"
+    }
+  ]
+}

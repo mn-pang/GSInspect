@@ -1,20 +1,8 @@
 scenes:
-  example:
-    ply: examples/example_scene/example.ply
-    render:
-      resolution: [320, 240]
-    survey:
-      stations_min: 2
-      stations_max: 2
-      area_per_station_h2: 3.5
-      contact_sheet:
-        cell: [160, 120]
-        cols: 4
-        rows: 3
-    strip:
-      resolution: [160, 120]
-    report:
-      image_max_width: 320
+  room:
+    ply: data/room.ply
+    # manual up direction chosen from 00_normalize/strip.png
+    up: [-0.018051247433100947, -0.12078297912284476, 0.9925147980863155]
   # Add your own scenes here:
   # my_scene:
   #   ply: data/my_scene.ply

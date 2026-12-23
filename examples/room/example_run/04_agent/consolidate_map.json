@@ -1,0 +1,1324 @@
+{
+  "scene": "room",
+  "object_prefix": "o",
+  "map": {
+    "o01": "o01",
+    "o02": "o02",
+    "o41": "o02",
+    "o03": "o03",
+    "o04": "o04",
+    "o05": "o05",
+    "o06": "o06",
+    "o82": "o06",
+    "o07": "o07",
+    "o08": "o08",
+    "o09": "o09",
+    "o10": "o10",
+    "o100": "o11",
+    "o101": "o12",
+    "o102": "o13",
+    "o103": "o14",
+    "o104": "o15",
+    "o105": "o16",
+    "o106": "o17",
+    "o107": "o18",
+    "o108": "o19",
+    "o11": "o20",
+    "o12": "o21",
+    "o13": "o22",
+    "o14": "o23",
+    "o15": "o24",
+    "o16": "o25",
+    "o17": "o26",
+    "o18": "o27",
+    "o19": "o28",
+    "o20": "o29",
+    "o21": "o30",
+    "o22": "o31",
+    "o23": "o32",
+    "o24": "o33",
+    "o25": "o34",
+    "o26": "o35",
+    "o27": "o36",
+    "o28": "o37",
+    "o29": "o38",
+    "o30": "o39",
+    "o31": "o40",
+    "o32": "o41",
+    "o33": "o42",
+    "o34": "o43",
+    "o35": "o44",
+    "o36": "o45",
+    "o37": "o46",
+    "o38": "o47",
+    "o39": "o48",
+    "o40": "o49",
+    "o42": "o50",
+    "o43": "o51",
+    "o44": "o52",
+    "o45": "o53",
+    "o46": "o54",
+    "o47": "o55",
+    "o48": "o56",
+    "o49": "o57",
+    "o50": "o58",
+    "o51": "o59",
+    "o52": "o60",
+    "o53": "o61",
+    "o54": "o62",
+    "o55": "o63",
+    "o99": "o63",
+    "o56": "o64",
+    "o57": "o65",
+    "o58": "o66",
+    "o59": "o67",
+    "o60": "o68",
+    "o61": "o69",
+    "o62": "o70",
+    "o63": "o71",
+    "o64": "o72",
+    "o65": "o73",
+    "o66": "o74",
+    "o67": "o75",
+    "o68": "o76",
+    "o69": "o77",
+    "o70": "o78",
+    "o71": "o79",
+    "o72": "o80",
+    "o73": "o81",
+    "o74": "o82",
+    "o75": "o83",
+    "o76": "o84",
+    "o77": "o85",
+    "o78": "o86",
+    "o79": "o87",
+    "o80": "o88",
+    "o81": "o89",
+    "o83": "o90",
+    "o84": "o91",
+    "o85": "o92",
+    "o86": "o93",
+    "o87": "o94",
+    "o88": "o95",
+    "o89": "o96",
+    "o90": "o97",
+    "o91": "o98",
+    "o92": "o99",
+    "o93": "o100",
+    "o94": "o101",
+    "o95": "o102",
+    "o96": "o103",
+    "o97": "o104",
+    "o98": "o105",
+    "w01": "w01",
+    "floor": "floor",
+    "r01": "r01",
+    "r02": "r02",
+    "r03": "r03",
+    "r04": "r04",
+    "r05": "r05",
+    "r06": "r06",
+    "r07": "r07",
+    "r08": "r08",
+    "r09": "r09",
+    "r10": "r10",
+    "r11": "r11",
+    "r12": "r12",
+    "r13": "r13",
+    "r14": "r14",
+    "r15": "r15",
+    "r16": "r16",
+    "r17": "r17",
+    "r18": "r18",
+    "r19": "r19",
+    "r20": "r20",
+    "r21": "r21",
+    "r22": "r22",
+    "r23": "r23",
+    "r24": "r24",
+    "r25": "r25",
+    "r26": "r26",
+    "r27": "r27"
+  },
+  "groups": [
+    {
+      "new_id": "o01",
+      "old_ids": [
+        "o01"
+      ],
+      "names": [
+        "light switch"
+      ],
+      "merged": false,
+      "family": "lightswitch"
+    },
+    {
+      "new_id": "o02",
+      "old_ids": [
+        "o02",
+        "o41"
+      ],
+      "names": [
+        "white cylinder"
+      ],
+      "merged": true,
+      "family": "whitecylinder"
+    },
+    {
+      "new_id": "o03",
+      "old_ids": [
+        "o03"
+      ],
+      "names": [
+        "sofa"
+      ],
+      "merged": false,
+      "family": "sofa"
+    },
+    {
+      "new_id": "o04",
+      "old_ids": [
+        "o04"
+      ],
+      "names": [
+        "piano"
+      ],
+      "merged": false,
+      "family": "piano"
+    },
+    {
+      "new_id": "o05",
+      "old_ids": [
+        "o05"
+      ],
+      "names": [
+        "door"
+      ],
+      "merged": false,
+      "family": "door"
+    },
+    {
+      "new_id": "o06",
+      "old_ids": [
+        "o06",
+        "o82"
+      ],
+      "names": [
+        "window"
+      ],
+      "merged": true,
+      "family": "window"
+    },
+    {
+      "new_id": "o07",
+      "old_ids": [
+        "o07"
+      ],
+      "names": [
+        "sheet music"
+      ],
+      "merged": false,
+      "family": "sheetmusic"
+    },
+    {
+      "new_id": "o08",
+      "old_ids": [
+        "o08"
+      ],
+      "names": [
+        "book stack"
+      ],
+      "merged": false,
+      "family": "bookstack"
+    },
+    {
+      "new_id": "o09",
+      "old_ids": [
+        "o09"
+      ],
+      "names": [
+        "book stack"
+      ],
+      "merged": false,
+      "family": "bookstack"
+    },
+    {
+      "new_id": "o10",
+      "old_ids": [
+        "o10"
+      ],
+      "names": [
+        "bookshelf"
+      ],
+      "merged": false,
+      "family": "bookshelf"
+    },
+    {
+      "new_id": "o11",
+      "old_ids": [
+        "o100"
+      ],
+      "names": [
+        "speaker"
+      ],
+      "merged": false,
+      "family": "speaker"
+    },
+    {
+      "new_id": "o12",
+      "old_ids": [
+        "o101"
+      ],
+      "names": [
+        "wall art"
+      ],
+      "merged": false,
+      "family": "wallart"
+    },
+    {
+      "new_id": "o13",
+      "old_ids": [
+        "o102"
+      ],
+      "names": [
+        "bag"
+      ],
+      "merged": false,
+      "family": "bag"
+    },
+    {
+      "new_id": "o14",
+      "old_ids": [
+        "o103"
+      ],
+      "names": [
+        "sofa"
+      ],
+      "merged": false,
+      "family": "sofa"
+    },
+    {
+      "new_id": "o15",
+      "old_ids": [
+        "o104"
+      ],
+      "names": [
+        "ottoman"
+      ],
+      "merged": false,
+      "family": "ottoman"
+    },
+    {
+      "new_id": "o16",
+      "old_ids": [
+        "o105"
+      ],
+      "names": [
+        "book"
+      ],
+      "merged": false,
+      "family": "book"
+    },
+    {
+      "new_id": "o17",
+      "old_ids": [
+        "o106"
+      ],
+      "names": [
+        "vacuum cleaner"
+      ],
+      "merged": false,
+      "family": "vacuumcleaner"
+    },
+    {
+      "new_id": "o18",
+      "old_ids": [
+        "o107"
+      ],
+      "names": [
+        "potted plant"
+      ],
+      "merged": false,
+      "family": "pottedplant"
+    },
+    {
+      "new_id": "o19",
+      "old_ids": [
+        "o108"
+      ],
+      "names": [
+        "sofa"
+      ],
+      "merged": false,
+      "family": "sofa"
+    },
+    {
+      "new_id": "o20",
+      "old_ids": [
+        "o11"
+      ],
+      "names": [
+        "bookshelf"
+      ],
+      "merged": false,
+      "family": "bookshelf"
+    },
+    {
+      "new_id": "o21",
+      "old_ids": [
+        "o12"
+      ],
+      "names": [
+        "potted plant"
+      ],
+      "merged": false,
+      "family": "pottedplant"
+    },
+    {
+      "new_id": "o22",
+      "old_ids": [
+        "o13"
+      ],
+      "names": [
+        "picture frame"
+      ],
+      "merged": false,
+      "family": "pictureframe"
+    },
+    {
+      "new_id": "o23",
+      "old_ids": [
+        "o14"
+      ],
+      "names": [
+        "globe"
+      ],
+      "merged": false,
+      "family": "globe"
+    },
+    {
+      "new_id": "o24",
+      "old_ids": [
+        "o15"
+      ],
+      "names": [
+        "curtain"
+      ],
+      "merged": false,
+      "family": "curtain"
+    },
+    {
+      "new_id": "o25",
+      "old_ids": [
+        "o16"
+      ],
+      "names": [
+        "shelf"
+      ],
+      "merged": false,
+      "family": "shelf"
+    },
+    {
+      "new_id": "o26",
+      "old_ids": [
+        "o17"
+      ],
+      "names": [
+        "television"
+      ],
+      "merged": false,
+      "family": "television"
+    },
+    {
+      "new_id": "o27",
+      "old_ids": [
+        "o18"
+      ],
+      "names": [
+        "speaker"
+      ],
+      "merged": false,
+      "family": "speaker"
+    },
+    {
+      "new_id": "o28",
+      "old_ids": [
+        "o19"
+      ],
+      "names": [
+        "speaker"
+      ],
+      "merged": false,
+      "family": "speaker"
+    },
+    {
+      "new_id": "o29",
+      "old_ids": [
+        "o20"
+      ],
+      "names": [
+        "subwoofer"
+      ],
+      "merged": false,
+      "family": "subwoofer"
+    },
+    {
+      "new_id": "o30",
+      "old_ids": [
+        "o21"
+      ],
+      "names": [
+        "AV receiver"
+      ],
+      "merged": false,
+      "family": "avreceiver"
+    },
+    {
+      "new_id": "o31",
+      "old_ids": [
+        "o22"
+      ],
+      "names": [
+        "floral picture"
+      ],
+      "merged": false,
+      "family": "floralpicture"
+    },
+    {
+      "new_id": "o32",
+      "old_ids": [
+        "o23"
+      ],
+      "names": [
+        "decorative plate"
+      ],
+      "merged": false,
+      "family": "decorativeplate"
+    },
+    {
+      "new_id": "o33",
+      "old_ids": [
+        "o24"
+      ],
+      "names": [
+        "portrait frame"
+      ],
+      "merged": false,
+      "family": "portraitframe"
+    },
+    {
+      "new_id": "o34",
+      "old_ids": [
+        "o25"
+      ],
+      "names": [
+        "potted flowers"
+      ],
+      "merged": false,
+      "family": "pottedflowers"
+    },
+    {
+      "new_id": "o35",
+      "old_ids": [
+        "o26"
+      ],
+      "names": [
+        "curtain"
+      ],
+      "merged": false,
+      "family": "curtain"
+    },
+    {
+      "new_id": "o36",
+      "old_ids": [
+        "o27"
+      ],
+      "names": [
+        "window"
+      ],
+      "merged": false,
+      "family": "window"
+    },
+    {
+      "new_id": "o37",
+      "old_ids": [
+        "o28"
+      ],
+      "names": [
+        "sofa"
+      ],
+      "merged": false,
+      "family": "sofa"
+    },
+    {
+      "new_id": "o38",
+      "old_ids": [
+        "o29"
+      ],
+      "names": [
+        "coffee table"
+      ],
+      "merged": false,
+      "family": "coffeetable"
+    },
+    {
+      "new_id": "o39",
+      "old_ids": [
+        "o30"
+      ],
+      "names": [
+        "bowl"
+      ],
+      "merged": false,
+      "family": "bowl"
+    },
+    {
+      "new_id": "o40",
+      "old_ids": [
+        "o31"
+      ],
+      "names": [
+        "bottle"
+      ],
+      "merged": false,
+      "family": "bottle"
+    },
+    {
+      "new_id": "o41",
+      "old_ids": [
+        "o32"
+      ],
+      "names": [
+        "armchair"
+      ],
+      "merged": false,
+      "family": "armchair"
+    },
+    {
+      "new_id": "o42",
+      "old_ids": [
+        "o33"
+      ],
+      "names": [
+        "stuffed animal"
+      ],
+      "merged": false,
+      "family": "stuffedanimal"
+    },
+    {
+      "new_id": "o43",
+      "old_ids": [
+        "o34"
+      ],
+      "names": [
+        "ottoman"
+      ],
+      "merged": false,
+      "family": "ottoman"
+    },
+    {
+      "new_id": "o44",
+      "old_ids": [
+        "o35"
+      ],
+      "names": [
+        "rug"
+      ],
+      "merged": false,
+      "family": "rug"
+    },
+    {
+      "new_id": "o45",
+      "old_ids": [
+        "o36"
+      ],
+      "names": [
+        "light rug"
+      ],
+      "merged": false,
+      "family": "lightrug"
+    },
+    {
+      "new_id": "o46",
+      "old_ids": [
+        "o37"
+      ],
+      "names": [
+        "slippers"
+      ],
+      "merged": false,
+      "family": "slippers"
+    },
+    {
+      "new_id": "o47",
+      "old_ids": [
+        "o38"
+      ],
+      "names": [
+        "cushion"
+      ],
+      "merged": false,
+      "family": "cushion"
+    },
+    {
+      "new_id": "o48",
+      "old_ids": [
+        "o39"
+      ],
+      "names": [
+        "red pillow"
+      ],
+      "merged": false,
+      "family": "redpillow"
+    },
+    {
+      "new_id": "o49",
+      "old_ids": [
+        "o40"
+      ],
+      "names": [
+        "blanket"
+      ],
+      "merged": false,
+      "family": "blanket"
+    },
+    {
+      "new_id": "o50",
+      "old_ids": [
+        "o42"
+      ],
+      "names": [
+        "armchair"
+      ],
+      "merged": false,
+      "family": "armchair"
+    },
+    {
+      "new_id": "o51",
+      "old_ids": [
+        "o43"
+      ],
+      "names": [
+        "tablet"
+      ],
+      "merged": false,
+      "family": "tablet"
+    },
+    {
+      "new_id": "o52",
+      "old_ids": [
+        "o44"
+      ],
+      "names": [
+        "black bag"
+      ],
+      "merged": false,
+      "family": "blackbag"
+    },
+    {
+      "new_id": "o53",
+      "old_ids": [
+        "o45"
+      ],
+      "names": [
+        "cardboard box"
+      ],
+      "merged": false,
+      "family": "cardboardbox"
+    },
+    {
+      "new_id": "o54",
+      "old_ids": [
+        "o46"
+      ],
+      "names": [
+        "piano bench"
+      ],
+      "merged": false,
+      "family": "pianobench"
+    },
+    {
+      "new_id": "o55",
+      "old_ids": [
+        "o47"
+      ],
+      "names": [
+        "rug"
+      ],
+      "merged": false,
+      "family": "rug"
+    },
+    {
+      "new_id": "o56",
+      "old_ids": [
+        "o48"
+      ],
+      "names": [
+        "guitar"
+      ],
+      "merged": false,
+      "family": "guitar"
+    },
+    {
+      "new_id": "o57",
+      "old_ids": [
+        "o49"
+      ],
+      "names": [
+        "book"
+      ],
+      "merged": false,
+      "family": "book"
+    },
+    {
+      "new_id": "o58",
+      "old_ids": [
+        "o50"
+      ],
+      "names": [
+        "rug"
+      ],
+      "merged": false,
+      "family": "rug"
+    },
+    {
+      "new_id": "o59",
+      "old_ids": [
+        "o51"
+      ],
+      "names": [
+        "slippers"
+      ],
+      "merged": false,
+      "family": "slippers"
+    },
+    {
+      "new_id": "o60",
+      "old_ids": [
+        "o52"
+      ],
+      "names": [
+        "TV stand"
+      ],
+      "merged": false,
+      "family": "tvstand"
+    },
+    {
+      "new_id": "o61",
+      "old_ids": [
+        "o53"
+      ],
+      "names": [
+        "tablet"
+      ],
+      "merged": false,
+      "family": "tablet"
+    },
+    {
+      "new_id": "o62",
+      "old_ids": [
+        "o54"
+      ],
+      "names": [
+        "small plant"
+      ],
+      "merged": false,
+      "family": "smallplant"
+    },
+    {
+      "new_id": "o63",
+      "old_ids": [
+        "o55",
+        "o99"
+      ],
+      "names": [
+        "window"
+      ],
+      "merged": true,
+      "family": "window"
+    },
+    {
+      "new_id": "o64",
+      "old_ids": [
+        "o56"
+      ],
+      "names": [
+        "TV"
+      ],
+      "merged": false,
+      "family": "tv"
+    },
+    {
+      "new_id": "o65",
+      "old_ids": [
+        "o57"
+      ],
+      "names": [
+        "framed picture"
+      ],
+      "merged": false,
+      "family": "framedpicture"
+    },
+    {
+      "new_id": "o66",
+      "old_ids": [
+        "o58"
+      ],
+      "names": [
+        "cabinet"
+      ],
+      "merged": false,
+      "family": "cabinet"
+    },
+    {
+      "new_id": "o67",
+      "old_ids": [
+        "o59"
+      ],
+      "names": [
+        "window"
+      ],
+      "merged": false,
+      "family": "window"
+    },
+    {
+      "new_id": "o68",
+      "old_ids": [
+        "o60"
+      ],
+      "names": [
+        "TV"
+      ],
+      "merged": false,
+      "family": "tv"
+    },
+    {
+      "new_id": "o69",
+      "old_ids": [
+        "o61"
+      ],
+      "names": [
+        "left framed picture"
+      ],
+      "merged": false,
+      "family": "leftframedpicture"
+    },
+    {
+      "new_id": "o70",
+      "old_ids": [
+        "o62"
+      ],
+      "names": [
+        "wall decoration"
+      ],
+      "merged": false,
+      "family": "walldecoration"
+    },
+    {
+      "new_id": "o71",
+      "old_ids": [
+        "o63"
+      ],
+      "names": [
+        "side table"
+      ],
+      "merged": false,
+      "family": "sidetable"
+    },
+    {
+      "new_id": "o72",
+      "old_ids": [
+        "o64"
+      ],
+      "names": [
+        "side table"
+      ],
+      "merged": false,
+      "family": "sidetable"
+    },
+    {
+      "new_id": "o73",
+      "old_ids": [
+        "o65"
+      ],
+      "names": [
+        "rug"
+      ],
+      "merged": false,
+      "family": "rug"
+    },
+    {
+      "new_id": "o74",
+      "old_ids": [
+        "o66"
+      ],
+      "names": [
+        "footstool"
+      ],
+      "merged": false,
+      "family": "footstool"
+    },
+    {
+      "new_id": "o75",
+      "old_ids": [
+        "o67"
+      ],
+      "names": [
+        "small plant"
+      ],
+      "merged": false,
+      "family": "smallplant"
+    },
+    {
+      "new_id": "o76",
+      "old_ids": [
+        "o68"
+      ],
+      "names": [
+        "mat"
+      ],
+      "merged": false,
+      "family": "mat"
+    },
+    {
+      "new_id": "o77",
+      "old_ids": [
+        "o69"
+      ],
+      "names": [
+        "electronic device"
+      ],
+      "merged": false,
+      "family": "electronicdevice"
+    },
+    {
+      "new_id": "o78",
+      "old_ids": [
+        "o70"
+      ],
+      "names": [
+        "mat"
+      ],
+      "merged": false,
+      "family": "mat"
+    },
+    {
+      "new_id": "o79",
+      "old_ids": [
+        "o71"
+      ],
+      "names": [
+        "shelf"
+      ],
+      "merged": false,
+      "family": "shelf"
+    },
+    {
+      "new_id": "o80",
+      "old_ids": [
+        "o72"
+      ],
+      "names": [
+        "cabinet"
+      ],
+      "merged": false,
+      "family": "cabinet"
+    },
+    {
+      "new_id": "o81",
+      "old_ids": [
+        "o73"
+      ],
+      "names": [
+        "stereo"
+      ],
+      "merged": false,
+      "family": "stereo"
+    },
+    {
+      "new_id": "o82",
+      "old_ids": [
+        "o74"
+      ],
+      "names": [
+        "picture frame"
+      ],
+      "merged": false,
+      "family": "pictureframe"
+    },
+    {
+      "new_id": "o83",
+      "old_ids": [
+        "o75"
+      ],
+      "names": [
+        "glass"
+      ],
+      "merged": false,
+      "family": "glass"
+    },
+    {
+      "new_id": "o84",
+      "old_ids": [
+        "o76"
+      ],
+      "names": [
+        "keyboard"
+      ],
+      "merged": false,
+      "family": "keyboard"
+    },
+    {
+      "new_id": "o85",
+      "old_ids": [
+        "o77"
+      ],
+      "names": [
+        "bag"
+      ],
+      "merged": false,
+      "family": "bag"
+    },
+    {
+      "new_id": "o86",
+      "old_ids": [
+        "o78"
+      ],
+      "names": [
+        "clothing"
+      ],
+      "merged": false,
+      "family": "clothing"
+    },
+    {
+      "new_id": "o87",
+      "old_ids": [
+        "o79"
+      ],
+      "names": [
+        "media player"
+      ],
+      "merged": false,
+      "family": "mediaplayer"
+    },
+    {
+      "new_id": "o88",
+      "old_ids": [
+        "o80"
+      ],
+      "names": [
+        "flower pot"
+      ],
+      "merged": false,
+      "family": "flowerpot"
+    },
+    {
+      "new_id": "o89",
+      "old_ids": [
+        "o81"
+      ],
+      "names": [
+        "remote control"
+      ],
+      "merged": false,
+      "family": "remotecontrol"
+    },
+    {
+      "new_id": "o90",
+      "old_ids": [
+        "o83"
+      ],
+      "names": [
+        "stack of papers"
+      ],
+      "merged": false,
+      "family": "stackofpapers"
+    },
+    {
+      "new_id": "o91",
+      "old_ids": [
+        "o84"
+      ],
+      "names": [
+        "blind"
+      ],
+      "merged": false,
+      "family": "blind"
+    },
+    {
+      "new_id": "o92",
+      "old_ids": [
+        "o85"
+      ],
+      "names": [
+        "speaker"
+      ],
+      "merged": false,
+      "family": "speaker"
+    },
+    {
+      "new_id": "o93",
+      "old_ids": [
+        "o86"
+      ],
+      "names": [
+        "teddy bear"
+      ],
+      "merged": false,
+      "family": "teddybear"
+    },
+    {
+      "new_id": "o94",
+      "old_ids": [
+        "o87"
+      ],
+      "names": [
+        "curtains"
+      ],
+      "merged": false,
+      "family": "curtains"
+    },
+    {
+      "new_id": "o95",
+      "old_ids": [
+        "o88"
+      ],
+      "names": [
+        "TV stand"
+      ],
+      "merged": false,
+      "family": "tvstand"
+    },
+    {
+      "new_id": "o96",
+      "old_ids": [
+        "o89"
+      ],
+      "names": [
+        "door"
+      ],
+      "merged": false,
+      "family": "door"
+    },
+    {
+      "new_id": "o97",
+      "old_ids": [
+        "o90"
+      ],
+      "names": [
+        "sofa"
+      ],
+      "merged": false,
+      "family": "sofa"
+    },
+    {
+      "new_id": "o98",
+      "old_ids": [
+        "o91"
+      ],
+      "names": [
+        "curtains"
+      ],
+      "merged": false,
+      "family": "curtains"
+    },
+    {
+      "new_id": "o99",
+      "old_ids": [
+        "o92"
+      ],
+      "names": [
+        "speaker"
+      ],
+      "merged": false,
+      "family": "speaker"
+    },
+    {
+      "new_id": "o100",
+      "old_ids": [
+        "o93"
+      ],
+      "names": [
+        "mirror"
+      ],
+      "merged": false,
+      "family": "mirror"
+    },
+    {
+      "new_id": "o101",
+      "old_ids": [
+        "o94"
+      ],
+      "names": [
+        "sofa"
+      ],
+      "merged": false,
+      "family": "sofa"
+    },
+    {
+      "new_id": "o102",
+      "old_ids": [
+        "o95"
+      ],
+      "names": [
+        "dog"
+      ],
+      "merged": false,
+      "family": "dog"
+    },
+    {
+      "new_id": "o103",
+      "old_ids": [
+        "o96"
+      ],
+      "names": [
+        "wall switch"
+      ],
+      "merged": false,
+      "family": "wallswitch"
+    },
+    {
+      "new_id": "o104",
+      "old_ids": [
+        "o97"
+      ],
+      "names": [
+        "office chair"
+      ],
+      "merged": false,
+      "family": "officechair"
+    },
+    {
+      "new_id": "o105",
+      "old_ids": [
+        "o98"
+      ],
+      "names": [
+        "floor lamp"
+      ],
+      "merged": false,
+      "family": "floorlamp"
+    }
+  ],
+  "edges": [
+    {
+      "a": "o02",
+      "b": "o41",
+      "distance_h": 0.23951465289432544,
+      "aabb_iou": 0.0
+    },
+    {
+      "a": "o06",
+      "b": "o82",
+      "distance_h": 0.4544584349118892,
+      "aabb_iou": 0.22361396626399277
+    },
+    {
+      "a": "o55",
+      "b": "o99",
+      "distance_h": 0.31927916197951756,
+      "aabb_iou": 0.49392992044523487
+    }
+  ],
+  "unmapped_old_ids": []
+}

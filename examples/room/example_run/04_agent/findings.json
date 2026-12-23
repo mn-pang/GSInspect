@@ -1,0 +1,1183 @@
+{
+  "scene": "room",
+  "findings": [
+    {
+      "id": "F001",
+      "target_id": "o68",
+      "type": "ghosting",
+      "severity": "low",
+      "location": [
+        -0.5065555192038693,
+        -0.405152276318729,
+        0.464698129267514
+      ],
+      "status": "suspected",
+      "evidence_views": [
+        "o68_zoom01",
+        "o68_zoom04",
+        "o68_v01_e+00"
+      ],
+      "hypothesis": "The glossy screen reflects the bright shelf/wall, and these view-dependent reflections were reconstructed as semi-transparent Gaussians smeared across the panel at slightly varying depths, producing a ghost-like haze that shifts between eye-level and elevated views.",
+      "measurements": [
+        "m01",
+        "m03"
+      ],
+      "contrast_view": null,
+      "evidence_bbox": [
+        140,
+        150,
+        430,
+        290
+      ],
+      "measurement_flags": [
+        "multi_layer",
+        "depth_inconsistent"
+      ],
+      "location_basis": "bbox_backprojection"
+    },
+    {
+      "id": "F002",
+      "target_id": "o33",
+      "type": "needle_artifact",
+      "severity": "medium",
+      "location": [
+        -0.6424001897722138,
+        -0.00014512843758728022,
+        0.2807445986587613
+      ],
+      "status": "confirmed",
+      "evidence_views": [
+        "o33_a000_e+30",
+        "o33_v00_e+20"
+      ],
+      "hypothesis": "The frame region is only observed from one oblique survey direction, so the frame's thin planar Gaussians were elongated into radiating needle-like streaks during optimisation. These streaks smear outward from the frame area and raise the local long-needle fraction above the scene baseline.",
+      "measurements": [
+        "m04"
+      ],
+      "contrast_view": null,
+      "evidence_bbox": [
+        325,
+        190,
+        400,
+        340
+      ],
+      "measurement_flags": [
+        "needle_abnormal"
+      ],
+      "location_basis": "bbox_backprojection"
+    },
+    {
+      "id": "F003",
+      "target_id": "o33",
+      "type": "suspected_unobserved_region",
+      "severity": "medium",
+      "location": [
+        -0.549597984194946,
+        -0.01111937015312335,
+        0.29254712821733314
+      ],
+      "status": "suspected",
+      "evidence_views": [
+        "o33_a000_e+30",
+        "o33_v00_e+20",
+        "o33_v00_e+00"
+      ],
+      "hypothesis": "The portrait frame sits right behind the TV edge and was captured from only one survey viewpoint, so most of the frame surface is unobserved from other directions. The model fills this gap with a faint, diffuse multi-depth haze instead of a coherent frame with wood/glass/paper structure.",
+      "measurements": [
+        "m03",
+        "m02"
+      ],
+      "contrast_view": null,
+      "evidence_bbox": [
+        310,
+        150,
+        410,
+        450
+      ],
+      "measurement_flags": [
+        "multi_layer",
+        "diffuse_depth"
+      ],
+      "location_basis": "bbox_backprojection"
+    },
+    {
+      "id": "F004",
+      "target_id": "o26",
+      "type": "floater",
+      "severity": "low",
+      "location": [
+        -0.621095659297727,
+        -0.33912186948331746,
+        0.435213805493362
+      ],
+      "status": "suspected",
+      "evidence_views": [
+        "o26_v01_e+00",
+        "o26_zoom04",
+        "o26_a035_e+20"
+      ],
+      "hypothesis": "The glossy black screen reflects the room, so the reconstruction filled the upper panel with diffuse, low-opacity Gaussians spread along the view ray instead of a single opaque surface, producing a hazy layered cloud (depth spread p90 0.36 at the 95th scene percentile). Because the target is a reflective glass panel, part of this multi-layer response is expected, so it is reported as suspected.",
+      "measurements": [
+        "m06",
+        "m02"
+      ],
+      "contrast_view": null,
+      "evidence_bbox": [
+        350,
+        20,
+        640,
+        240
+      ],
+      "measurement_flags": [
+        "multi_layer",
+        "diffuse_depth"
+      ],
+      "location_basis": "bbox_backprojection"
+    },
+    {
+      "id": "F005",
+      "target_id": "o64",
+      "type": "floater",
+      "severity": "medium",
+      "location": [
+        -0.6156240069940446,
+        -0.2709947329679814,
+        0.41090429929200545
+      ],
+      "status": "confirmed",
+      "evidence_views": [
+        "o64_v00_e+10",
+        "o64_a030_e+00"
+      ],
+      "hypothesis": "The dark glossy screen was likely reconstructed with a diffuse cloud of view-dependent Gaussians instead of a single planar surface, producing a hazy floating layer in front of or behind the screen. This creates multi-layer depth and depth-inconsistent reprojection between viewpoints.",
+      "measurements": [
+        "m04",
+        "m02"
+      ],
+      "contrast_view": null,
+      "evidence_bbox": [
+        60,
+        130,
+        350,
+        330
+      ],
+      "measurement_flags": [
+        "multi_layer",
+        "diffuse_depth",
+        "depth_inconsistent"
+      ],
+      "location_basis": "bbox_backprojection"
+    },
+    {
+      "id": "F006",
+      "target_id": "r25",
+      "type": "hole",
+      "severity": "medium",
+      "location": [
+        0.17671070464855024,
+        1.0154596984918096,
+        0.9894371374294482
+      ],
+      "status": "confirmed",
+      "evidence_views": [
+        "r25_zoom01",
+        "r25_zoom01_depth",
+        "r25_zoom01_alpha"
+      ],
+      "hypothesis": "The camera views were pitched horizontally so the top of the wall near the ceiling was never captured, leaving a void with near-zero Gaussian opacity where background shows through instead of wall/ceiling geometry.",
+      "measurements": [
+        "m01"
+      ],
+      "contrast_view": null,
+      "evidence_bbox": [
+        40,
+        10,
+        340,
+        240
+      ],
+      "measurement_flags": [
+        "alpha_hole"
+      ],
+      "location_basis": "target_center"
+    },
+    {
+      "id": "F007",
+      "target_id": "r21",
+      "type": "floater",
+      "severity": "high",
+      "location": [
+        0.5945343656312672,
+        -1.016300679961773,
+        0.9665905855698873
+      ],
+      "status": "confirmed",
+      "evidence_views": [
+        "r21_zoom01"
+      ],
+      "hypothesis": "This patch near the wall corner has no coherent surface: ~40% of rays carry multiple depth layers with large depth spread, so a cluster of low-opacity Gaussians floats in mid-air in front of the corner, likely residual from poor observation/featureless corner geometry during capture.",
+      "measurements": [
+        "m01"
+      ],
+      "contrast_view": null,
+      "evidence_bbox": [
+        180,
+        0,
+        470,
+        340
+      ],
+      "measurement_flags": [
+        "multi_layer",
+        "diffuse_depth"
+      ],
+      "location_basis": "bbox_backprojection"
+    },
+    {
+      "id": "F008",
+      "target_id": "r21",
+      "type": "needle_artifact",
+      "severity": "medium",
+      "location": [
+        0.5405353556482685,
+        -1.1977733462212363,
+        0.9436181128928911
+      ],
+      "status": "suspected",
+      "evidence_views": [
+        "r21_zoom01"
+      ],
+      "hypothesis": "Thin, heavily elongated splats (anisotropy p95 about 215) stick out from the floating patch as yellowish streaks and a dark spiky band at the corner, possibly due to weakly constrained, under-observed Gaussians near the wall corner stretching along view rays.",
+      "measurements": [
+        "m02"
+      ],
+      "contrast_view": null,
+      "evidence_bbox": [
+        230,
+        20,
+        560,
+        420
+      ],
+      "measurement_flags": [
+        "sparse"
+      ],
+      "location_basis": "bbox_backprojection"
+    },
+    {
+      "id": "F009",
+      "target_id": "o61",
+      "type": "ghosting",
+      "severity": "medium",
+      "location": [
+        0.620817489607016,
+        0.282822317879616,
+        0.14589610887243964
+      ],
+      "status": "confirmed",
+      "evidence_views": [
+        "o61_v04_e+30",
+        "o61_a160_e+15"
+      ],
+      "hypothesis": "The thin pole/stand was only observed from a single survey view, so its Gaussians are spread and duplicated along neighbouring rays; from the azimuth 180 side this yields a wide, ragged, multi-strand silhouette that does not reproject onto the thin rod seen from azimuth 160.",
+      "measurements": [
+        "m04"
+      ],
+      "contrast_view": null,
+      "evidence_bbox": [
+        270,
+        195,
+        360,
+        400
+      ],
+      "measurement_flags": [
+        "depth_inconsistent"
+      ],
+      "location_basis": "bbox_backprojection"
+    },
+    {
+      "id": "F010",
+      "target_id": "r03",
+      "type": "hole",
+      "severity": "high",
+      "location": [
+        -0.29870780204565156,
+        1.4781121688754186,
+        1.1523689106042294
+      ],
+      "status": "confirmed",
+      "evidence_views": [
+        "r03_zoom01"
+      ],
+      "hypothesis": "Gaussian coverage is missing in the wall/ceiling area directly above the window, probably because no capture view observed that upper corner, so the background shows through as a dark hole.",
+      "measurements": [
+        "m04"
+      ],
+      "contrast_view": null,
+      "evidence_bbox": [
+        220,
+        0,
+        420,
+        150
+      ],
+      "measurement_flags": [
+        "alpha_hole"
+      ],
+      "location_basis": "bbox_backprojection"
+    },
+    {
+      "id": "F011",
+      "target_id": "r03",
+      "type": "floater",
+      "severity": "medium",
+      "location": [
+        -0.30283446411900866,
+        1.600525048984843,
+        1.0198543699599179
+      ],
+      "status": "suspected",
+      "evidence_views": [
+        "r03_zoom01"
+      ],
+      "hypothesis": "The brown smeared mass above the window consists of overlapping, partly transparent Gaussian layers and detached patches, suggesting a floater cloud caused by poor observation of this upper wall area rather than a coherent surface.",
+      "measurements": [
+        "m03"
+      ],
+      "contrast_view": null,
+      "evidence_bbox": [
+        160,
+        60,
+        540,
+        350
+      ],
+      "measurement_flags": [
+        "multi_layer"
+      ],
+      "location_basis": "bbox_backprojection"
+    },
+    {
+      "id": "F012",
+      "target_id": "r01",
+      "type": "floater",
+      "severity": "medium",
+      "location": [
+        0.6674014744079706,
+        0.7769815937451217,
+        0.5264926034012789
+      ],
+      "status": "confirmed",
+      "evidence_views": [
+        "r01_zoom01"
+      ],
+      "hypothesis": "This smeared foreground patch behaves like a semi-transparent floating haze: 21% of pixels have two or more depth layers and 42% of its Gaussians are low-opacity, so it is a diffuse volume in front of the wall rather than a coherent surface. It is likely an object extremely close to the s01 camera that was never properly resolved during capture.",
+      "measurements": [
+        "m02",
+        "m01"
+      ],
+      "contrast_view": null,
+      "evidence_bbox": [
+        130,
+        20,
+        340,
+        470
+      ],
+      "measurement_flags": [
+        "multi_layer"
+      ],
+      "location_basis": "bbox_backprojection"
+    },
+    {
+      "id": "F013",
+      "target_id": "r01",
+      "type": "blur",
+      "severity": "medium",
+      "location": [
+        0.6601134630562905,
+        0.8155884681348813,
+        0.5260479236102455
+      ],
+      "status": "suspected",
+      "evidence_views": [
+        "r01_zoom01"
+      ],
+      "hypothesis": "The whole region is rendered as long, smeared streaks with only a few thin colored slivers, typical of an out-of-focus object right in front of the camera whose texture was never reconstructed sharply.",
+      "measurements": [
+        "m01"
+      ],
+      "contrast_view": null,
+      "evidence_bbox": [
+        20,
+        20,
+        340,
+        470
+      ],
+      "measurement_flags": [],
+      "location_basis": "bbox_backprojection"
+    },
+    {
+      "id": "F014",
+      "target_id": "r11",
+      "type": "floater",
+      "severity": "medium",
+      "location": [
+        0.3495229602558664,
+        0.5080098575290957,
+        0.922407470884482
+      ],
+      "status": "confirmed",
+      "evidence_views": [
+        "r11_a250_e-30"
+      ],
+      "hypothesis": "The ceiling band here has very sparse, low-opacity, strongly elongated Gaussians (only ~7% valid pixels in the bbox), so instead of a coherent ceiling surface the reconstruction shows diffuse smeared cloud and streaks floating in mid-air above the room, with 28.6% of pixels having multiple depth layers separated by ~0.13H.",
+      "measurements": [
+        "m01"
+      ],
+      "contrast_view": null,
+      "evidence_bbox": [
+        400,
+        180,
+        510,
+        270
+      ],
+      "measurement_flags": [
+        "multi_layer"
+      ],
+      "location_basis": "bbox_backprojection"
+    },
+    {
+      "id": "F015",
+      "target_id": "r23",
+      "type": "floater",
+      "severity": "medium",
+      "location": [
+        0.674957810921331,
+        0.7543402466519548,
+        0.34619370216141665
+      ],
+      "status": "confirmed",
+      "evidence_views": [
+        "r23_v05_e+00",
+        "r23_v04_e+00"
+      ],
+      "hypothesis": "The dark space behind the door opening was observed from only one side, so the sliver of Gaussians placed there drifted into a diffuse mid-air haze with colored blobs that have no consistent depth across viewpoints.",
+      "measurements": [
+        "m02",
+        "m03"
+      ],
+      "contrast_view": null,
+      "evidence_bbox": [
+        335,
+        20,
+        480,
+        440
+      ],
+      "measurement_flags": [
+        "multi_layer",
+        "depth_inconsistent"
+      ],
+      "location_basis": "bbox_backprojection"
+    },
+    {
+      "id": "F016",
+      "target_id": "r23",
+      "type": "blur",
+      "severity": "medium",
+      "location": [
+        0.674957810921331,
+        0.7543402466519548,
+        0.34619370216141665
+      ],
+      "status": "suspected",
+      "evidence_views": [
+        "r23_v05_e+00",
+        "r23_zoom04"
+      ],
+      "hypothesis": "The interior beyond the door opening appears to be covered by very few training views, so the Gaussians there were stretched along the viewing rays and dissolve into a smeared dark blur with no recoverable detail.",
+      "measurements": [
+        "m01",
+        "m04"
+      ],
+      "contrast_view": null,
+      "evidence_bbox": [
+        335,
+        20,
+        480,
+        440
+      ],
+      "measurement_flags": [],
+      "location_basis": "bbox_backprojection"
+    },
+    {
+      "id": "F017",
+      "target_id": "r09",
+      "type": "blur",
+      "severity": "medium",
+      "location": [
+        1.003113335901783,
+        -0.8161475950773793,
+        0.9095436859225017
+      ],
+      "status": "confirmed",
+      "evidence_views": [
+        "r09_zoom01",
+        "r09_zoom01_depth"
+      ],
+      "hypothesis": "The region contains only 34 Gaussians spread over a large volume (sparse flag) and the depth field is a smooth diffuse gradient across ~1.3 H, so surface texture here is smeared into an amorphous blur with no recoverable detail.",
+      "measurements": [
+        "m01",
+        "m02"
+      ],
+      "contrast_view": null,
+      "evidence_bbox": [
+        150,
+        50,
+        500,
+        450
+      ],
+      "measurement_flags": [
+        "needle_abnormal",
+        "sparse"
+      ],
+      "location_basis": "bbox_backprojection"
+    },
+    {
+      "id": "F018",
+      "target_id": "r09",
+      "type": "suspected_unobserved_region",
+      "severity": "medium",
+      "location": [
+        1.003113335901783,
+        -0.8161475950773793,
+        0.9095436859225017
+      ],
+      "status": "suspected",
+      "evidence_views": [
+        "r09_zoom01",
+        "r09_zoom01_depth"
+      ],
+      "hypothesis": "The upper corner area around this target is only covered in one survey view and every orbit/look_from camera position was rejected as outside free space, so the reconstruction here is likely extrapolated from a single grazing viewpoint and remains essentially unobserved.",
+      "measurements": [
+        "m01",
+        "m02"
+      ],
+      "contrast_view": null,
+      "evidence_bbox": [
+        150,
+        50,
+        500,
+        450
+      ],
+      "measurement_flags": [
+        "needle_abnormal",
+        "sparse"
+      ],
+      "location_basis": "bbox_backprojection"
+    },
+    {
+      "id": "F019",
+      "target_id": "r16",
+      "type": "needle_artifact",
+      "severity": "medium",
+      "location": [
+        -1.8386682686626936,
+        3.295637588021002,
+        1.9281176376946014
+      ],
+      "status": "confirmed",
+      "evidence_views": [
+        "r16_a270_e+00",
+        "r16_a270_e-15"
+      ],
+      "hypothesis": "The capture barely viewed this ceiling-corner area, so the few Gaussians there are stretched by poor multi-view constraints into long thin needles that appear as colored streaks floating above the wall top.",
+      "measurements": [
+        "m03"
+      ],
+      "contrast_view": null,
+      "evidence_bbox": [
+        0,
+        40,
+        150,
+        190
+      ],
+      "measurement_flags": [
+        "needle_abnormal",
+        "sparse"
+      ],
+      "location_basis": "bbox_backprojection"
+    },
+    {
+      "id": "F020",
+      "target_id": "r16",
+      "type": "suspected_unobserved_region",
+      "severity": "medium",
+      "location": [
+        0.06604603577095874,
+        0.9759605825479007,
+        0.9370467801031072
+      ],
+      "status": "suspected",
+      "evidence_views": [
+        "r16_a270_e-15",
+        "r16_a270_e+00"
+      ],
+      "hypothesis": "The ceiling directly above the wall was never captured from a usable viewpoint, so the area above the wall top contains almost no Gaussians and renders as an empty black void with only smeared edges.",
+      "measurements": [
+        "m01",
+        "m03"
+      ],
+      "contrast_view": null,
+      "evidence_bbox": [
+        80,
+        0,
+        430,
+        150
+      ],
+      "measurement_flags": [
+        "needle_abnormal",
+        "sparse"
+      ],
+      "location_basis": "target_center"
+    },
+    {
+      "id": "F021",
+      "target_id": "r19",
+      "type": "ghosting",
+      "severity": "medium",
+      "location": [
+        -0.09284506775782425,
+        -0.4130477351805529,
+        0.8635176546991037
+      ],
+      "status": "confirmed",
+      "evidence_views": [
+        "r19_zoom02"
+      ],
+      "hypothesis": "The narrow band along the wall/ceiling/curtain-top junction was captured from very few viewpoints with thin coverage, so Gaussians were placed along several depth layers and the wall/ceiling and curtain-top contours appear duplicated and smeared instead of forming one coherent surface.",
+      "measurements": [
+        "m01"
+      ],
+      "contrast_view": null,
+      "evidence_bbox": [
+        120,
+        40,
+        560,
+        330
+      ],
+      "measurement_flags": [
+        "multi_layer"
+      ],
+      "location_basis": "bbox_backprojection"
+    },
+    {
+      "id": "F022",
+      "target_id": "r15",
+      "type": "blur",
+      "severity": "medium",
+      "location": [
+        1.0159136709590142,
+        -0.8484152092521406,
+        1.01772766962371
+      ],
+      "status": "confirmed",
+      "evidence_views": [
+        "r15_zoom01"
+      ],
+      "hypothesis": "The upper wall/ceiling corner above the sofa contains only ~17 Gaussians spread over a large patch (density at the ~1.5th scene percentile), so the surface there is covered by a few oversized, low-frequency primitives that smear the whole area into an uninterpretable blur.",
+      "measurements": [
+        "m03",
+        "m01"
+      ],
+      "contrast_view": null,
+      "evidence_bbox": [
+        200,
+        100,
+        480,
+        400
+      ],
+      "measurement_flags": [
+        "sparse",
+        "multi_layer",
+        "diffuse_depth"
+      ],
+      "location_basis": "bbox_backprojection"
+    },
+    {
+      "id": "F023",
+      "target_id": "r15",
+      "type": "suspected_unobserved_region",
+      "severity": "medium",
+      "location": [
+        1.0159136709590142,
+        -0.8484152092521406,
+        1.01772766962371
+      ],
+      "status": "suspected",
+      "evidence_views": [
+        "r15_zoom01"
+      ],
+      "hypothesis": "This top-of-wall area near the ceiling above the sofa was seen from only one grazing survey viewpoint (s02_v07), so the capture likely never covered it properly and the reconstruction left a large diffuse haze with sparse Gaussians.",
+      "measurements": [
+        "m03",
+        "m02"
+      ],
+      "contrast_view": null,
+      "evidence_bbox": [
+        200,
+        100,
+        480,
+        400
+      ],
+      "measurement_flags": [
+        "sparse"
+      ],
+      "location_basis": "bbox_backprojection"
+    },
+    {
+      "id": "F024",
+      "target_id": "r10",
+      "type": "floater",
+      "severity": "medium",
+      "location": [
+        0.36551889155755,
+        0.7841751365009482,
+        0.951937805408451
+      ],
+      "status": "confirmed",
+      "evidence_views": [
+        "r10_zoom01"
+      ],
+      "hypothesis": "The upper wall/ceiling corner was captured from only one station, leaving weakly constrained semi-transparent Gaussians (orange, purple and green streaks) that float in mid-air in front of the surface, producing multi-layer, diffuse depth along the view rays.",
+      "measurements": [
+        "m02"
+      ],
+      "contrast_view": null,
+      "evidence_bbox": [
+        120,
+        180,
+        340,
+        360
+      ],
+      "measurement_flags": [
+        "multi_layer"
+      ],
+      "location_basis": "bbox_backprojection"
+    },
+    {
+      "id": "F025",
+      "target_id": "r10",
+      "type": "hole",
+      "severity": "medium",
+      "location": [
+        0.3369362561611256,
+        0.29004431225818894,
+        0.9636638387015704
+      ],
+      "status": "confirmed",
+      "evidence_views": [
+        "r10_zoom01"
+      ],
+      "hypothesis": "The top of this wall/ceiling corner was outside the captured viewpoints, so almost no Gaussians exist there and the rendered opacity drops, letting the dark background show through as a hole.",
+      "measurements": [
+        "m03"
+      ],
+      "contrast_view": null,
+      "evidence_bbox": [
+        230,
+        0,
+        640,
+        150
+      ],
+      "measurement_flags": [
+        "alpha_hole"
+      ],
+      "location_basis": "bbox_backprojection"
+    },
+    {
+      "id": "F026",
+      "target_id": "r10",
+      "type": "blur",
+      "severity": "medium",
+      "location": [
+        0.29129725325399336,
+        0.5937963264292068,
+        0.9315162842392517
+      ],
+      "status": "suspected",
+      "evidence_views": [
+        "r10_zoom01"
+      ],
+      "hypothesis": "This wall/ceiling corner was observed from only one survey view, so the few Gaussians that cover it have been stretched large and smeared across the surface, turning the texture into a featureless blur.",
+      "measurements": [],
+      "contrast_view": null,
+      "evidence_bbox": [
+        60,
+        100,
+        420,
+        340
+      ],
+      "measurement_flags": [],
+      "location_basis": "bbox_backprojection"
+    },
+    {
+      "id": "F027",
+      "target_id": "r24",
+      "type": "floater",
+      "severity": "medium",
+      "location": [
+        0.6549055645631474,
+        0.7258633852349398,
+        0.44080158778669676
+      ],
+      "status": "confirmed",
+      "evidence_views": [
+        "r24_zoom01"
+      ],
+      "hypothesis": "Bright multicolor streaks hover in mid-air inside the open doorway aperture, with depth_layers reporting a multi-layer region there; this is likely Gaussian splats stretched along the single viewing ray because the doorway interior was only captured from one station.",
+      "measurements": [
+        "m01"
+      ],
+      "contrast_view": null,
+      "evidence_bbox": [
+        350,
+        30,
+        435,
+        460
+      ],
+      "measurement_flags": [
+        "multi_layer"
+      ],
+      "location_basis": "bbox_backprojection"
+    },
+    {
+      "id": "F028",
+      "target_id": "r22",
+      "type": "ghosting",
+      "severity": "medium",
+      "location": [
+        0.6888159282721626,
+        0.669069949932186,
+        0.5024519644508091
+      ],
+      "status": "confirmed",
+      "evidence_views": [
+        "r22_zoom01",
+        "r22_zoom04"
+      ],
+      "hypothesis": "This near-camera region was captured from essentially one viewpoint, so the Gaussians along the view ray are stretched into a diffuse smeared cloud spanning about 0.25 H in depth, producing two or more overlapping depth layers per pixel instead of a single surface.",
+      "measurements": [
+        "m01"
+      ],
+      "contrast_view": null,
+      "evidence_bbox": [
+        20,
+        60,
+        400,
+        470
+      ],
+      "measurement_flags": [
+        "multi_layer"
+      ],
+      "location_basis": "bbox_backprojection"
+    },
+    {
+      "id": "F029",
+      "target_id": "r22",
+      "type": "suspected_unobserved_region",
+      "severity": "medium",
+      "location": [
+        0.692014666324214,
+        0.6755269376325113,
+        0.5023889225035538
+      ],
+      "status": "suspected",
+      "evidence_views": [
+        "r22_zoom01",
+        "r22_zoom04"
+      ],
+      "hypothesis": "The area sits at the frame edge and was seen in only one survey view, so its Gaussian coverage is very sparse and largely unconstrained, leaving a large blurry smear where no consistent surface was observed.",
+      "measurements": [
+        "m03"
+      ],
+      "contrast_view": null,
+      "evidence_bbox": [
+        20,
+        60,
+        380,
+        470
+      ],
+      "measurement_flags": [],
+      "location_basis": "bbox_backprojection"
+    },
+    {
+      "id": "F030",
+      "target_id": "r06",
+      "type": "floater",
+      "severity": "high",
+      "location": [
+        0.06508241787538115,
+        -0.047097692740501906,
+        0.9030279123151148
+      ],
+      "status": "confirmed",
+      "evidence_views": [
+        "r06_a090_e-25",
+        "r06_zoom01"
+      ],
+      "hypothesis": "The ceiling region contains many translucent, smeared Gaussian patches overlaid at different depths (multi-layer depth, low valid-pixel fraction), likely because the camera barely observed the ceiling and the reconstruction hallucinated blurred floater geometry there.",
+      "measurements": [
+        "m02"
+      ],
+      "contrast_view": null,
+      "evidence_bbox": [
+        180,
+        20,
+        520,
+        260
+      ],
+      "measurement_flags": [
+        "multi_layer"
+      ],
+      "location_basis": "bbox_backprojection"
+    },
+    {
+      "id": "F031",
+      "target_id": "r20",
+      "type": "ghosting",
+      "severity": "high",
+      "location": [
+        0.35734807334259205,
+        -0.7867486530233336,
+        0.9950848065479518
+      ],
+      "status": "confirmed",
+      "evidence_views": [
+        "r20_zoom01"
+      ],
+      "hypothesis": "The ceiling/wall band above the window curtains was captured from very few viewpoints, so the reconstruction blends inconsistent depth layers of the ceiling, curtain tops and the bright window into a diffuse dark smear with ghosted contours.",
+      "measurements": [
+        "m01"
+      ],
+      "contrast_view": null,
+      "evidence_bbox": [
+        150,
+        20,
+        450,
+        200
+      ],
+      "measurement_flags": [
+        "multi_layer",
+        "diffuse_depth"
+      ],
+      "location_basis": "bbox_backprojection"
+    },
+    {
+      "id": "F032",
+      "target_id": "r20",
+      "type": "needle_artifact",
+      "severity": "medium",
+      "location": [
+        0.35734807334259205,
+        -0.7867486530233336,
+        0.9950848065479518
+      ],
+      "status": "confirmed",
+      "evidence_views": [
+        "r20_zoom01"
+      ],
+      "hypothesis": "With almost no well-conditioned viewpoints on the curtain-top/ceiling band, elongated Gaussians were stretched along the viewing rays, leaving thin spikes and streaks that poke out of the curtain and ceiling silhouette.",
+      "measurements": [
+        "m02"
+      ],
+      "contrast_view": null,
+      "evidence_bbox": [
+        150,
+        20,
+        450,
+        200
+      ],
+      "measurement_flags": [
+        "needle_abnormal",
+        "sparse"
+      ],
+      "location_basis": "bbox_backprojection"
+    },
+    {
+      "id": "F033",
+      "target_id": "r27",
+      "type": "floater",
+      "severity": "high",
+      "location": [
+        0.7830744815609041,
+        -1.1034001209303257,
+        0.985208157916925
+      ],
+      "status": "confirmed",
+      "evidence_views": [
+        "r27_zoom01",
+        "r27_zoom01_depth"
+      ],
+      "hypothesis": "In the upper wall/ceiling corner the capture coverage is very thin (only one survey view saw it), so stray Gaussians were never pruned and form an unstructured translucent mass floating mid-air in front of the wall, appearing as a blurred smear with multiple depth layers.",
+      "measurements": [
+        "m01",
+        "m03"
+      ],
+      "contrast_view": null,
+      "evidence_bbox": [
+        150,
+        150,
+        430,
+        390
+      ],
+      "measurement_flags": [
+        "multi_layer",
+        "diffuse_depth"
+      ],
+      "location_basis": "bbox_backprojection"
+    },
+    {
+      "id": "F034",
+      "target_id": "r27",
+      "type": "blur",
+      "severity": "medium",
+      "location": [
+        0.8161935700203372,
+        -0.8989056241951108,
+        1.020963222192928
+      ],
+      "status": "suspected",
+      "evidence_views": [
+        "r27_zoom01"
+      ],
+      "hypothesis": "The wall corner above the sofa was only captured from one viewpoint and probably at grazing angle, so the wall texture here is smeared into a soft grey haze instead of being resolved into surface detail.",
+      "measurements": [],
+      "contrast_view": null,
+      "evidence_bbox": [
+        70,
+        90,
+        300,
+        330
+      ],
+      "measurement_flags": [],
+      "location_basis": "bbox_backprojection"
+    },
+    {
+      "id": "F035",
+      "target_id": "o89",
+      "type": "blur",
+      "severity": "medium",
+      "location": [
+        0.3635856497223139,
+        -0.13901747457782157,
+        0.28737790766781995
+      ],
+      "status": "suspected",
+      "evidence_views": [
+        "o89_zoom03",
+        "o89_zoom01"
+      ],
+      "hypothesis": "The remote control was observed from only one distant survey viewpoint (coverage 1/3), so the thin bar is reconstructed from few views and its surface texture smears into vertical streaks, with 60% of local Gaussians being low-opacity and extremely anisotropic.",
+      "measurements": [
+        "m01",
+        "m03"
+      ],
+      "contrast_view": null,
+      "evidence_bbox": [
+        165,
+        195,
+        520,
+        290
+      ],
+      "measurement_flags": [
+        "low_opacity_abnormal"
+      ],
+      "location_basis": "bbox_backprojection"
+    },
+    {
+      "id": "F036",
+      "target_id": "r26",
+      "type": "blur",
+      "severity": "high",
+      "location": [
+        -0.014629230569285556,
+        -0.5740220299140462,
+        0.8833869963576431
+      ],
+      "status": "suspected",
+      "evidence_views": [
+        "r26_zoom01"
+      ],
+      "hypothesis": "The ceiling was only grazed by a single survey view, so the Gaussians there stayed large, strongly anisotropic (anisotropy p95 ~73) and low-opacity (34%), smearing the ceiling texture into featureless blobs.",
+      "measurements": [
+        "m01"
+      ],
+      "contrast_view": null,
+      "evidence_bbox": [
+        0,
+        0,
+        640,
+        300
+      ],
+      "measurement_flags": [],
+      "location_basis": "bbox_backprojection"
+    },
+    {
+      "id": "F037",
+      "target_id": "r26",
+      "type": "floater",
+      "severity": "medium",
+      "location": [
+        -0.02445378929947245,
+        -0.5640385170552205,
+        0.8806340982019294
+      ],
+      "status": "confirmed",
+      "evidence_views": [
+        "r26_zoom01"
+      ],
+      "hypothesis": "Dark, semi-transparent smeared patches hang below the ceiling where duplicate Gaussian layers overlap at different depths along the view rays, producing a floating haze in mid-air.",
+      "measurements": [
+        "m02"
+      ],
+      "contrast_view": null,
+      "evidence_bbox": [
+        60,
+        20,
+        620,
+        260
+      ],
+      "measurement_flags": [
+        "multi_layer"
+      ],
+      "location_basis": "bbox_backprojection"
+    },
+    {
+      "id": "F038",
+      "target_id": "r17",
+      "type": "hole",
+      "severity": "medium",
+      "location": [
+        -0.4338872548889222,
+        0.7243245965584143,
+        1.107138633627153
+      ],
+      "status": "confirmed",
+      "evidence_views": [
+        "r17_zoom01"
+      ],
+      "hypothesis": "The upper band above the cabinet/wall tops was barely covered by the capture, so the Gaussian density is very low (sparse flag, 47% low-opacity pixels) and the black background shows through where the ceiling/upper wall should be, leaving only a few blurry far-away blobs at depth up to ~4.9 H as stray patches.",
+      "measurements": [
+        "m02",
+        "m03"
+      ],
+      "contrast_view": null,
+      "evidence_bbox": [
+        20,
+        40,
+        560,
+        300
+      ],
+      "measurement_flags": [
+        "alpha_hole",
+        "sparse"
+      ],
+      "location_basis": "bbox_backprojection"
+    }
+  ]
+}

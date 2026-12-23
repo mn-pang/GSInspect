@@ -33,8 +33,8 @@ python -m pytest -q
 - All user-facing strings, prompts, reports and documentation are in English;
   Chinese README/design translations live in the `*.zh-CN.md` files.
 - Do not commit API keys, `configs/deepseek.env`, private data or large run
-  outputs. The committed example walkthrough may be regenerated with
-  `python examples/build_walkthrough.py`.
+  outputs. The committed room example lives under `examples/room/`; see its
+  README for provenance and the command sequence.
 - Add or update tests for changed behaviour.
 
 ## Reporting issues

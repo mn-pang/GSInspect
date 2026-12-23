@@ -1,0 +1,6892 @@
+[
+  {
+    "id": "o40_v02_e+10",
+    "pose": [
+      [
+        -1.0,
+        -0.0,
+        0.0,
+        0.27113879098781735
+      ],
+      [
+        -0.0,
+        0.1736481776669303,
+        -0.9848077530122081,
+        -0.007903416816937986
+      ],
+      [
+        0.0,
+        -0.9848077530122081,
+        -0.1736481776669303,
+        0.29474152792402947
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "orbit",
+    "target_id": "o40",
+    "images": {
+      "rgb": "04_agent/views/o40/v02_e+10_rgb.png",
+      "depth": "04_agent/views/o40/v02_e+10_depth.npz",
+      "alpha": "04_agent/views/o40/v02_e+10_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 90.0,
+    "elevation_deg": 10.0,
+    "radius_factor": 3.5,
+    "distance": 0.1701989252388692,
+    "geometry_visibility": 0.8888888888888888,
+    "target_centre_px": [
+      320.0,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.89 >= 0.50"
+  },
+  {
+    "id": "o40_zoom01",
+    "pose": [
+      [
+        -0.9993778095567915,
+        -0.0007321209850183239,
+        -0.03526269649832186,
+        0.27113879098781735
+      ],
+      [
+        0.035270295795037855,
+        -0.020744523113444102,
+        -0.9991624847817927,
+        -0.007903416816937986
+      ],
+      [
+        0.0,
+        -0.9997845411685754,
+        0.020757438193113348,
+        0.29474152792402947
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "zoom",
+    "target_id": "o40",
+    "images": {
+      "rgb": "04_agent/views/o40/zoom01_rgb.png",
+      "depth": "04_agent/views/o40/zoom01_depth.npz",
+      "alpha": "04_agent/views/o40/zoom01_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 90.0,
+    "elevation_deg": 9.999999999999998,
+    "radius_factor": null,
+    "distance": 0.1701989252388692,
+    "geometry_visibility": 0.5555555555555556,
+    "target_centre_px": [
+      284.04208749196584,
+      440.874805501875
+    ],
+    "zoom_of": "o40_v02_e+10",
+    "zoom_bbox": [
+      285,
+      30,
+      385,
+      285
+    ],
+    "zoom_required_fov_deg": 50.23331790202686,
+    "target_visible": null,
+    "visible_basis": "zoom",
+    "note": "Re-rendered from region [285, 30, 385, 285] of o40_v02_e+10, fov 75 deg -> 35 deg"
+  },
+  {
+    "id": "o40_a100_e+05",
+    "pose": [
+      [
+        -0.984807753012208,
+        -0.015134435901338597,
+        0.1729873939250894,
+        0.24519068189905394
+      ],
+      [
+        -0.17364817766693028,
+        0.08583165117743119,
+        -0.9810602621904069,
+        -0.028357598617960528
+      ],
+      [
+        0.0,
+        -0.9961946980917454,
+        -0.08715574274765807,
+        0.27826015612757843
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "look_from",
+    "target_id": "o40",
+    "images": {
+      "rgb": "04_agent/views/o40/a100_e+05_rgb.png",
+      "depth": "04_agent/views/o40/a100_e+05_depth.npz",
+      "alpha": "04_agent/views/o40/a100_e+05_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 100.0,
+    "elevation_deg": 5.0,
+    "radius_factor": 3.0846258239479356,
+    "distance": 0.15,
+    "geometry_visibility": 0.7777777777777778,
+    "target_centre_px": [
+      320.0,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.78 >= 0.50"
+  },
+  {
+    "id": "o40_zoom02",
+    "pose": [
+      [
+        -0.9903346132953775,
+        0.0188911151503391,
+        0.13740625705356987,
+        0.24519068189905394
+      ],
+      [
+        -0.13869878769872176,
+        -0.13488600389044306,
+        -0.9811057090066148,
+        -0.028357598617960528
+      ],
+      [
+        0.0,
+        -0.9906810242065021,
+        0.13620245327142969,
+        0.27826015612757843
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "zoom",
+    "target_id": "o40",
+    "images": {
+      "rgb": "04_agent/views/o40/zoom02_rgb.png",
+      "depth": "04_agent/views/o40/zoom02_depth.npz",
+      "alpha": "04_agent/views/o40/zoom02_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 100.0,
+    "elevation_deg": 4.999999999999995,
+    "radius_factor": null,
+    "distance": 0.15,
+    "geometry_visibility": 0.5555555555555556,
+    "target_centre_px": [
+      283.29207706412967,
+      471.16460647932
+    ],
+    "zoom_of": "o40_a100_e+05",
+    "zoom_bbox": [
+      285,
+      40,
+      385,
+      250
+    ],
+    "zoom_required_fov_deg": 42.219299073962205,
+    "target_visible": null,
+    "visible_basis": "zoom",
+    "note": "Re-rendered from region [285, 40, 385, 250] of o40_a100_e+05, fov 75 deg -> 35 deg"
+  },
+  {
+    "id": "o100_v06_e+00",
+    "pose": [
+      [
+        1.0,
+        0.0,
+        1.8313628744174887e-16,
+        0.08032817304976538
+      ],
+      [
+        -1.8313628744174887e-16,
+        0.0,
+        1.0,
+        0.39492027777717265
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0,
+        0.5002901996995528
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "orbit",
+    "target_id": "o100",
+    "images": {
+      "rgb": "04_agent/views/o100/v06_e+00_rgb.png",
+      "depth": "04_agent/views/o100/v06_e+00_depth.npz",
+      "alpha": "04_agent/views/o100/v06_e+00_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 270.0,
+    "elevation_deg": 0.0,
+    "radius_factor": 2.5,
+    "distance": 0.8335631786492069,
+    "geometry_visibility": 0.6666666666666666,
+    "target_centre_px": [
+      320.0,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.67 >= 0.50"
+  },
+  {
+    "id": "o100_v06_e+20",
+    "pose": [
+      [
+        1.0,
+        -6.059650676619629e-17,
+        1.6648753403795353e-16,
+        0.08032817304976539
+      ],
+      [
+        -1.77172333117517e-16,
+        -0.3420201433256687,
+        0.9396926207859084,
+        0.44519028849087394
+      ],
+      [
+        0.0,
+        -0.9396926207859084,
+        -0.3420201433256687,
+        0.7853855975321545
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "orbit",
+    "target_id": "o100",
+    "images": {
+      "rgb": "04_agent/views/o100/v06_e+20_rgb.png",
+      "depth": "04_agent/views/o100/v06_e+20_depth.npz",
+      "alpha": "04_agent/views/o100/v06_e+20_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 270.0,
+    "elevation_deg": 20.0,
+    "radius_factor": 2.5,
+    "distance": 0.8335631786492069,
+    "geometry_visibility": 0.6666666666666666,
+    "target_centre_px": [
+      320.0,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.67 >= 0.50"
+  },
+  {
+    "id": "o100_zoom01",
+    "pose": [
+      [
+        1.0,
+        -6.386321046559565e-18,
+        1.7755340004237273e-16,
+        0.08032817304976538
+      ],
+      [
+        -1.7766821596199072e-16,
+        -0.035945208387333706,
+        0.999353762185339,
+        0.39492027777717265
+      ],
+      [
+        0.0,
+        -0.999353762185339,
+        -0.035945208387333706,
+        0.5002901996995528
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "zoom",
+    "target_id": "o100",
+    "images": {
+      "rgb": "04_agent/views/o100/zoom01_rgb.png",
+      "depth": "04_agent/views/o100/zoom01_depth.npz",
+      "alpha": "04_agent/views/o100/zoom01_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": -90.00000000000001,
+    "elevation_deg": 0.0,
+    "radius_factor": null,
+    "distance": 0.8335631786492069,
+    "geometry_visibility": 0.4444444444444444,
+    "target_centre_px": [
+      320.0,
+      203.49524569819363
+    ],
+    "zoom_of": "o100_v06_e+00",
+    "zoom_bbox": [
+      160,
+      130,
+      480,
+      380
+    ],
+    "zoom_required_fov_deg": 49.36672936273373,
+    "target_visible": null,
+    "visible_basis": "zoom",
+    "note": "Re-rendered from region [160, 130, 480, 380] of o100_v06_e+00, fov 75 deg -> 35 deg"
+  },
+  {
+    "pose": [
+      [
+        1.0,
+        0.0,
+        1.8313628744174887e-16,
+        0.08032817304976538
+      ],
+      [
+        -1.8313628744174887e-16,
+        0.0,
+        1.0,
+        0.39492027777717265
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0,
+        0.5002901996995528
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "depth",
+    "target_id": "o100",
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 270.0,
+    "elevation_deg": 0.0,
+    "id": "o100_v06_e+00_depth",
+    "images": {
+      "rgb": "04_agent/views/depth/depth02_o100_v06_e+00_depth.png"
+    }
+  },
+  {
+    "pose": [
+      [
+        1.0,
+        0.0,
+        1.8313628744174887e-16,
+        0.08032817304976538
+      ],
+      [
+        -1.8313628744174887e-16,
+        0.0,
+        1.0,
+        0.39492027777717265
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0,
+        0.5002901996995528
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "depth",
+    "target_id": "o100",
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 270.0,
+    "elevation_deg": 0.0,
+    "id": "o100_v06_e+00_alpha",
+    "images": {
+      "rgb": "04_agent/views/depth/depth02_o100_v06_e+00_alpha.png"
+    }
+  },
+  {
+    "id": "o68_v01_e+00",
+    "pose": [
+      [
+        -0.7071067811865475,
+        -0.0,
+        -0.7071067811865476,
+        0.09960162934124905
+      ],
+      [
+        0.7071067811865476,
+        0.0,
+        -0.7071067811865475,
+        0.34871865280909126
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0,
+        0.24242501883856926
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "orbit",
+    "target_id": "o68",
+    "images": {
+      "rgb": "04_agent/views/o68/v01_e+00_rgb.png",
+      "depth": "04_agent/views/o68/v01_e+00_depth.npz",
+      "alpha": "04_agent/views/o68/v01_e+00_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 45.0,
+    "elevation_deg": 0.0,
+    "radius_factor": 2.5,
+    "distance": 1.0914152828423171,
+    "geometry_visibility": 0.5555555555555556,
+    "target_centre_px": [
+      320.0,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.56 >= 0.50"
+  },
+  {
+    "id": "o68_v01_e+20",
+    "pose": [
+      [
+        -0.7071067811865475,
+        0.24184476264797522,
+        -0.6644630243886747,
+        0.198100601394525
+      ],
+      [
+        0.7071067811865476,
+        0.2418447626479752,
+        -0.6644630243886746,
+        0.4472176248623671
+      ],
+      [
+        0.0,
+        -0.9396926207859082,
+        -0.34202014332566866,
+        0.6903682325972347
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "orbit",
+    "target_id": "o68",
+    "images": {
+      "rgb": "04_agent/views/o68/v01_e+20_rgb.png",
+      "depth": "04_agent/views/o68/v01_e+20_depth.npz",
+      "alpha": "04_agent/views/o68/v01_e+20_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 45.0,
+    "elevation_deg": 20.0,
+    "radius_factor": 2.9999999999999996,
+    "distance": 1.3096983394107804,
+    "geometry_visibility": 0.5555555555555556,
+    "target_centre_px": [
+      320.00000000000006,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.56 >= 0.50"
+  },
+  {
+    "id": "o68_zoom01",
+    "pose": [
+      [
+        -0.7560202074359268,
+        -0.13407616354212148,
+        -0.6406692035039335,
+        0.09960162934124905
+      ],
+      [
+        0.6545482762551118,
+        -0.15486144055449463,
+        -0.7399895190344581,
+        0.34871865280909126
+      ],
+      [
+        0.0,
+        -0.9787959524840778,
+        0.2048377001452296,
+        0.24242501883856926
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "zoom",
+    "target_id": "o68",
+    "images": {
+      "rgb": "04_agent/views/o68/zoom01_rgb.png",
+      "depth": "04_agent/views/o68/zoom01_depth.npz",
+      "alpha": "04_agent/views/o68/zoom01_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 45.0,
+    "elevation_deg": 0.0,
+    "radius_factor": null,
+    "distance": 1.0914152828423171,
+    "geometry_visibility": 0.3333333333333333,
+    "target_centre_px": [
+      394.59114273850696,
+      452.39554445148565
+    ],
+    "zoom_of": "o68_v01_e+00",
+    "zoom_bbox": [
+      180,
+      55,
+      400,
+      250
+    ],
+    "zoom_required_fov_deg": 39.44404895187574,
+    "target_visible": null,
+    "visible_basis": "zoom",
+    "note": "Re-rendered from region [180, 55, 400, 250] of o68_v01_e+00, fov 75 deg -> 35 deg"
+  },
+  {
+    "id": "o68_zoom04",
+    "pose": [
+      [
+        -0.7788860090843451,
+        -0.16582832504526626,
+        -0.6048450640166808,
+        0.09960162934124905
+      ],
+      [
+        0.6271655163134061,
+        -0.20594461737450612,
+        -0.7511659135782233,
+        0.34871865280909126
+      ],
+      [
+        0.0,
+        -0.9644105874507751,
+        0.26440918821563336,
+        0.24242501883856926
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "zoom",
+    "target_id": "o68",
+    "images": {
+      "rgb": "04_agent/views/o68/zoom04_rgb.png",
+      "depth": "04_agent/views/o68/zoom04_depth.npz",
+      "alpha": "04_agent/views/o68/zoom04_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 45.0,
+    "elevation_deg": 0.0,
+    "radius_factor": null,
+    "distance": 1.0914152828423171,
+    "geometry_visibility": 0.2222222222222222,
+    "target_centre_px": [
+      433.5556414772444,
+      518.2545336449516
+    ],
+    "zoom_of": "o68_v01_e+00",
+    "zoom_bbox": [
+      170,
+      60,
+      380,
+      190
+    ],
+    "zoom_required_fov_deg": 32.296328047884145,
+    "target_visible": null,
+    "visible_basis": "zoom",
+    "note": "Re-rendered from region [170, 60, 380, 190] of o68_v01_e+00, fov 75 deg -> 35 deg"
+  },
+  {
+    "id": "o38_v02_e+10",
+    "pose": [
+      [
+        -1.0,
+        -0.0,
+        0.0,
+        0.32774524073215305
+      ],
+      [
+        -0.0,
+        0.17364817766693033,
+        -0.9848077530122081,
+        0.1470211703294771
+      ],
+      [
+        0.0,
+        -0.9848077530122081,
+        -0.17364817766693033,
+        0.26145451135445635
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "orbit",
+    "target_id": "o38",
+    "images": {
+      "rgb": "04_agent/views/o38/v02_e+10_rgb.png",
+      "depth": "04_agent/views/o38/v02_e+10_depth.npz",
+      "alpha": "04_agent/views/o38/v02_e+10_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 90.0,
+    "elevation_deg": 10.0,
+    "radius_factor": 1.5,
+    "distance": 0.3089984821485296,
+    "geometry_visibility": 0.6666666666666666,
+    "target_centre_px": [
+      320.0,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.67 >= 0.50"
+  },
+  {
+    "id": "o38_v03_e+35",
+    "pose": [
+      [
+        -0.7071067811865477,
+        -0.4055797876726388,
+        0.5792279653395691,
+        0.14876467862424508
+      ],
+      [
+        -0.7071067811865475,
+        0.4055797876726389,
+        -0.5792279653395692,
+        0.02169763154850876
+      ],
+      [
+        0.0,
+        -0.8191520442889918,
+        -0.573576436351046,
+        0.3850317362561526
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "orbit",
+    "target_id": "o38",
+    "images": {
+      "rgb": "04_agent/views/o38/v03_e+35_rgb.png",
+      "depth": "04_agent/views/o38/v03_e+35_depth.npz",
+      "alpha": "04_agent/views/o38/v03_e+35_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 135.0,
+    "elevation_deg": 35.0,
+    "radius_factor": 1.5,
+    "distance": 0.3089984821485296,
+    "geometry_visibility": 0.5555555555555556,
+    "target_centre_px": [
+      319.99999999999994,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.56 >= 0.50"
+  },
+  {
+    "id": "o38_v04_e+10",
+    "pose": [
+      [
+        -1.368149929686513e-16,
+        -0.17364817766693028,
+        0.984807753012208,
+        -0.07799356045301536
+      ],
+      [
+        -1.0,
+        2.3757674206520178e-17,
+        -1.3473646580383853e-16,
+        -0.15728293055939918
+      ],
+      [
+        0.0,
+        -0.984807753012208,
+        -0.17364817766693028,
+        0.27934018579676956
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "orbit",
+    "target_id": "o38",
+    "images": {
+      "rgb": "04_agent/views/o38/v04_e+10_rgb.png",
+      "depth": "04_agent/views/o38/v04_e+10_depth.npz",
+      "alpha": "04_agent/views/o38/v04_e+10_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 180.0,
+    "elevation_deg": 10.0,
+    "radius_factor": 2.0,
+    "distance": 0.41199797619803946,
+    "geometry_visibility": 0.7777777777777778,
+    "target_centre_px": [
+      320.0,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.78 >= 0.50"
+  },
+  {
+    "id": "o38_v04_e+35",
+    "pose": [
+      [
+        -8.224142681642648e-17,
+        -0.573576436351046,
+        0.8191520442889918,
+        -0.009743743713398367
+      ],
+      [
+        -1.0,
+        4.7171744513791255e-17,
+        -6.736823290191927e-17,
+        -0.1572829305593992
+      ],
+      [
+        0.0,
+        -0.8191520442889918,
+        -0.573576436351046,
+        0.44410981899903124
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "orbit",
+    "target_id": "o38",
+    "images": {
+      "rgb": "04_agent/views/o38/v04_e+35_rgb.png",
+      "depth": "04_agent/views/o38/v04_e+35_depth.npz",
+      "alpha": "04_agent/views/o38/v04_e+35_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 180.0,
+    "elevation_deg": 35.0,
+    "radius_factor": 2.0,
+    "distance": 0.41199797619803946,
+    "geometry_visibility": 0.6666666666666666,
+    "target_centre_px": [
+      320.0,
+      239.99999999999997
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.67 >= 0.50"
+  },
+  {
+    "id": "o38_zoom01",
+    "pose": [
+      [
+        -1.2547544716185085e-16,
+        -0.1854421866812324,
+        0.982655176243876,
+        -0.07799356045301536
+      ],
+      [
+        -1.0,
+        2.326844129649906e-17,
+        -1.232990976451077e-16,
+        -0.15728293055939918
+      ],
+      [
+        0.0,
+        -0.982655176243876,
+        -0.1854421866812324,
+        0.27934018579676956
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "zoom",
+    "target_id": "o38",
+    "images": {
+      "rgb": "04_agent/views/o38/zoom01_rgb.png",
+      "depth": "04_agent/views/o38/zoom01_depth.npz",
+      "alpha": "04_agent/views/o38/zoom01_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 180.0,
+    "elevation_deg": 9.999999999999996,
+    "radius_factor": null,
+    "distance": 0.41199797619803946,
+    "geometry_visibility": 0.1111111111111111,
+    "target_centre_px": [
+      320.0,
+      227.8317485660646
+    ],
+    "zoom_of": "o38_v04_e+10",
+    "zoom_bbox": [
+      170,
+      150,
+      470,
+      340
+    ],
+    "zoom_required_fov_deg": 44.94361493912742,
+    "target_visible": null,
+    "visible_basis": "zoom",
+    "note": "Re-rendered from region [170, 150, 470, 340] of o38_v04_e+10, fov 75 deg -> 35 deg"
+  },
+  {
+    "id": "o51_v03_e-20",
+    "pose": [
+      [
+        -0.7071067811865476,
+        0.24184476264797514,
+        0.6644630243886747,
+        0.30529375760783256
+      ],
+      [
+        -0.7071067811865475,
+        -0.2418447626479752,
+        -0.6644630243886748,
+        0.2731820122950024
+      ],
+      [
+        0.0,
+        -0.9396926207859084,
+        0.3420201433256686,
+        0.17596605872497528
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "orbit",
+    "target_id": "o51",
+    "images": {
+      "rgb": "04_agent/views/o51/v03_e-20_rgb.png",
+      "depth": "04_agent/views/o51/v03_e-20_depth.npz",
+      "alpha": "04_agent/views/o51/v03_e-20_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 135.0,
+    "elevation_deg": -20.0,
+    "radius_factor": 1.820656041326062,
+    "distance": 0.15,
+    "geometry_visibility": 0.6666666666666666,
+    "target_centre_px": [
+      320.0,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.67 >= 0.50"
+  },
+  {
+    "id": "o51_v03_e+20",
+    "pose": [
+      [
+        -0.7071067811865476,
+        -0.24184476264797514,
+        0.6644630243886747,
+        0.30529375760783256
+      ],
+      [
+        -0.7071067811865475,
+        0.2418447626479752,
+        -0.6644630243886748,
+        0.2731820122950024
+      ],
+      [
+        0.0,
+        -0.9396926207859084,
+        -0.3420201433256686,
+        0.2785721017226759
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "orbit",
+    "target_id": "o51",
+    "images": {
+      "rgb": "04_agent/views/o51/v03_e+20_rgb.png",
+      "depth": "04_agent/views/o51/v03_e+20_depth.npz",
+      "alpha": "04_agent/views/o51/v03_e+20_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 135.0,
+    "elevation_deg": 20.0,
+    "radius_factor": 1.820656041326062,
+    "distance": 0.15,
+    "geometry_visibility": 0.7777777777777778,
+    "target_centre_px": [
+      320.0,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.78 >= 0.50"
+  },
+  {
+    "id": "o51_v03_e+50",
+    "pose": [
+      [
+        -0.7071067811865476,
+        -0.5416752204197016,
+        0.4545194776720436,
+        0.3367852896153272
+      ],
+      [
+        -0.7071067811865474,
+        0.5416752204197018,
+        -0.45451947767204376,
+        0.24169048028750773
+      ],
+      [
+        0.0,
+        -0.6427876096865393,
+        -0.7660444431189779,
+        0.3421757466916723
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "orbit",
+    "target_id": "o51",
+    "images": {
+      "rgb": "04_agent/views/o51/v03_e+50_rgb.png",
+      "depth": "04_agent/views/o51/v03_e+50_depth.npz",
+      "alpha": "04_agent/views/o51/v03_e+50_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 135.0,
+    "elevation_deg": 50.0,
+    "radius_factor": 1.820656041326062,
+    "distance": 0.15,
+    "geometry_visibility": 0.7777777777777778,
+    "target_centre_px": [
+      320.0,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.78 >= 0.50"
+  },
+  {
+    "id": "o51_v04_e-20",
+    "pose": [
+      [
+        -1.9691244421617815e-16,
+        0.34202014332566866,
+        0.9396926207859084,
+        0.2640093181482475
+      ],
+      [
+        -1.0,
+        -6.734802239342499e-17,
+        -1.8503717077085943e-16,
+        0.17351255863670118
+      ],
+      [
+        0.0,
+        -0.9396926207859084,
+        0.34202014332566866,
+        0.17596605872497528
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "orbit",
+    "target_id": "o51",
+    "images": {
+      "rgb": "04_agent/views/o51/v04_e-20_rgb.png",
+      "depth": "04_agent/views/o51/v04_e-20_depth.npz",
+      "alpha": "04_agent/views/o51/v04_e-20_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 180.0,
+    "elevation_deg": -20.0,
+    "radius_factor": 1.820656041326062,
+    "distance": 0.15,
+    "geometry_visibility": 0.7777777777777778,
+    "target_centre_px": [
+      320.0,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.78 >= 0.50"
+  },
+  {
+    "id": "o51_v04_e+20",
+    "pose": [
+      [
+        -1.9691244421617815e-16,
+        -0.34202014332566866,
+        0.9396926207859084,
+        0.2640093181482475
+      ],
+      [
+        -1.0,
+        6.734802239342499e-17,
+        -1.8503717077085943e-16,
+        0.17351255863670118
+      ],
+      [
+        0.0,
+        -0.9396926207859084,
+        -0.34202014332566866,
+        0.2785721017226759
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "orbit",
+    "target_id": "o51",
+    "images": {
+      "rgb": "04_agent/views/o51/v04_e+20_rgb.png",
+      "depth": "04_agent/views/o51/v04_e+20_depth.npz",
+      "alpha": "04_agent/views/o51/v04_e+20_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 180.0,
+    "elevation_deg": 20.0,
+    "radius_factor": 1.820656041326062,
+    "distance": 0.15,
+    "geometry_visibility": 0.8888888888888888,
+    "target_centre_px": [
+      320.0,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.89 >= 0.50"
+  },
+  {
+    "id": "o51_v04_e+50",
+    "pose": [
+      [
+        0.0,
+        -0.766044443118978,
+        0.6427876096865393,
+        0.3085450698131529
+      ],
+      [
+        -1.0,
+        -0.0,
+        0.0,
+        0.17351255863670115
+      ],
+      [
+        0.0,
+        -0.6427876096865393,
+        -0.766044443118978,
+        0.3421757466916723
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "orbit",
+    "target_id": "o51",
+    "images": {
+      "rgb": "04_agent/views/o51/v04_e+50_rgb.png",
+      "depth": "04_agent/views/o51/v04_e+50_depth.npz",
+      "alpha": "04_agent/views/o51/v04_e+50_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 180.0,
+    "elevation_deg": 50.0,
+    "radius_factor": 1.820656041326062,
+    "distance": 0.15,
+    "geometry_visibility": 0.8888888888888888,
+    "target_centre_px": [
+      320.0,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.89 >= 0.50"
+  },
+  {
+    "id": "o51_v05_e+20",
+    "pose": [
+      [
+        0.7071067811865475,
+        -0.24184476264797522,
+        0.6644630243886748,
+        0.30529375760783256
+      ],
+      [
+        -0.7071067811865476,
+        -0.2418447626479752,
+        0.6644630243886747,
+        0.07384310497839995
+      ],
+      [
+        0.0,
+        -0.9396926207859084,
+        -0.34202014332566866,
+        0.2785721017226759
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "orbit",
+    "target_id": "o51",
+    "images": {
+      "rgb": "04_agent/views/o51/v05_e+20_rgb.png",
+      "depth": "04_agent/views/o51/v05_e+20_depth.npz",
+      "alpha": "04_agent/views/o51/v05_e+20_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 225.0,
+    "elevation_deg": 20.0,
+    "radius_factor": 1.820656041326062,
+    "distance": 0.15,
+    "geometry_visibility": 0.6666666666666666,
+    "target_centre_px": [
+      320.0,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.67 >= 0.50"
+  },
+  {
+    "id": "o51_v05_e+50",
+    "pose": [
+      [
+        0.7071067811865476,
+        -0.5416752204197018,
+        0.4545194776720437,
+        0.3367852896153272
+      ],
+      [
+        -0.7071067811865476,
+        -0.5416752204197018,
+        0.4545194776720437,
+        0.1053346369858946
+      ],
+      [
+        0.0,
+        -0.6427876096865394,
+        -0.766044443118978,
+        0.3421757466916723
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "orbit",
+    "target_id": "o51",
+    "images": {
+      "rgb": "04_agent/views/o51/v05_e+50_rgb.png",
+      "depth": "04_agent/views/o51/v05_e+50_depth.npz",
+      "alpha": "04_agent/views/o51/v05_e+50_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 225.0,
+    "elevation_deg": 50.0,
+    "radius_factor": 1.820656041326062,
+    "distance": 0.15,
+    "geometry_visibility": 0.6666666666666666,
+    "target_centre_px": [
+      320.0,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.67 >= 0.50"
+  },
+  {
+    "id": "o33_v00_e+00",
+    "pose": [
+      [
+        0.0,
+        -0.0,
+        -1.0,
+        -0.13396801224853983
+      ],
+      [
+        1.0,
+        0.0,
+        0.0,
+        -0.05683562452175439
+      ],
+      [
+        -0.0,
+        -1.0,
+        0.0,
+        0.45162295398857705
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "orbit",
+    "target_id": "o33",
+    "images": {
+      "rgb": "04_agent/views/o33/v00_e+00_rgb.png",
+      "depth": "04_agent/views/o33/v00_e+00_depth.npz",
+      "alpha": "04_agent/views/o33/v00_e+00_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 0.0,
+    "elevation_deg": 0.0,
+    "radius_factor": 3.0,
+    "distance": 0.2772513225605302,
+    "geometry_visibility": 0.8888888888888888,
+    "target_centre_px": [
+      320.0,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.89 >= 0.50"
+  },
+  {
+    "id": "o33_v00_e+20",
+    "pose": [
+      [
+        0.0,
+        0.34202014332566866,
+        -0.9396926207859084,
+        -0.15068831289580614
+      ],
+      [
+        1.0,
+        -0.0,
+        0.0,
+        -0.05683562452175439
+      ],
+      [
+        -0.0,
+        -0.9396926207859084,
+        -0.34202014332566866,
+        0.5464484910679608
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "orbit",
+    "target_id": "o33",
+    "images": {
+      "rgb": "04_agent/views/o33/v00_e+20_rgb.png",
+      "depth": "04_agent/views/o33/v00_e+20_depth.npz",
+      "alpha": "04_agent/views/o33/v00_e+20_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 0.0,
+    "elevation_deg": 20.0,
+    "radius_factor": 3.0,
+    "distance": 0.2772513225605302,
+    "geometry_visibility": 1.0,
+    "target_centre_px": [
+      320.0,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 1.00 >= 0.50"
+  },
+  {
+    "id": "o33_zoom01",
+    "pose": [
+      [
+        -0.048041802817983086,
+        0.1813350180008622,
+        -0.9822472175723509,
+        -0.15068831289580614
+      ],
+      [
+        0.9988453259549238,
+        0.00872173193628778,
+        -0.047243477962926335,
+        -0.05683562452175439
+      ],
+      [
+        0.0,
+        -0.9833827040571024,
+        -0.18154464288802766,
+        0.5464484910679608
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "zoom",
+    "target_id": "o33",
+    "images": {
+      "rgb": "04_agent/views/o33/zoom01_rgb.png",
+      "depth": "04_agent/views/o33/zoom01_depth.npz",
+      "alpha": "04_agent/views/o33/zoom01_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 0.0,
+    "elevation_deg": 19.999999999999996,
+    "radius_factor": null,
+    "distance": 0.2772513225605302,
+    "geometry_visibility": 0.5555555555555556,
+    "target_centre_px": [
+      366.5105437920036,
+      410.95857399844033
+    ],
+    "zoom_of": "o33_v00_e+20",
+    "zoom_bbox": [
+      120,
+      0,
+      480,
+      340
+    ],
+    "zoom_required_fov_deg": 64.0150327794734,
+    "target_visible": null,
+    "visible_basis": "zoom",
+    "note": "Re-rendered from region [120, 0, 480, 340] of o33_v00_e+20, fov 75 deg -> 35 deg"
+  },
+  {
+    "id": "o33_a000_e+30",
+    "pose": [
+      [
+        0.0,
+        0.4999999999999998,
+        -0.8660254037844387,
+        -0.1711126462388172
+      ],
+      [
+        1.0,
+        -0.0,
+        0.0,
+        -0.05683562452175439
+      ],
+      [
+        -0.0,
+        -0.8660254037844387,
+        -0.4999999999999998,
+        0.5902486152688421
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "look_from",
+    "target_id": "o33",
+    "images": {
+      "rgb": "04_agent/views/o33/a000_e+30_rgb.png",
+      "depth": "04_agent/views/o33/a000_e+30_depth.npz",
+      "alpha": "04_agent/views/o33/a000_e+30_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 0.0,
+    "elevation_deg": 30.0,
+    "radius_factor": 3.0,
+    "distance": 0.2772513225605302,
+    "geometry_visibility": 1.0,
+    "target_centre_px": [
+      320.0,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 1.00 >= 0.50"
+  },
+  {
+    "pose": [
+      [
+        0.0,
+        0.4999999999999998,
+        -0.8660254037844387,
+        -0.1711126462388172
+      ],
+      [
+        1.0,
+        -0.0,
+        0.0,
+        -0.05683562452175439
+      ],
+      [
+        -0.0,
+        -0.8660254037844387,
+        -0.4999999999999998,
+        0.5902486152688421
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "depth",
+    "target_id": "o33",
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 0.0,
+    "elevation_deg": 30.0,
+    "id": "o33_a000_e+30_depth",
+    "images": {
+      "rgb": "04_agent/views/depth/depth02_o33_a000_e+30_depth.png"
+    }
+  },
+  {
+    "pose": [
+      [
+        0.0,
+        0.4999999999999998,
+        -0.8660254037844387,
+        -0.1711126462388172
+      ],
+      [
+        1.0,
+        -0.0,
+        0.0,
+        -0.05683562452175439
+      ],
+      [
+        -0.0,
+        -0.8660254037844387,
+        -0.4999999999999998,
+        0.5902486152688421
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "depth",
+    "target_id": "o33",
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 0.0,
+    "elevation_deg": 30.0,
+    "id": "o33_a000_e+30_alpha",
+    "images": {
+      "rgb": "04_agent/views/depth/depth02_o33_a000_e+30_alpha.png"
+    }
+  },
+  {
+    "pose": [
+      [
+        0.0,
+        0.4999999999999998,
+        -0.8660254037844387,
+        -0.1711126462388172
+      ],
+      [
+        1.0,
+        -0.0,
+        0.0,
+        -0.05683562452175439
+      ],
+      [
+        -0.0,
+        -0.8660254037844387,
+        -0.4999999999999998,
+        0.5902486152688421
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "depth",
+    "target_id": "o33",
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 0.0,
+    "elevation_deg": 30.0,
+    "id": "o33_a000_e+30_depth_2",
+    "images": {
+      "rgb": "04_agent/views/depth/depth03_o33_a000_e+30_depth.png"
+    }
+  },
+  {
+    "pose": [
+      [
+        0.0,
+        0.4999999999999998,
+        -0.8660254037844387,
+        -0.1711126462388172
+      ],
+      [
+        1.0,
+        -0.0,
+        0.0,
+        -0.05683562452175439
+      ],
+      [
+        -0.0,
+        -0.8660254037844387,
+        -0.4999999999999998,
+        0.5902486152688421
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "depth",
+    "target_id": "o33",
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 0.0,
+    "elevation_deg": 30.0,
+    "id": "o33_a000_e+30_alpha_2",
+    "images": {
+      "rgb": "04_agent/views/depth/depth03_o33_a000_e+30_alpha.png"
+    }
+  },
+  {
+    "id": "o26_v01_e+00",
+    "pose": [
+      [
+        -0.7071067811865475,
+        -0.0,
+        -0.7071067811865476,
+        -0.0610554527041971
+      ],
+      [
+        0.7071067811865476,
+        0.0,
+        -0.7071067811865475,
+        -0.11282495166121664
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0,
+        0.2845521550909164
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "orbit",
+    "target_id": "o26",
+    "images": {
+      "rgb": "04_agent/views/o26/v01_e+00_rgb.png",
+      "depth": "04_agent/views/o26/v01_e+00_depth.npz",
+      "alpha": "04_agent/views/o26/v01_e+00_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 45.0,
+    "elevation_deg": 0.0,
+    "radius_factor": 2.0,
+    "distance": 0.602163143156318,
+    "geometry_visibility": 0.6666666666666666,
+    "target_centre_px": [
+      320.0,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.67 >= 0.50"
+  },
+  {
+    "id": "o26_v01_e+25",
+    "pose": [
+      [
+        -0.7071067811865475,
+        0.29883623873011983,
+        -0.6408563820557885,
+        -0.10094900128013556
+      ],
+      [
+        0.7071067811865476,
+        0.29883623873011983,
+        -0.6408563820557884,
+        -0.15271850023715505
+      ],
+      [
+        0.0,
+        -0.9063077870366498,
+        -0.42261826174069944,
+        0.5390372959359555
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "orbit",
+    "target_id": "o26",
+    "images": {
+      "rgb": "04_agent/views/o26/v01_e+25_rgb.png",
+      "depth": "04_agent/views/o26/v01_e+25_depth.npz",
+      "alpha": "04_agent/views/o26/v01_e+25_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 45.0,
+    "elevation_deg": 25.0,
+    "radius_factor": 2.0,
+    "distance": 0.602163143156318,
+    "geometry_visibility": 0.6666666666666666,
+    "target_centre_px": [
+      320.0,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.67 >= 0.50"
+  },
+  {
+    "id": "o26_a035_e+20",
+    "pose": [
+      [
+        -0.573576436351046,
+        0.2801664995932355,
+        -0.7697511313200572,
+        0.2431882284663769
+      ],
+      [
+        0.8191520442889918,
+        0.19617469496901108,
+        -0.5389855446957562,
+        -0.027440956774693603
+      ],
+      [
+        0.0,
+        -0.9396926207859083,
+        -0.3420201433256687,
+        0.6089264362221369
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "look_from",
+    "target_id": "o26",
+    "images": {
+      "rgb": "04_agent/views/o26/a035_e+20_rgb.png",
+      "depth": "04_agent/views/o26/a035_e+20_depth.npz",
+      "alpha": "04_agent/views/o26/a035_e+20_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 35.0,
+    "elevation_deg": 20.0,
+    "radius_factor": 3.15,
+    "distance": 0.9484069504712008,
+    "geometry_visibility": 0.7777777777777778,
+    "target_centre_px": [
+      320.0,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.78 >= 0.50"
+  },
+  {
+    "id": "o26_zoom04",
+    "pose": [
+      [
+        -0.4260497426444779,
+        -0.2364471829839256,
+        -0.8732550294453163,
+        -0.0610554527041971
+      ],
+      [
+        0.9046997384727014,
+        -0.11134993984786366,
+        -0.41124150338128934,
+        -0.11282495166121664
+      ],
+      [
+        0.0,
+        -0.9652429334394752,
+        0.26135431782382484,
+        0.2845521550909164
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "zoom",
+    "target_id": "o26",
+    "images": {
+      "rgb": "04_agent/views/o26/zoom04_rgb.png",
+      "depth": "04_agent/views/o26/zoom04_depth.npz",
+      "alpha": "04_agent/views/o26/zoom04_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 44.99999999999999,
+    "elevation_deg": 0.0,
+    "radius_factor": null,
+    "distance": 0.602163143156318,
+    "geometry_visibility": 0.2222222222222222,
+    "target_centre_px": [
+      -58.19240148931226,
+      514.8025284889638
+    ],
+    "zoom_of": "o26_v01_e+00",
+    "zoom_bbox": [
+      300,
+      0,
+      640,
+      240
+    ],
+    "zoom_required_fov_deg": 50.23331790202686,
+    "target_visible": null,
+    "visible_basis": "zoom",
+    "note": "Re-rendered from region [300, 0, 640, 240] of o26_v01_e+00, fov 75 deg -> 35 deg"
+  },
+  {
+    "id": "o64_v00_e+10",
+    "pose": [
+      [
+        0.0,
+        0.1736481776669304,
+        -0.9848077530122081,
+        -0.0866825948238204
+      ],
+      [
+        1.0,
+        -0.0,
+        0.0,
+        -0.12222581334635937
+      ],
+      [
+        -0.0,
+        -0.9848077530122081,
+        -0.1736481776669304,
+        0.49114818974705915
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "orbit",
+    "target_id": "o64",
+    "images": {
+      "rgb": "04_agent/views/o64/v00_e+10_rgb.png",
+      "depth": "04_agent/views/o64/v00_e+10_depth.npz",
+      "alpha": "04_agent/views/o64/v00_e+10_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 0.0,
+    "elevation_deg": 10.0,
+    "radius_factor": 2.5,
+    "distance": 0.3678679533347784,
+    "geometry_visibility": 0.6666666666666666,
+    "target_centre_px": [
+      320.0,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.67 >= 0.50"
+  },
+  {
+    "id": "o64_a030_e+00",
+    "pose": [
+      [
+        -0.49999999999999994,
+        -0.0,
+        -0.8660254037844387,
+        -0.1463079641678421
+      ],
+      [
+        0.8660254037844387,
+        0.0,
+        -0.49999999999999994,
+        0.052511464487660336
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0,
+        0.4272685900284115
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "look_from",
+    "target_id": "o64",
+    "images": {
+      "rgb": "04_agent/views/o64/a030_e+00_rgb.png",
+      "depth": "04_agent/views/o64/a030_e+00_depth.npz",
+      "alpha": "04_agent/views/o64/a030_e+00_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 30.0,
+    "elevation_deg": 0.0,
+    "radius_factor": 2.375,
+    "distance": 0.3494745556680395,
+    "geometry_visibility": 0.5555555555555556,
+    "target_centre_px": [
+      320.0,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.56 >= 0.50"
+  },
+  {
+    "id": "r25_zoom01",
+    "pose": [
+      [
+        0.9942285683064391,
+        0.0442662917857445,
+        0.09772435405193354,
+        -0.010331769231676446
+      ],
+      [
+        -0.10728258928329577,
+        0.41023256616372944,
+        0.9056487661866454,
+        0.07566789990019585
+      ],
+      [
+        0.0,
+        -0.9109059979329703,
+        0.4126139393303858,
+        0.55
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "zoom",
+    "target_id": "r25",
+    "images": {
+      "rgb": "04_agent/views/r25/zoom01_rgb.png",
+      "depth": "04_agent/views/r25/zoom01_depth.npz",
+      "alpha": "04_agent/views/r25/zoom01_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": -101.25623173525769,
+    "elevation_deg": -24.635969843035078,
+    "radius_factor": null,
+    "distance": 1.0541814404965983,
+    "geometry_visibility": 0.1111111111111111,
+    "target_centre_px": [
+      402.23819625111685,
+      233.74754884056824
+    ],
+    "zoom_of": "s06_v02",
+    "zoom_bbox": [
+      170,
+      5,
+      560,
+      95
+    ],
+    "zoom_required_fov_deg": 56.53636039581884,
+    "target_visible": null,
+    "visible_basis": "zoom",
+    "note": "Re-rendered from region [170, 5, 560, 95] of s06_v02, fov 75 deg -> 35 deg"
+  },
+  {
+    "pose": [
+      [
+        0.9942285683064391,
+        0.0442662917857445,
+        0.09772435405193354,
+        -0.010331769231676446
+      ],
+      [
+        -0.10728258928329577,
+        0.41023256616372944,
+        0.9056487661866454,
+        0.07566789990019585
+      ],
+      [
+        0.0,
+        -0.9109059979329703,
+        0.4126139393303858,
+        0.55
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "depth",
+    "target_id": "r25",
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": -101.25623173525769,
+    "elevation_deg": -24.635969843035078,
+    "id": "r25_zoom01_depth",
+    "images": {
+      "rgb": "04_agent/views/depth/depth02_r25_zoom01_depth.png"
+    }
+  },
+  {
+    "pose": [
+      [
+        0.9942285683064391,
+        0.0442662917857445,
+        0.09772435405193354,
+        -0.010331769231676446
+      ],
+      [
+        -0.10728258928329577,
+        0.41023256616372944,
+        0.9056487661866454,
+        0.07566789990019585
+      ],
+      [
+        0.0,
+        -0.9109059979329703,
+        0.4126139393303858,
+        0.55
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "depth",
+    "target_id": "r25",
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": -101.25623173525769,
+    "elevation_deg": -24.635969843035078,
+    "id": "r25_zoom01_alpha",
+    "images": {
+      "rgb": "04_agent/views/depth/depth02_r25_zoom01_alpha.png"
+    }
+  },
+  {
+    "id": "o71_a115_e+28",
+    "pose": [
+      [
+        -0.90630778703665,
+        -0.19840725580126273,
+        0.3731497769021744,
+        0.06949971058110083
+      ],
+      [
+        -0.42261826174069933,
+        0.42548573314511834,
+        -0.8002222789533111,
+        0.08275427416409142
+      ],
+      [
+        0.0,
+        -0.882947592858927,
+        -0.46947156278589075,
+        0.7722195910395173
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "look_from",
+    "target_id": "o71",
+    "images": {
+      "rgb": "04_agent/views/o71/a115_e+28_rgb.png",
+      "depth": "04_agent/views/o71/a115_e+28_depth.npz",
+      "alpha": "04_agent/views/o71/a115_e+28_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 115.0,
+    "elevation_deg": 28.0,
+    "radius_factor": 7.0,
+    "distance": 1.0690889509535297,
+    "geometry_visibility": 0.6666666666666666,
+    "target_centre_px": [
+      320.0,
+      240.00000000000003
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.67 >= 0.50"
+  },
+  {
+    "id": "o71_zoom01",
+    "pose": [
+      [
+        -0.9145464690548093,
+        -0.17472371643470727,
+        0.364796352578565,
+        0.06949971058110083
+      ],
+      [
+        -0.4044808474320888,
+        0.3950569203460841,
+        -0.8248183277227096,
+        0.08275427416409142
+      ],
+      [
+        0.0,
+        -0.9018878270616095,
+        -0.43197030846817264,
+        0.7722195910395173
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 20.0,
+    "purpose": "zoom",
+    "target_id": "o71",
+    "images": {
+      "rgb": "04_agent/views/o71/zoom01_rgb.png",
+      "depth": "04_agent/views/o71/zoom01_depth.npz",
+      "alpha": "04_agent/views/o71/zoom01_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 115.0,
+    "elevation_deg": 27.999999999999996,
+    "radius_factor": null,
+    "distance": 1.06908895095353,
+    "geometry_visibility": 0.5555555555555556,
+    "target_centre_px": [
+      288.0474614669803,
+      316.4453466279832
+    ],
+    "zoom_of": "o71_a115_e+28",
+    "zoom_bbox": [
+      270,
+      175,
+      385,
+      270
+    ],
+    "zoom_required_fov_deg": 19.813219783285977,
+    "target_visible": null,
+    "visible_basis": "zoom",
+    "note": "Re-rendered from region [270, 175, 385, 270] of o71_a115_e+28, fov 75 deg -> 20 deg"
+  },
+  {
+    "id": "r21_zoom01",
+    "pose": [
+      [
+        -0.9689651047790286,
+        0.07525941392989341,
+        0.23546262194984344,
+        0.3396682307683214
+      ],
+      [
+        -0.24719754392098223,
+        -0.29500190312367286,
+        -0.9229665494658217,
+        0.0006678999001956676
+      ],
+      [
+        0.0,
+        -0.9525281611418845,
+        0.30445049225064474,
+        0.55
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "zoom",
+    "target_id": "r21",
+    "images": {
+      "rgb": "04_agent/views/r21/zoom01_rgb.png",
+      "depth": "04_agent/views/r21/zoom01_depth.npz",
+      "alpha": "04_agent/views/r21/zoom01_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 104.362567245815,
+    "elevation_deg": -19.1697311248654,
+    "radius_factor": null,
+    "distance": 1.188757895408638,
+    "geometry_visibility": 0.2222222222222222,
+    "target_centre_px": [
+      319.1493065771204,
+      214.40506844569398
+    ],
+    "zoom_of": "s03_v07",
+    "zoom_bbox": [
+      495,
+      25,
+      640,
+      145
+    ],
+    "zoom_required_fov_deg": 24.881120882324822,
+    "target_visible": null,
+    "visible_basis": "zoom",
+    "note": "Re-rendered from region [495, 25, 640, 145] of s03_v07, fov 75 deg -> 35 deg"
+  },
+  {
+    "id": "o72_a180_e+45",
+    "pose": [
+      [
+        -1.2001123708680504e-16,
+        -0.7071067811865475,
+        0.7071067811865476,
+        0.0008014052660730853
+      ],
+      [
+        -1.0,
+        8.486075956266632e-17,
+        -8.486075956266633e-17,
+        -0.11437154633406184
+      ],
+      [
+        0.0,
+        -0.7071067811865476,
+        -0.7071067811865475,
+        0.40659429990094664
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "look_from",
+    "target_id": "o72",
+    "images": {
+      "rgb": "04_agent/views/o72/a180_e+45_rgb.png",
+      "depth": "04_agent/views/o72/a180_e+45_depth.npz",
+      "alpha": "04_agent/views/o72/a180_e+45_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 180.0,
+    "elevation_deg": 45.0,
+    "radius_factor": 1.775,
+    "distance": 0.4906079516375147,
+    "geometry_visibility": 0.5555555555555556,
+    "target_centre_px": [
+      320.0,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.56 >= 0.50"
+  },
+  {
+    "id": "o72_zoom01",
+    "pose": [
+      [
+        -0.16720376354837024,
+        -0.46250857480603885,
+        0.8707058743836218,
+        0.0008014052660730853
+      ],
+      [
+        -0.9859223607644066,
+        0.07843738762655163,
+        -0.1476640605125749,
+        -0.11437154633406184
+      ],
+      [
+        0.0,
+        -0.8831383778622741,
+        -0.46911257236061277,
+        0.40659429990094664
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "zoom",
+    "target_id": "o72",
+    "images": {
+      "rgb": "04_agent/views/o72/zoom01_rgb.png",
+      "depth": "04_agent/views/o72/zoom01_depth.npz",
+      "alpha": "04_agent/views/o72/zoom01_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 180.0,
+    "elevation_deg": 44.99999999999999,
+    "radius_factor": null,
+    "distance": 0.4906079516375147,
+    "geometry_visibility": 0.1111111111111111,
+    "target_centre_px": [
+      193.34341575744895,
+      558.6264050229211
+    ],
+    "zoom_of": "o72_a180_e+45",
+    "zoom_bbox": [
+      240,
+      30,
+      530,
+      200
+    ],
+    "zoom_required_fov_deg": 43.58793094209931,
+    "target_visible": null,
+    "visible_basis": "zoom",
+    "note": "Re-rendered from region [240, 30, 530, 200] of o72_a180_e+45, fov 75 deg -> 35 deg"
+  },
+  {
+    "pose": [
+      [
+        -1.2001123708680504e-16,
+        -0.7071067811865475,
+        0.7071067811865476,
+        0.0008014052660730853
+      ],
+      [
+        -1.0,
+        8.486075956266632e-17,
+        -8.486075956266633e-17,
+        -0.11437154633406184
+      ],
+      [
+        0.0,
+        -0.7071067811865476,
+        -0.7071067811865475,
+        0.40659429990094664
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "depth",
+    "target_id": "o72",
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 180.0,
+    "elevation_deg": 45.0,
+    "id": "o72_a180_e+45_depth",
+    "images": {
+      "rgb": "04_agent/views/depth/depth03_o72_a180_e+45_depth.png"
+    }
+  },
+  {
+    "pose": [
+      [
+        -1.2001123708680504e-16,
+        -0.7071067811865475,
+        0.7071067811865476,
+        0.0008014052660730853
+      ],
+      [
+        -1.0,
+        8.486075956266632e-17,
+        -8.486075956266633e-17,
+        -0.11437154633406184
+      ],
+      [
+        0.0,
+        -0.7071067811865476,
+        -0.7071067811865475,
+        0.40659429990094664
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "depth",
+    "target_id": "o72",
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 180.0,
+    "elevation_deg": 45.0,
+    "id": "o72_a180_e+45_alpha",
+    "images": {
+      "rgb": "04_agent/views/depth/depth03_o72_a180_e+45_alpha.png"
+    }
+  },
+  {
+    "id": "o61_v04_e+10",
+    "pose": [
+      [
+        -1.9138565178066132e-16,
+        -0.17364817766693036,
+        0.9848077530122081,
+        0.3442947132456293
+      ],
+      [
+        -1.0,
+        3.323376966330954e-17,
+        -1.8847807368888999e-16,
+        0.2775457381434076
+      ],
+      [
+        0.0,
+        -0.9848077530122081,
+        -0.17364817766693036,
+        0.24711260196006768
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "orbit",
+    "target_id": "o61",
+    "images": {
+      "rgb": "04_agent/views/o61/v04_e+10_rgb.png",
+      "depth": "04_agent/views/o61/v04_e+10_depth.npz",
+      "alpha": "04_agent/views/o61/v04_e+10_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 180.0,
+    "elevation_deg": 10.0,
+    "radius_factor": 2.5,
+    "distance": 0.2945231248643114,
+    "geometry_visibility": 0.5555555555555556,
+    "target_centre_px": [
+      320.0,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.56 >= 0.50"
+  },
+  {
+    "id": "o61_v04_e+30",
+    "pose": [
+      [
+        -1.813631109677045e-16,
+        -0.5,
+        0.8660254037844388,
+        0.3282659602920218
+      ],
+      [
+        -1.0,
+        9.068155548385225e-17,
+        -1.5706506140740828e-16,
+        0.2775457381434076
+      ],
+      [
+        0.0,
+        -0.8660254037844388,
+        -0.5,
+        0.3726830729651971
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "orbit",
+    "target_id": "o61",
+    "images": {
+      "rgb": "04_agent/views/o61/v04_e+30_rgb.png",
+      "depth": "04_agent/views/o61/v04_e+30_depth.npz",
+      "alpha": "04_agent/views/o61/v04_e+30_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 180.0,
+    "elevation_deg": 30.0,
+    "radius_factor": 3.0,
+    "distance": 0.35342774983717373,
+    "geometry_visibility": 0.5555555555555556,
+    "target_centre_px": [
+      320.0,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.56 >= 0.50"
+  },
+  {
+    "id": "o61_zoom01",
+    "pose": [
+      [
+        -0.028876294497649446,
+        -0.5604557292917327,
+        0.8276808171754114,
+        0.3282659602920218
+      ],
+      [
+        -0.9995829928605654,
+        0.016190636302853247,
+        -0.023910325803378547,
+        0.2775457381434076
+      ],
+      [
+        0.0,
+        -0.8280261099749093,
+        -0.5606895408332665,
+        0.3726830729651971
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "zoom",
+    "target_id": "o61",
+    "images": {
+      "rgb": "04_agent/views/o61/zoom01_rgb.png",
+      "depth": "04_agent/views/o61/zoom01_depth.npz",
+      "alpha": "04_agent/views/o61/zoom01_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 180.0,
+    "elevation_deg": 30.000000000000004,
+    "radius_factor": null,
+    "distance": 0.35342774983717373,
+    "geometry_visibility": 0.5555555555555556,
+    "target_centre_px": [
+      294.5466604628112,
+      167.37231089464927
+    ],
+    "zoom_of": "o61_v04_e+30",
+    "zoom_bbox": [
+      240,
+      180,
+      420,
+      360
+    ],
+    "zoom_required_fov_deg": 36.619767606281705,
+    "target_visible": null,
+    "visible_basis": "zoom",
+    "note": "Re-rendered from region [240, 180, 420, 360] of o61_v04_e+30, fov 75 deg -> 35 deg"
+  },
+  {
+    "id": "o61_a160_e+15",
+    "pose": [
+      [
+        -0.34202014332566893,
+        -0.24321034680169393,
+        0.9076733711903686,
+        0.3616659564614922
+      ],
+      [
+        -0.9396926207859083,
+        0.08852132690137691,
+        -0.3303660895493523,
+        0.3767922002475513
+      ],
+      [
+        0.0,
+        -0.9659258262890683,
+        -0.25881904510252074,
+        0.2737219558633616
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "look_from",
+    "target_id": "o61",
+    "images": {
+      "rgb": "04_agent/views/o61/a160_e+15_rgb.png",
+      "depth": "04_agent/views/o61/a160_e+15_depth.npz",
+      "alpha": "04_agent/views/o61/a160_e+15_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 160.0,
+    "elevation_deg": 15.0,
+    "radius_factor": 2.55,
+    "distance": 0.3004135873615976,
+    "geometry_visibility": 0.6666666666666666,
+    "target_centre_px": [
+      320.0,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.67 >= 0.50"
+  },
+  {
+    "id": "r03_zoom01",
+    "pose": [
+      [
+        0.9336430541526488,
+        -0.11232077723561527,
+        -0.34013922213367487,
+        0.11466823076832355
+      ],
+      [
+        0.35820475629521464,
+        0.2927585735813975,
+        0.8865561291661523,
+        0.400667899900196
+      ],
+      [
+        -0.0,
+        -0.9495664592832737,
+        0.31356584540448157,
+        0.55
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "zoom",
+    "target_id": "r03",
+    "images": {
+      "rgb": "04_agent/views/r03/zoom01_rgb.png",
+      "depth": "04_agent/views/r03/zoom01_depth.npz",
+      "alpha": "04_agent/views/r03/zoom01_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": -69.01001517445343,
+    "elevation_deg": -19.99147309277549,
+    "radius_factor": null,
+    "distance": 1.351087299000926,
+    "geometry_visibility": 0.2222222222222222,
+    "target_centre_px": [
+      319.99999999999994,
+      209.57293327653554
+    ],
+    "zoom_of": "s01_v02",
+    "zoom_bbox": [
+      40,
+      25,
+      280,
+      160
+    ],
+    "zoom_required_fov_deg": 36.619767606281705,
+    "target_visible": null,
+    "visible_basis": "zoom",
+    "note": "Re-rendered from region [40, 25, 280, 160] of s01_v02, fov 75 deg -> 35 deg"
+  },
+  {
+    "pose": [
+      [
+        0.9336430541526488,
+        -0.11232077723561527,
+        -0.34013922213367487,
+        0.11466823076832355
+      ],
+      [
+        0.35820475629521464,
+        0.2927585735813975,
+        0.8865561291661523,
+        0.400667899900196
+      ],
+      [
+        -0.0,
+        -0.9495664592832737,
+        0.31356584540448157,
+        0.55
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "depth",
+    "target_id": "r03",
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": -69.01001517445343,
+    "elevation_deg": -19.99147309277549,
+    "id": "r03_zoom01_depth",
+    "images": {
+      "rgb": "04_agent/views/depth/depth02_r03_zoom01_depth.png"
+    }
+  },
+  {
+    "pose": [
+      [
+        0.9336430541526488,
+        -0.11232077723561527,
+        -0.34013922213367487,
+        0.11466823076832355
+      ],
+      [
+        0.35820475629521464,
+        0.2927585735813975,
+        0.8865561291661523,
+        0.400667899900196
+      ],
+      [
+        -0.0,
+        -0.9495664592832737,
+        0.31356584540448157,
+        0.55
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "depth",
+    "target_id": "r03",
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": -69.01001517445343,
+    "elevation_deg": -19.99147309277549,
+    "id": "r03_zoom01_alpha",
+    "images": {
+      "rgb": "04_agent/views/depth/depth02_r03_zoom01_alpha.png"
+    }
+  },
+  {
+    "pose": [
+      [
+        0.9336430541526488,
+        -0.11232077723561527,
+        -0.34013922213367487,
+        0.11466823076832355
+      ],
+      [
+        0.35820475629521464,
+        0.2927585735813975,
+        0.8865561291661523,
+        0.400667899900196
+      ],
+      [
+        -0.0,
+        -0.9495664592832737,
+        0.31356584540448157,
+        0.55
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "depth",
+    "target_id": "r03",
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": -69.01001517445343,
+    "elevation_deg": -19.99147309277549,
+    "id": "r03_zoom01_depth_2",
+    "images": {
+      "rgb": "04_agent/views/depth/depth04_r03_zoom01_depth.png"
+    }
+  },
+  {
+    "pose": [
+      [
+        0.9336430541526488,
+        -0.11232077723561527,
+        -0.34013922213367487,
+        0.11466823076832355
+      ],
+      [
+        0.35820475629521464,
+        0.2927585735813975,
+        0.8865561291661523,
+        0.400667899900196
+      ],
+      [
+        -0.0,
+        -0.9495664592832737,
+        0.31356584540448157,
+        0.55
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "depth",
+    "target_id": "r03",
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": -69.01001517445343,
+    "elevation_deg": -19.99147309277549,
+    "id": "r03_zoom01_alpha_2",
+    "images": {
+      "rgb": "04_agent/views/depth/depth04_r03_zoom01_alpha.png"
+    }
+  },
+  {
+    "pose": [
+      [
+        -0.7071067811865475,
+        -0.0,
+        -0.7071067811865477,
+        -0.010331769231676446
+      ],
+      [
+        0.7071067811865477,
+        0.0,
+        -0.7071067811865475,
+        0.07566789990019585
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0,
+        0.55
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "depth",
+    "target_id": null,
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": null,
+    "elevation_deg": null,
+    "id": "s06_v05_depth",
+    "images": {
+      "rgb": "04_agent/views/depth/depth02_s06_v05_depth.png"
+    }
+  },
+  {
+    "pose": [
+      [
+        -0.7071067811865475,
+        -0.0,
+        -0.7071067811865477,
+        -0.010331769231676446
+      ],
+      [
+        0.7071067811865477,
+        0.0,
+        -0.7071067811865475,
+        0.07566789990019585
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0,
+        0.55
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "depth",
+    "target_id": null,
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": null,
+    "elevation_deg": null,
+    "id": "s06_v05_alpha",
+    "images": {
+      "rgb": "04_agent/views/depth/depth02_s06_v05_alpha.png"
+    }
+  },
+  {
+    "id": "o22_v00_e+00",
+    "pose": [
+      [
+        0.0,
+        -0.0,
+        -1.0,
+        -0.10427566029931695
+      ],
+      [
+        1.0,
+        0.0,
+        0.0,
+        -0.1467416251741966
+      ],
+      [
+        -0.0,
+        -1.0,
+        0.0,
+        0.5216465595588737
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "orbit",
+    "target_id": "o22",
+    "images": {
+      "rgb": "04_agent/views/o22/v00_e+00_rgb.png",
+      "depth": "04_agent/views/o22/v00_e+00_depth.npz",
+      "alpha": "04_agent/views/o22/v00_e+00_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 0.0,
+    "elevation_deg": 0.0,
+    "radius_factor": 3.5,
+    "distance": 0.4111588798592511,
+    "geometry_visibility": 0.5555555555555556,
+    "target_centre_px": [
+      320.0,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.56 >= 0.50"
+  },
+  {
+    "id": "o22_zoom01",
+    "pose": [
+      [
+        -0.01798131864536716,
+        -0.04788741037412941,
+        -0.9986908771524017,
+        -0.10427566029931695
+      ],
+      [
+        0.999838323020164,
+        -0.0008612180241678098,
+        -0.0179606827192364,
+        -0.1467416251741966
+      ],
+      [
+        0.0,
+        -0.9988523685866568,
+        0.04789515391796365,
+        0.5216465595588737
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "zoom",
+    "target_id": "o22",
+    "images": {
+      "rgb": "04_agent/views/o22/zoom01_rgb.png",
+      "depth": "04_agent/views/o22/zoom01_depth.npz",
+      "alpha": "04_agent/views/o22/zoom01_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 0.0,
+    "elevation_deg": 0.0,
+    "radius_factor": null,
+    "distance": 0.4111588798592511,
+    "geometry_visibility": 0.3333333333333333,
+    "target_centre_px": [
+      338.2733482193467,
+      288.6651364311749
+    ],
+    "zoom_of": "o22_v00_e+00",
+    "zoom_bbox": [
+      210,
+      150,
+      415,
+      290
+    ],
+    "zoom_required_fov_deg": 31.566111383739248,
+    "target_visible": null,
+    "visible_basis": "zoom",
+    "note": "Re-rendered from region [210, 150, 415, 290] of o22_v00_e+00, fov 75 deg -> 35 deg"
+  },
+  {
+    "pose": [
+      [
+        -0.01798131864536716,
+        -0.04788741037412941,
+        -0.9986908771524017,
+        -0.10427566029931695
+      ],
+      [
+        0.999838323020164,
+        -0.0008612180241678098,
+        -0.0179606827192364,
+        -0.1467416251741966
+      ],
+      [
+        0.0,
+        -0.9988523685866568,
+        0.04789515391796365,
+        0.5216465595588737
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "depth",
+    "target_id": "o22",
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 0.0,
+    "elevation_deg": 0.0,
+    "id": "o22_zoom01_depth",
+    "images": {
+      "rgb": "04_agent/views/depth/depth02_o22_zoom01_depth.png"
+    }
+  },
+  {
+    "pose": [
+      [
+        -0.01798131864536716,
+        -0.04788741037412941,
+        -0.9986908771524017,
+        -0.10427566029931695
+      ],
+      [
+        0.999838323020164,
+        -0.0008612180241678098,
+        -0.0179606827192364,
+        -0.1467416251741966
+      ],
+      [
+        0.0,
+        -0.9988523685866568,
+        0.04789515391796365,
+        0.5216465595588737
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "depth",
+    "target_id": "o22",
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 0.0,
+    "elevation_deg": 0.0,
+    "id": "o22_zoom01_alpha",
+    "images": {
+      "rgb": "04_agent/views/depth/depth02_o22_zoom01_alpha.png"
+    }
+  },
+  {
+    "id": "o60_a045_e+45",
+    "pose": [
+      [
+        -0.7071067811865475,
+        0.5000000000000001,
+        -0.5000000000000002,
+        -0.14760536545634714
+      ],
+      [
+        0.7071067811865476,
+        0.5,
+        -0.5000000000000001,
+        -0.055854908093389416
+      ],
+      [
+        0.0,
+        -0.7071067811865477,
+        -0.7071067811865476,
+        0.32885737769780893
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "look_from",
+    "target_id": "o60",
+    "images": {
+      "rgb": "04_agent/views/o60/a045_e+45_rgb.png",
+      "depth": "04_agent/views/o60/a045_e+45_depth.npz",
+      "alpha": "04_agent/views/o60/a045_e+45_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 45.0,
+    "elevation_deg": 45.0,
+    "radius_factor": 1.8,
+    "distance": 0.40773060680315537,
+    "geometry_visibility": 0.5555555555555556,
+    "target_centre_px": [
+      320.0,
+      239.99999999999997
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.56 >= 0.50"
+  },
+  {
+    "id": "o83_zoom01",
+    "pose": [
+      [
+        -0.9820930267462905,
+        -0.06274996503495486,
+        0.17763932195440824,
+        0.3396682307683214
+      ],
+      [
+        -0.18839662103209273,
+        0.32710938631380704,
+        -0.9260162863411715,
+        0.0006678999001956676
+      ],
+      [
+        0.0,
+        -0.9429007854878033,
+        -0.3330737286645158,
+        0.55
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 20.0,
+    "purpose": "zoom",
+    "target_id": "o83",
+    "images": {
+      "rgb": "04_agent/views/o83/zoom01_rgb.png",
+      "depth": "04_agent/views/o83/zoom01_depth.npz",
+      "alpha": "04_agent/views/o83/zoom01_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 100.85971927252514,
+    "elevation_deg": 17.03044905518081,
+    "radius_factor": null,
+    "distance": 0.8669680817277297,
+    "geometry_visibility": 0.8888888888888888,
+    "target_centre_px": [
+      319.9850962587984,
+      163.1437837132503
+    ],
+    "zoom_of": "s03_v06",
+    "zoom_bbox": [
+      200,
+      360,
+      280,
+      420
+    ],
+    "zoom_required_fov_deg": 12.588930802046084,
+    "target_visible": null,
+    "visible_basis": "zoom",
+    "note": "Re-rendered from region [200, 360, 280, 420] of s03_v06, fov 75 deg -> 20 deg"
+  },
+  {
+    "id": "o83_zoom02",
+    "pose": [
+      [
+        -0.9820213934801881,
+        -0.05641116818829829,
+        0.18014372831398026,
+        0.3396682307683214
+      ],
+      [
+        -0.18876965526066317,
+        0.2934633424827887,
+        -0.9371474184308463,
+        0.0006678999001956676
+      ],
+      [
+        0.0,
+        -0.9543044832350213,
+        -0.2988359972920582,
+        0.55
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 20.0,
+    "purpose": "zoom",
+    "target_id": "o83",
+    "images": {
+      "rgb": "04_agent/views/o83/zoom02_rgb.png",
+      "depth": "04_agent/views/o83/zoom02_depth.npz",
+      "alpha": "04_agent/views/o83/zoom02_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 100.85971927252514,
+    "elevation_deg": 17.03044905518081,
+    "radius_factor": null,
+    "distance": 0.8669680817277297,
+    "geometry_visibility": 0.8888888888888888,
+    "target_centre_px": [
+      320.64424867038946,
+      228.6840528129679
+    ],
+    "zoom_of": "s03_v11",
+    "zoom_bbox": [
+      210,
+      80,
+      270,
+      140
+    ],
+    "zoom_required_fov_deg": 12.588930802046084,
+    "target_visible": null,
+    "visible_basis": "zoom",
+    "note": "Re-rendered from region [210, 80, 270, 140] of s03_v11, fov 75 deg -> 20 deg"
+  },
+  {
+    "id": "o83_zoom04",
+    "pose": [
+      [
+        -0.9828108020029995,
+        -0.0414552462322583,
+        0.17990105621158448,
+        0.3396682307683214
+      ],
+      [
+        -0.18461562086188926,
+        0.22068914649013988,
+        -0.9577125733513332,
+        0.0006678999001956676
+      ],
+      [
+        0.0,
+        -0.9744628074899916,
+        -0.22454896307648267,
+        0.55
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 20.0,
+    "purpose": "zoom",
+    "target_id": "o83",
+    "images": {
+      "rgb": "04_agent/views/o83/zoom04_rgb.png",
+      "depth": "04_agent/views/o83/zoom04_depth.npz",
+      "alpha": "04_agent/views/o83/zoom04_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 100.85971927252514,
+    "elevation_deg": 17.03044905518081,
+    "radius_factor": null,
+    "distance": 0.8669680817277297,
+    "geometry_visibility": 0.8888888888888888,
+    "target_centre_px": [
+      313.2902080646526,
+      368.6295159799413
+    ],
+    "zoom_of": "o83_zoom02",
+    "zoom_bbox": [
+      285,
+      40,
+      370,
+      160
+    ],
+    "zoom_required_fov_deg": 5.8041367100243635,
+    "target_visible": null,
+    "visible_basis": "zoom",
+    "note": "Re-rendered from region [285, 40, 370, 160] of o83_zoom02, fov 20 deg -> 20 deg"
+  },
+  {
+    "id": "o80_v00_e+30",
+    "pose": [
+      [
+        0.0,
+        0.4999999999999999,
+        -0.8660254037844387,
+        0.10071601621408144
+      ],
+      [
+        1.0,
+        -0.0,
+        0.0,
+        0.20659732249015467
+      ],
+      [
+        -0.0,
+        -0.8660254037844387,
+        -0.4999999999999999,
+        0.5359983668850807
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "orbit",
+    "target_id": "o80",
+    "images": {
+      "rgb": "04_agent/views/o80/v00_e+30_rgb.png",
+      "depth": "04_agent/views/o80/v00_e+30_depth.npz",
+      "alpha": "04_agent/views/o80/v00_e+30_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 0.0,
+    "elevation_deg": 30.0,
+    "radius_factor": 3.25,
+    "distance": 0.6349464219969042,
+    "geometry_visibility": 0.5555555555555556,
+    "target_centre_px": [
+      320.0,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.56 >= 0.50"
+  },
+  {
+    "id": "o80_zoom01",
+    "pose": [
+      [
+        -0.049075958175589234,
+        0.5195324637207269,
+        -0.8530401921770271,
+        0.10071601621408144
+      ],
+      [
+        0.9987950492113723,
+        0.025527312615887286,
+        -0.04191426942537524,
+        0.20659732249015467
+      ],
+      [
+        0.0,
+        -0.8540693036580123,
+        -0.5201592299951215,
+        0.5359983668850807
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "zoom",
+    "target_id": "o80",
+    "images": {
+      "rgb": "04_agent/views/o80/zoom01_rgb.png",
+      "depth": "04_agent/views/o80/zoom01_depth.npz",
+      "alpha": "04_agent/views/o80/zoom01_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 0.0,
+    "elevation_deg": 29.999999999999993,
+    "radius_factor": null,
+    "distance": 0.6349464219969042,
+    "geometry_visibility": 0.5555555555555556,
+    "target_centre_px": [
+      363.1850809495368,
+      216.73786646772547
+    ],
+    "zoom_of": "o80_v00_e+30",
+    "zoom_bbox": [
+      205,
+      150,
+      400,
+      350
+    ],
+    "zoom_required_fov_deg": 40.37468045892744,
+    "target_visible": null,
+    "visible_basis": "zoom",
+    "note": "Re-rendered from region [205, 150, 400, 350] of o80_v00_e+30, fov 75 deg -> 35 deg"
+  },
+  {
+    "pose": [
+      [
+        -0.049075958175589234,
+        0.5195324637207269,
+        -0.8530401921770271,
+        0.10071601621408144
+      ],
+      [
+        0.9987950492113723,
+        0.025527312615887286,
+        -0.04191426942537524,
+        0.20659732249015467
+      ],
+      [
+        0.0,
+        -0.8540693036580123,
+        -0.5201592299951215,
+        0.5359983668850807
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "depth",
+    "target_id": "o80",
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 0.0,
+    "elevation_deg": 29.999999999999993,
+    "id": "o80_zoom01_depth",
+    "images": {
+      "rgb": "04_agent/views/depth/depth02_o80_zoom01_depth.png"
+    }
+  },
+  {
+    "pose": [
+      [
+        -0.049075958175589234,
+        0.5195324637207269,
+        -0.8530401921770271,
+        0.10071601621408144
+      ],
+      [
+        0.9987950492113723,
+        0.025527312615887286,
+        -0.04191426942537524,
+        0.20659732249015467
+      ],
+      [
+        0.0,
+        -0.8540693036580123,
+        -0.5201592299951215,
+        0.5359983668850807
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "depth",
+    "target_id": "o80",
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 0.0,
+    "elevation_deg": 29.999999999999993,
+    "id": "o80_zoom01_alpha",
+    "images": {
+      "rgb": "04_agent/views/depth/depth02_o80_zoom01_alpha.png"
+    }
+  },
+  {
+    "id": "r01_zoom01",
+    "pose": [
+      [
+        0.4909267089756492,
+        -0.027286337233322515,
+        0.8707734620524028,
+        0.11466823076832355
+      ],
+      [
+        -0.8712008760408464,
+        -0.0153760081128829,
+        0.49068585873262566,
+        0.400667899900196
+      ],
+      [
+        0.0,
+        -0.9995093967416723,
+        -0.03132037396165702,
+        0.55
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "zoom",
+    "target_id": "r01",
+    "images": {
+      "rgb": "04_agent/views/r01/zoom01_rgb.png",
+      "depth": "04_agent/views/r01/zoom01_depth.npz",
+      "alpha": "04_agent/views/r01/zoom01_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": -149.56641486915206,
+    "elevation_deg": 0.0,
+    "radius_factor": null,
+    "distance": 0.645787561546295,
+    "geometry_visibility": 0.1111111111111111,
+    "target_centre_px": [
+      301.7073516756588,
+      208.19702607261038
+    ],
+    "zoom_of": "s01_v00",
+    "zoom_bbox": [
+      20,
+      40,
+      150,
+      470
+    ],
+    "zoom_required_fov_deg": 76.65321053228848,
+    "target_visible": null,
+    "visible_basis": "zoom",
+    "note": "Re-rendered from region [20, 40, 150, 470] of s01_v00, fov 75 deg -> 35 deg"
+  },
+  {
+    "id": "r11_a250_e-30",
+    "pose": [
+      [
+        0.9396926207859084,
+        0.17101007166283425,
+        0.2961981327260237,
+        -0.16267733618782762
+      ],
+      [
+        -0.34202014332566855,
+        0.4698463103929541,
+        0.8137976813493738,
+        -0.08583451210967308
+      ],
+      [
+        0.0,
+        -0.8660254037844387,
+        0.4999999999999999,
+        0.4607288711850619
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "look_from",
+    "target_id": "r11",
+    "images": {
+      "rgb": "04_agent/views/r11/a250_e-30_rgb.png",
+      "depth": "04_agent/views/r11/a250_e-30_depth.npz",
+      "alpha": "04_agent/views/r11/a250_e-30_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 250.0,
+    "elevation_deg": -30.0,
+    "radius_factor": 1.775,
+    "distance": 1.0340702651395597,
+    "geometry_visibility": 0.4444444444444444,
+    "target_centre_px": [
+      320.0,
+      240.0
+    ],
+    "verify_image": "04_agent/views/verify/r11_a250_e-30.png",
+    "target_visible": true,
+    "visible_basis": "vlm",
+    "note": "The centre shows a heavily blurred, smeared region with a pale vertical streak and diffuse beige/yellow blotches characteristic of a 3DGS artifact."
+  },
+  {
+    "id": "r23_v04_e+00",
+    "pose": [
+      [
+        -2.0337419071745198e-16,
+        0.0,
+        1.0,
+        -0.07917641037140088
+      ],
+      [
+        -1.0,
+        -0.0,
+        -2.0337419071745198e-16,
+        0.7512500203237987
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0,
+        0.3295204198043903
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "orbit",
+    "target_id": "r23",
+    "images": {
+      "rgb": "04_agent/views/r23/v04_e+00_rgb.png",
+      "depth": "04_agent/views/r23/v04_e+00_depth.npz",
+      "alpha": "04_agent/views/r23/v04_e+00_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 180.0,
+    "elevation_deg": 0.0,
+    "radius_factor": 2.2,
+    "distance": 0.5459016312289059,
+    "geometry_visibility": 0.5555555555555556,
+    "target_centre_px": [
+      320.0,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.56 >= 0.50"
+  },
+  {
+    "id": "r23_v05_e+00",
+    "pose": [
+      [
+        0.7071067811865475,
+        0.0,
+        0.7071067811865477,
+        0.08071447555474759
+      ],
+      [
+        -0.7071067811865477,
+        0.0,
+        0.7071067811865475,
+        0.3652392750210413
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0,
+        0.3295204198043903
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "orbit",
+    "target_id": "r23",
+    "images": {
+      "rgb": "04_agent/views/r23/v05_e+00_rgb.png",
+      "depth": "04_agent/views/r23/v05_e+00_depth.npz",
+      "alpha": "04_agent/views/r23/v05_e+00_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 225.0,
+    "elevation_deg": 0.0,
+    "radius_factor": 2.2,
+    "distance": 0.5459016312289059,
+    "geometry_visibility": 0.7777777777777778,
+    "target_centre_px": [
+      320.0,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.78 >= 0.50"
+  },
+  {
+    "pose": [
+      [
+        0.7071067811865475,
+        0.0,
+        0.7071067811865477,
+        0.08071447555474759
+      ],
+      [
+        -0.7071067811865477,
+        0.0,
+        0.7071067811865475,
+        0.3652392750210413
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0,
+        0.3295204198043903
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "depth",
+    "target_id": "r23",
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 225.0,
+    "elevation_deg": 0.0,
+    "id": "r23_v05_e+00_depth",
+    "images": {
+      "rgb": "04_agent/views/depth/depth03_r23_v05_e+00_depth.png"
+    }
+  },
+  {
+    "pose": [
+      [
+        0.7071067811865475,
+        0.0,
+        0.7071067811865477,
+        0.08071447555474759
+      ],
+      [
+        -0.7071067811865477,
+        0.0,
+        0.7071067811865475,
+        0.3652392750210413
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0,
+        0.3295204198043903
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "depth",
+    "target_id": "r23",
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 225.0,
+    "elevation_deg": 0.0,
+    "id": "r23_v05_e+00_alpha",
+    "images": {
+      "rgb": "04_agent/views/depth/depth03_r23_v05_e+00_alpha.png"
+    }
+  },
+  {
+    "id": "r23_zoom04",
+    "pose": [
+      [
+        0.542026949602368,
+        -0.2098109731424965,
+        0.8137482051923377,
+        0.08071447555474759
+      ],
+      [
+        -0.8403611044692348,
+        -0.13532658896363173,
+        0.524861818400535,
+        0.3652392750210413
+      ],
+      [
+        0.0,
+        -0.9683315908656844,
+        -0.24966763933584407,
+        0.3295204198043903
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "zoom",
+    "target_id": "r23",
+    "images": {
+      "rgb": "04_agent/views/r23/zoom04_rgb.png",
+      "depth": "04_agent/views/r23/zoom04_depth.npz",
+      "alpha": "04_agent/views/r23/zoom04_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": -135.00000000000003,
+    "elevation_deg": 0.0,
+    "radius_factor": null,
+    "distance": 0.5459016312289059,
+    "geometry_visibility": 0.2222222222222222,
+    "target_centre_px": [
+      93.80834429347951,
+      -21.67716751752789
+    ],
+    "zoom_of": "r23_v05_e+00",
+    "zoom_bbox": [
+      330,
+      250,
+      490,
+      450
+    ],
+    "zoom_required_fov_deg": 40.37468045892744,
+    "target_visible": null,
+    "visible_basis": "zoom",
+    "note": "Re-rendered from region [330, 250, 490, 450] of r23_v05_e+00, fov 75 deg -> 35 deg"
+  },
+  {
+    "id": "o28_v00_e+00",
+    "pose": [
+      [
+        0.0,
+        -0.0,
+        -1.0,
+        -0.05706228562469165
+      ],
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.031673873014440565
+      ],
+      [
+        -0.0,
+        -1.0,
+        0.0,
+        0.2713893483652377
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "orbit",
+    "target_id": "o28",
+    "images": {
+      "rgb": "04_agent/views/o28/v00_e+00_rgb.png",
+      "depth": "04_agent/views/o28/v00_e+00_depth.npz",
+      "alpha": "04_agent/views/o28/v00_e+00_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 0.0,
+    "elevation_deg": 0.0,
+    "radius_factor": 1.5,
+    "distance": 0.24804278852243897,
+    "geometry_visibility": 1.0,
+    "target_centre_px": [
+      320.0,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 1.00 >= 0.50"
+  },
+  {
+    "id": "o28_a045_e+15",
+    "pose": [
+      [
+        -0.7071067811865475,
+        0.18301270189221933,
+        -0.6830127018922193,
+        0.06196373872898414
+      ],
+      [
+        0.7071067811865476,
+        0.1830127018922193,
+        -0.6830127018922192,
+        0.3987426858905553
+      ],
+      [
+        0.0,
+        -0.9659258262890682,
+        -0.25881904510252074,
+        0.4104854433167834
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "look_from",
+    "target_id": "o28",
+    "images": {
+      "rgb": "04_agent/views/o28/a045_e+15_rgb.png",
+      "depth": "04_agent/views/o28/a045_e+15_depth.npz",
+      "alpha": "04_agent/views/o28/a045_e+15_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 45.0,
+    "elevation_deg": 15.0,
+    "radius_factor": 3.25,
+    "distance": 0.5374260417986177,
+    "geometry_visibility": 0.7777777777777778,
+    "target_centre_px": [
+      320.0,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.78 >= 0.50"
+  },
+  {
+    "id": "o28_a000_e+30",
+    "pose": [
+      [
+        0.0,
+        0.4999999999999999,
+        -0.8660254037844387,
+        0.1245176380247961
+      ],
+      [
+        1.0,
+        -0.0,
+        0.0,
+        0.031673873014440565
+      ],
+      [
+        -0.0,
+        -0.8660254037844387,
+        -0.4999999999999999,
+        0.5194321368876766
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "look_from",
+    "target_id": "o28",
+    "images": {
+      "rgb": "04_agent/views/o28/a000_e+30_rgb.png",
+      "depth": "04_agent/views/o28/a000_e+30_depth.npz",
+      "alpha": "04_agent/views/o28/a000_e+30_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 0.0,
+    "elevation_deg": 30.0,
+    "radius_factor": 3.0,
+    "distance": 0.49608557704487793,
+    "geometry_visibility": 1.0,
+    "target_centre_px": [
+      320.0,
+      240.00000000000003
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 1.00 >= 0.50"
+  },
+  {
+    "id": "o29_a065_e+25",
+    "pose": [
+      [
+        -0.9063077870366499,
+        0.1786061951567304,
+        -0.38302222155948906,
+        0.3211252836330244
+      ],
+      [
+        0.42261826174069955,
+        0.38302222155948906,
+        -0.8213938048432695,
+        0.47726056517038673
+      ],
+      [
+        0.0,
+        -0.9063077870366498,
+        -0.4226182617406995,
+        0.6855553904005364
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "look_from",
+    "target_id": "o29",
+    "images": {
+      "rgb": "04_agent/views/o29/a065_e+25_rgb.png",
+      "depth": "04_agent/views/o29/a065_e+25_depth.npz",
+      "alpha": "04_agent/views/o29/a065_e+25_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 65.0,
+    "elevation_deg": 25.0,
+    "radius_factor": 8.375,
+    "distance": 1.347026754185599,
+    "geometry_visibility": 0.8888888888888888,
+    "target_centre_px": [
+      320.0,
+      239.99999999999997
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.89 >= 0.50"
+  },
+  {
+    "id": "o29_a065_e+40",
+    "pose": [
+      [
+        -0.9063077870366499,
+        0.2716537822741844,
+        -0.3237443709670646,
+        0.15666150340627613
+      ],
+      [
+        0.42261826174069944,
+        0.5825634160695853,
+        -0.6942720440148838,
+        0.12456685030096215
+      ],
+      [
+        0.0,
+        -0.766044443118978,
+        -0.6427876096865393,
+        0.8141282373472982
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "look_from",
+    "target_id": "o29",
+    "images": {
+      "rgb": "04_agent/views/o29/a065_e+40_rgb.png",
+      "depth": "04_agent/views/o29/a065_e+40_depth.npz",
+      "alpha": "04_agent/views/o29/a065_e+40_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 65.0,
+    "elevation_deg": 40.0,
+    "radius_factor": 6.75,
+    "distance": 1.0856633541197365,
+    "geometry_visibility": 0.8888888888888888,
+    "target_centre_px": [
+      320.0,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.89 >= 0.50"
+  },
+  {
+    "id": "o29_zoom01",
+    "pose": [
+      [
+        -0.8948786875451386,
+        0.1837028518103815,
+        -0.40674979632966407,
+        0.3211252836330244
+      ],
+      [
+        0.4463094605511855,
+        0.3683358329965758,
+        -0.815559059512693,
+        0.47726056517038673
+      ],
+      [
+        0.0,
+        -0.9113627029714632,
+        -0.4116042075010269,
+        0.6855553904005364
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "zoom",
+    "target_id": "o29",
+    "images": {
+      "rgb": "04_agent/views/o29/zoom01_rgb.png",
+      "depth": "04_agent/views/o29/zoom01_depth.npz",
+      "alpha": "04_agent/views/o29/zoom01_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 65.0,
+    "elevation_deg": 25.000000000000004,
+    "radius_factor": null,
+    "distance": 1.347026754185599,
+    "geometry_visibility": 0.8888888888888888,
+    "target_centre_px": [
+      295.798480685596,
+      252.43455578908612
+    ],
+    "zoom_of": "o29_a065_e+25",
+    "zoom_bbox": [
+      290,
+      185,
+      370,
+      285
+    ],
+    "zoom_required_fov_deg": 20.83374458659,
+    "target_visible": null,
+    "visible_basis": "zoom",
+    "note": "Re-rendered from region [290, 185, 370, 285] of o29_a065_e+25, fov 75 deg -> 35 deg"
+  },
+  {
+    "id": "r09_zoom01",
+    "pose": [
+      [
+        -0.4582349403735607,
+        0.2582999929556613,
+        0.8504715474723094,
+        -0.08533176923167574
+      ],
+      [
+        -0.8888311084907184,
+        -0.13316599828679893,
+        -0.43845875231250775,
+        -0.24933210009980433
+      ],
+      [
+        0.0,
+        -0.9568426885018173,
+        0.2906063823466622,
+        0.55
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "zoom",
+    "target_id": "r09",
+    "images": {
+      "rgb": "04_agent/views/r09/zoom01_rgb.png",
+      "depth": "04_agent/views/r09/zoom01_depth.npz",
+      "alpha": "04_agent/views/r09/zoom01_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 152.72673004631642,
+    "elevation_deg": -17.72901555744483,
+    "radius_factor": null,
+    "distance": 1.2674539058908336,
+    "geometry_visibility": 0.3333333333333333,
+    "target_centre_px": [
+      320.00000000000006,
+      225.2125369980435
+    ],
+    "zoom_of": "s02_v00",
+    "zoom_bbox": [
+      430,
+      10,
+      640,
+      185
+    ],
+    "zoom_required_fov_deg": 35.66781753949177,
+    "target_visible": null,
+    "visible_basis": "zoom",
+    "note": "Re-rendered from region [430, 10, 640, 185] of s02_v00, fov 75 deg -> 35 deg"
+  },
+  {
+    "pose": [
+      [
+        -0.4582349403735607,
+        0.2582999929556613,
+        0.8504715474723094,
+        -0.08533176923167574
+      ],
+      [
+        -0.8888311084907184,
+        -0.13316599828679893,
+        -0.43845875231250775,
+        -0.24933210009980433
+      ],
+      [
+        0.0,
+        -0.9568426885018173,
+        0.2906063823466622,
+        0.55
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "depth",
+    "target_id": "r09",
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 152.72673004631642,
+    "elevation_deg": -17.72901555744483,
+    "id": "r09_zoom01_depth",
+    "images": {
+      "rgb": "04_agent/views/depth/depth02_r09_zoom01_depth.png"
+    }
+  },
+  {
+    "pose": [
+      [
+        -0.4582349403735607,
+        0.2582999929556613,
+        0.8504715474723094,
+        -0.08533176923167574
+      ],
+      [
+        -0.8888311084907184,
+        -0.13316599828679893,
+        -0.43845875231250775,
+        -0.24933210009980433
+      ],
+      [
+        0.0,
+        -0.9568426885018173,
+        0.2906063823466622,
+        0.55
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "depth",
+    "target_id": "r09",
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 152.72673004631642,
+    "elevation_deg": -17.72901555744483,
+    "id": "r09_zoom01_alpha",
+    "images": {
+      "rgb": "04_agent/views/depth/depth02_r09_zoom01_alpha.png"
+    }
+  },
+  {
+    "id": "r16_a270_e+00",
+    "pose": [
+      [
+        1.0,
+        0.0,
+        1.831457404079426e-16,
+        0.06604603577095858
+      ],
+      [
+        -1.831457404079426e-16,
+        0.0,
+        1.0,
+        0.06666586827917997
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0,
+        0.9370467801031072
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "look_from",
+    "target_id": "r16",
+    "images": {
+      "rgb": "04_agent/views/r16/a270_e+00_rgb.png",
+      "depth": "04_agent/views/r16/a270_e+00_depth.npz",
+      "alpha": "04_agent/views/r16/a270_e+00_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 270.0,
+    "elevation_deg": 0.0,
+    "radius_factor": 1.7000000000000002,
+    "distance": 0.9092947142687208,
+    "geometry_visibility": 0.5555555555555556,
+    "target_centre_px": [
+      320.0,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.56 >= 0.50"
+  },
+  {
+    "id": "r16_a270_e-15",
+    "pose": [
+      [
+        1.0,
+        4.885270029698794e-17,
+        1.8232075959529422e-16,
+        0.06604603577095856
+      ],
+      [
+        -1.8875233960328122e-16,
+        0.2588190451025207,
+        0.9659258262890682,
+        0.020151283014048893
+      ],
+      [
+        0.0,
+        -0.9659258262890682,
+        0.2588190451025207,
+        0.6809384501748545
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "look_from",
+    "target_id": "r16",
+    "images": {
+      "rgb": "04_agent/views/r16/a270_e-15_rgb.png",
+      "depth": "04_agent/views/r16/a270_e-15_depth.npz",
+      "alpha": "04_agent/views/r16/a270_e-15_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 270.0,
+    "elevation_deg": -15.0,
+    "radius_factor": 1.85,
+    "distance": 0.9895266008218431,
+    "geometry_visibility": 0.5555555555555556,
+    "target_centre_px": [
+      320.0,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.56 >= 0.50"
+  },
+  {
+    "id": "r19_zoom02",
+    "pose": [
+      [
+        -0.7071067811865475,
+        -0.2931653445364116,
+        -0.6434703417896176,
+        0.3396682307683214
+      ],
+      [
+        0.7071067811865477,
+        -0.29316534453641147,
+        -0.6434703417896174,
+        0.0006678999001956676
+      ],
+      [
+        0.0,
+        -0.910004484343728,
+        0.4145984062611743,
+        0.55
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "zoom",
+    "target_id": "r19",
+    "images": {
+      "rgb": "04_agent/views/r19/zoom02_rgb.png",
+      "depth": "04_agent/views/r19/zoom02_depth.npz",
+      "alpha": "04_agent/views/r19/zoom02_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 44.99999999999999,
+    "elevation_deg": -24.72116310969462,
+    "radius_factor": null,
+    "distance": 0.7657286743492233,
+    "geometry_visibility": 0.1111111111111111,
+    "target_centre_px": [
+      320.0,
+      235.9766285096072
+    ],
+    "zoom_of": "s03_v05",
+    "zoom_bbox": [
+      20,
+      10,
+      620,
+      90
+    ],
+    "zoom_required_fov_deg": 79.20016755853796,
+    "target_visible": null,
+    "visible_basis": "zoom",
+    "note": "Re-rendered from region [20, 10, 620, 90] of s03_v05, fov 75 deg -> 35 deg"
+  },
+  {
+    "pose": [
+      [
+        -0.7071067811865475,
+        -0.0,
+        -0.7071067811865477,
+        0.3396682307683214
+      ],
+      [
+        0.7071067811865477,
+        0.0,
+        -0.7071067811865475,
+        0.0006678999001956676
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0,
+        0.55
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "depth",
+    "target_id": null,
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": null,
+    "elevation_deg": null,
+    "id": "s03_v05_depth",
+    "images": {
+      "rgb": "04_agent/views/depth/depth03_s03_v05_depth.png"
+    }
+  },
+  {
+    "pose": [
+      [
+        -0.7071067811865475,
+        -0.0,
+        -0.7071067811865477,
+        0.3396682307683214
+      ],
+      [
+        0.7071067811865477,
+        0.0,
+        -0.7071067811865475,
+        0.0006678999001956676
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0,
+        0.55
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "depth",
+    "target_id": null,
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": null,
+    "elevation_deg": null,
+    "id": "s03_v05_alpha",
+    "images": {
+      "rgb": "04_agent/views/depth/depth03_s03_v05_alpha.png"
+    }
+  },
+  {
+    "id": "o39_v02_e+10",
+    "pose": [
+      [
+        -1.0,
+        -0.0,
+        0.0,
+        0.31725984374322935
+      ],
+      [
+        -0.0,
+        0.17364817766693041,
+        -0.9848077530122081,
+        0.00341249860144216
+      ],
+      [
+        0.0,
+        -0.9848077530122081,
+        -0.17364817766693041,
+        0.29697031564446597
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "orbit",
+    "target_id": "o39",
+    "images": {
+      "rgb": "04_agent/views/o39/v02_e+10_rgb.png",
+      "depth": "04_agent/views/o39/v02_e+10_depth.npz",
+      "alpha": "04_agent/views/o39/v02_e+10_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 90.0,
+    "elevation_deg": 10.0,
+    "radius_factor": 3.0663489899493213,
+    "distance": 0.15,
+    "geometry_visibility": 0.8888888888888888,
+    "target_centre_px": [
+      320.0,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.89 >= 0.50"
+  },
+  {
+    "id": "o39_v02_e+35",
+    "pose": [
+      [
+        -1.0,
+        -0.0,
+        0.0,
+        0.31725984374322935
+      ],
+      [
+        -0.0,
+        0.5735764363510462,
+        -0.8191520442889918,
+        -0.004058867389467008
+      ],
+      [
+        0.0,
+        -0.8191520442889918,
+        -0.5735764363510462,
+        0.36912705405884527
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "orbit",
+    "target_id": "o39",
+    "images": {
+      "rgb": "04_agent/views/o39/v02_e+35_rgb.png",
+      "depth": "04_agent/views/o39/v02_e+35_depth.npz",
+      "alpha": "04_agent/views/o39/v02_e+35_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 90.0,
+    "elevation_deg": 35.0,
+    "radius_factor": 3.5,
+    "distance": 0.1712133882088473,
+    "geometry_visibility": 1.0,
+    "target_centre_px": [
+      320.0,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 1.00 >= 0.50"
+  },
+  {
+    "id": "r15_zoom01",
+    "pose": [
+      [
+        -0.442410815390711,
+        0.3062434075745958,
+        0.8429042921604006,
+        -0.08533176923167574
+      ],
+      [
+        -0.8968125057253196,
+        -0.15107438264760764,
+        -0.4158170997954725,
+        -0.24933210009980433
+      ],
+      [
+        0.0,
+        -0.9398890925129113,
+        0.3414798585206099,
+        0.55
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "zoom",
+    "target_id": "r15",
+    "images": {
+      "rgb": "04_agent/views/r15/zoom01_rgb.png",
+      "depth": "04_agent/views/r15/zoom01_depth.npz",
+      "alpha": "04_agent/views/r15/zoom01_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 153.55718821971846,
+    "elevation_deg": -20.845063874068913,
+    "radius_factor": null,
+    "distance": 0.7504164346975177,
+    "geometry_visibility": 0.3333333333333333,
+    "target_centre_px": [
+      323.0630384370396,
+      224.44448990107836
+    ],
+    "zoom_of": "s02_v07",
+    "zoom_bbox": [
+      0,
+      15,
+      357,
+      145
+    ],
+    "zoom_required_fov_deg": 52.415430475005984,
+    "target_visible": null,
+    "visible_basis": "zoom",
+    "note": "Re-rendered from region [0, 15, 357, 145] of s02_v07, fov 75 deg -> 35 deg"
+  },
+  {
+    "pose": [
+      [
+        -0.442410815390711,
+        0.3062434075745958,
+        0.8429042921604006,
+        -0.08533176923167574
+      ],
+      [
+        -0.8968125057253196,
+        -0.15107438264760764,
+        -0.4158170997954725,
+        -0.24933210009980433
+      ],
+      [
+        0.0,
+        -0.9398890925129113,
+        0.3414798585206099,
+        0.55
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "depth",
+    "target_id": "r15",
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 153.55718821971846,
+    "elevation_deg": -20.845063874068913,
+    "id": "r15_zoom01_depth",
+    "images": {
+      "rgb": "04_agent/views/depth/depth03_r15_zoom01_depth.png"
+    }
+  },
+  {
+    "pose": [
+      [
+        -0.442410815390711,
+        0.3062434075745958,
+        0.8429042921604006,
+        -0.08533176923167574
+      ],
+      [
+        -0.8968125057253196,
+        -0.15107438264760764,
+        -0.4158170997954725,
+        -0.24933210009980433
+      ],
+      [
+        0.0,
+        -0.9398890925129113,
+        0.3414798585206099,
+        0.55
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "depth",
+    "target_id": "r15",
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 153.55718821971846,
+    "elevation_deg": -20.845063874068913,
+    "id": "r15_zoom01_alpha",
+    "images": {
+      "rgb": "04_agent/views/depth/depth03_r15_zoom01_alpha.png"
+    }
+  },
+  {
+    "id": "r10_zoom01",
+    "pose": [
+      [
+        0.875068189750823,
+        0.17654209513103808,
+        0.45065347211905626,
+        -0.08533176923167574
+      ],
+      [
+        -0.48399965215505836,
+        0.3191869475799592,
+        0.8147785154312618,
+        -0.24933210009980433
+      ],
+      [
+        0.0,
+        -0.9311028842943898,
+        0.3647566570450334,
+        0.55
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "zoom",
+    "target_id": "r10",
+    "images": {
+      "rgb": "04_agent/views/r10/zoom01_rgb.png",
+      "depth": "04_agent/views/r10/zoom01_depth.npz",
+      "alpha": "04_agent/views/r10/zoom01_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": -118.31457584124375,
+    "elevation_deg": -22.74297267060062,
+    "radius_factor": null,
+    "distance": 0.8615907320356919,
+    "geometry_visibility": 0.1111111111111111,
+    "target_centre_px": [
+      309.6661123526776,
+      216.05379118301107
+    ],
+    "zoom_of": "s02_v01",
+    "zoom_bbox": [
+      0,
+      25,
+      400,
+      115
+    ],
+    "zoom_required_fov_deg": 57.75490095015446,
+    "target_visible": null,
+    "visible_basis": "zoom",
+    "note": "Re-rendered from region [0, 25, 400, 115] of s02_v01, fov 75 deg -> 35 deg"
+  },
+  {
+    "pose": [
+      [
+        0.875068189750823,
+        0.17654209513103808,
+        0.45065347211905626,
+        -0.08533176923167574
+      ],
+      [
+        -0.48399965215505836,
+        0.3191869475799592,
+        0.8147785154312618,
+        -0.24933210009980433
+      ],
+      [
+        0.0,
+        -0.9311028842943898,
+        0.3647566570450334,
+        0.55
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "depth",
+    "target_id": "r10",
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": -118.31457584124375,
+    "elevation_deg": -22.74297267060062,
+    "id": "r10_zoom01_depth",
+    "images": {
+      "rgb": "04_agent/views/depth/depth03_r10_zoom01_depth.png"
+    }
+  },
+  {
+    "pose": [
+      [
+        0.875068189750823,
+        0.17654209513103808,
+        0.45065347211905626,
+        -0.08533176923167574
+      ],
+      [
+        -0.48399965215505836,
+        0.3191869475799592,
+        0.8147785154312618,
+        -0.24933210009980433
+      ],
+      [
+        0.0,
+        -0.9311028842943898,
+        0.3647566570450334,
+        0.55
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "depth",
+    "target_id": "r10",
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": -118.31457584124375,
+    "elevation_deg": -22.74297267060062,
+    "id": "r10_zoom01_alpha",
+    "images": {
+      "rgb": "04_agent/views/depth/depth03_r10_zoom01_alpha.png"
+    }
+  },
+  {
+    "id": "r24_zoom01",
+    "pose": [
+      [
+        0.7481528986235676,
+        -0.07495736345351349,
+        0.6592788741839463,
+        -0.010331769231676446
+      ],
+      [
+        -0.6635263674347491,
+        -0.08451746832267555,
+        0.7433636776619986,
+        0.07566789990019585
+      ],
+      [
+        0.0,
+        -0.9935986066880445,
+        -0.1129681759947313,
+        0.55
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "zoom",
+    "target_id": "r24",
+    "images": {
+      "rgb": "04_agent/views/r24/zoom01_rgb.png",
+      "depth": "04_agent/views/r24/zoom01_depth.npz",
+      "alpha": "04_agent/views/r24/zoom01_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": -131.29565708936983,
+    "elevation_deg": 6.416845334757545,
+    "radius_factor": null,
+    "distance": 0.9937928033034416,
+    "geometry_visibility": 0.1111111111111111,
+    "target_centre_px": [
+      315.1818896837939,
+      238.768405538236
+    ],
+    "zoom_of": "s06_v01",
+    "zoom_bbox": [
+      230,
+      95,
+      360,
+      480
+    ],
+    "zoom_required_fov_deg": 70.58013335858152,
+    "target_visible": null,
+    "visible_basis": "zoom",
+    "note": "Re-rendered from region [230, 95, 360, 480] of s06_v01, fov 75 deg -> 35 deg"
+  },
+  {
+    "id": "o11_v00_e+00",
+    "pose": [
+      [
+        0.0,
+        -0.0,
+        -1.0,
+        -0.15567734384906232
+      ],
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.036008239617982926
+      ],
+      [
+        -0.0,
+        -1.0,
+        0.0,
+        0.3959647122967622
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "orbit",
+    "target_id": "o11",
+    "images": {
+      "rgb": "04_agent/views/o11/v00_e+00_rgb.png",
+      "depth": "04_agent/views/o11/v00_e+00_depth.npz",
+      "alpha": "04_agent/views/o11/v00_e+00_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 0.0,
+    "elevation_deg": 0.0,
+    "radius_factor": 2.570652572690396,
+    "distance": 0.15,
+    "geometry_visibility": 0.7777777777777778,
+    "target_centre_px": [
+      320.0,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.78 >= 0.50"
+  },
+  {
+    "id": "o11_v00_e+20",
+    "pose": [
+      [
+        0.0,
+        0.34202014332566866,
+        -0.9396926207859084,
+        -0.16472345073117606
+      ],
+      [
+        1.0,
+        -0.0,
+        0.0,
+        0.036008239617982926
+      ],
+      [
+        -0.0,
+        -0.9396926207859084,
+        -0.34202014332566866,
+        0.4472677337956125
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "orbit",
+    "target_id": "o11",
+    "images": {
+      "rgb": "04_agent/views/o11/v00_e+20_rgb.png",
+      "depth": "04_agent/views/o11/v00_e+20_depth.npz",
+      "alpha": "04_agent/views/o11/v00_e+20_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 0.0,
+    "elevation_deg": 20.0,
+    "radius_factor": 2.570652572690396,
+    "distance": 0.15,
+    "geometry_visibility": 1.0,
+    "target_centre_px": [
+      320.0,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 1.00 >= 0.50"
+  },
+  {
+    "id": "o11_v00_e+40",
+    "pose": [
+      [
+        0.0,
+        0.6427876096865394,
+        -0.766044443118978,
+        -0.17157909849855865
+      ],
+      [
+        1.0,
+        -0.0,
+        0.0,
+        0.036008239617982926
+      ],
+      [
+        -0.0,
+        -0.766044443118978,
+        -0.6427876096865394,
+        0.5084865005118903
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "orbit",
+    "target_id": "o11",
+    "images": {
+      "rgb": "04_agent/views/o11/v00_e+40_rgb.png",
+      "depth": "04_agent/views/o11/v00_e+40_depth.npz",
+      "alpha": "04_agent/views/o11/v00_e+40_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 0.0,
+    "elevation_deg": 40.0,
+    "radius_factor": 3.0,
+    "distance": 0.1750528269672158,
+    "geometry_visibility": 1.0,
+    "target_centre_px": [
+      320.0,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 1.00 >= 0.50"
+  },
+  {
+    "id": "o11_v07_e+00",
+    "pose": [
+      [
+        0.7071067811865477,
+        -0.0,
+        -0.7071067811865474,
+        -0.1818963028346687
+      ],
+      [
+        0.7071067811865474,
+        0.0,
+        0.7071067811865477,
+        -0.08777280139641074
+      ],
+      [
+        -0.0,
+        -1.0,
+        0.0,
+        0.3959647122967622
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "orbit",
+    "target_id": "o11",
+    "images": {
+      "rgb": "04_agent/views/o11/v07_e+00_rgb.png",
+      "depth": "04_agent/views/o11/v07_e+00_depth.npz",
+      "alpha": "04_agent/views/o11/v07_e+00_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 315.0,
+    "elevation_deg": 0.0,
+    "radius_factor": 3.0,
+    "distance": 0.1750528269672158,
+    "geometry_visibility": 0.7777777777777778,
+    "target_centre_px": [
+      320.0,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.78 >= 0.50"
+  },
+  {
+    "id": "o11_v07_e+20",
+    "pose": [
+      [
+        0.7071067811865477,
+        0.24184476264797516,
+        -0.6644630243886746,
+        -0.16997519120890153
+      ],
+      [
+        0.7071067811865474,
+        -0.24184476264797528,
+        0.6644630243886749,
+        -0.09969391302217794
+      ],
+      [
+        -0.0,
+        -0.9396926207859084,
+        -0.34202014332566866,
+        0.4658149040938013
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "orbit",
+    "target_id": "o11",
+    "images": {
+      "rgb": "04_agent/views/o11/v07_e+20_rgb.png",
+      "depth": "04_agent/views/o11/v07_e+20_depth.npz",
+      "alpha": "04_agent/views/o11/v07_e+20_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 315.0,
+    "elevation_deg": 20.0,
+    "radius_factor": 3.5,
+    "distance": 0.20422829812841842,
+    "geometry_visibility": 1.0,
+    "target_centre_px": [
+      320.00000000000006,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 1.00 >= 0.50"
+  },
+  {
+    "pose": [
+      [
+        0.0,
+        0.6427876096865394,
+        -0.766044443118978,
+        -0.17157909849855865
+      ],
+      [
+        1.0,
+        -0.0,
+        0.0,
+        0.036008239617982926
+      ],
+      [
+        -0.0,
+        -0.766044443118978,
+        -0.6427876096865394,
+        0.5084865005118903
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "depth",
+    "target_id": "o11",
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 0.0,
+    "elevation_deg": 40.0,
+    "id": "o11_v00_e+40_depth",
+    "images": {
+      "rgb": "04_agent/views/depth/depth01_o11_v00_e+40_depth.png"
+    }
+  },
+  {
+    "pose": [
+      [
+        0.0,
+        0.6427876096865394,
+        -0.766044443118978,
+        -0.17157909849855865
+      ],
+      [
+        1.0,
+        -0.0,
+        0.0,
+        0.036008239617982926
+      ],
+      [
+        -0.0,
+        -0.766044443118978,
+        -0.6427876096865394,
+        0.5084865005118903
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "depth",
+    "target_id": "o11",
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 0.0,
+    "elevation_deg": 40.0,
+    "id": "o11_v00_e+40_alpha",
+    "images": {
+      "rgb": "04_agent/views/depth/depth01_o11_v00_e+40_alpha.png"
+    }
+  },
+  {
+    "id": "r22_zoom01",
+    "pose": [
+      [
+        -0.32264082161686686,
+        -0.040699705128443835,
+        0.9456460406668294,
+        -0.010331769231676446
+      ],
+      [
+        -0.9465214737270322,
+        0.013873310502401022,
+        -0.322342412706288,
+        0.8256678999001958
+      ],
+      [
+        0.0,
+        -0.9990751049136204,
+        -0.04299924117747089,
+        0.55
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "zoom",
+    "target_id": "r22",
+    "images": {
+      "rgb": "04_agent/views/r22/zoom01_rgb.png",
+      "depth": "04_agent/views/r22/zoom01_depth.npz",
+      "alpha": "04_agent/views/r22/zoom01_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 163.8774504750772,
+    "elevation_deg": 0.0,
+    "radius_factor": null,
+    "distance": 0.6705645781249482,
+    "geometry_visibility": 0.1111111111111111,
+    "target_centre_px": [
+      272.09095492709196,
+      196.3192255226274
+    ],
+    "zoom_of": "s04_v07",
+    "zoom_bbox": [
+      0,
+      40,
+      230,
+      480
+    ],
+    "zoom_required_fov_deg": 77.93813540546783,
+    "target_visible": null,
+    "visible_basis": "zoom",
+    "note": "Re-rendered from region [0, 40, 230, 480] of s04_v07, fov 75 deg -> 35 deg"
+  },
+  {
+    "pose": [
+      [
+        -0.32264082161686686,
+        -0.040699705128443835,
+        0.9456460406668294,
+        -0.010331769231676446
+      ],
+      [
+        -0.9465214737270322,
+        0.013873310502401022,
+        -0.322342412706288,
+        0.8256678999001958
+      ],
+      [
+        0.0,
+        -0.9990751049136204,
+        -0.04299924117747089,
+        0.55
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "depth",
+    "target_id": "r22",
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 163.8774504750772,
+    "elevation_deg": 0.0,
+    "id": "r22_zoom01_depth",
+    "images": {
+      "rgb": "04_agent/views/depth/depth03_r22_zoom01_depth.png"
+    }
+  },
+  {
+    "pose": [
+      [
+        -0.32264082161686686,
+        -0.040699705128443835,
+        0.9456460406668294,
+        -0.010331769231676446
+      ],
+      [
+        -0.9465214737270322,
+        0.013873310502401022,
+        -0.322342412706288,
+        0.8256678999001958
+      ],
+      [
+        0.0,
+        -0.9990751049136204,
+        -0.04299924117747089,
+        0.55
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "depth",
+    "target_id": "r22",
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 163.8774504750772,
+    "elevation_deg": 0.0,
+    "id": "r22_zoom01_alpha",
+    "images": {
+      "rgb": "04_agent/views/depth/depth03_r22_zoom01_alpha.png"
+    }
+  },
+  {
+    "id": "r22_zoom04",
+    "pose": [
+      [
+        -0.39614939235645646,
+        -0.05736944854351952,
+        0.9163920587332819,
+        -0.010331769231676446
+      ],
+      [
+        -0.9181860698875857,
+        0.02475192439275704,
+        -0.395375370127231,
+        0.8256678999001958
+      ],
+      [
+        0.0,
+        -0.9980461355131173,
+        -0.06248128829763591,
+        0.55
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "zoom",
+    "target_id": "r22",
+    "images": {
+      "rgb": "04_agent/views/r22/zoom04_rgb.png",
+      "depth": "04_agent/views/r22/zoom04_depth.npz",
+      "alpha": "04_agent/views/r22/zoom04_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 163.8774504750772,
+    "elevation_deg": 0.0,
+    "radius_factor": null,
+    "distance": 0.6705645781249482,
+    "geometry_visibility": 0.1111111111111111,
+    "target_centre_px": [
+      191.26320897137467,
+      176.46295187094265
+    ],
+    "zoom_of": "r22_zoom01",
+    "zoom_bbox": [
+      300,
+      40,
+      500,
+      480
+    ],
+    "zoom_required_fov_deg": 36.7712892487271,
+    "target_visible": null,
+    "visible_basis": "zoom",
+    "note": "Re-rendered from region [300, 40, 500, 480] of r22_zoom01, fov 35 deg -> 35 deg"
+  },
+  {
+    "id": "r06_a090_e-25",
+    "pose": [
+      [
+        -1.0,
+        -2.3235335797424112e-17,
+        -4.982833841793949e-17,
+        0.11466823076832347
+      ],
+      [
+        5.4979488348944855e-17,
+        -0.42261826174069944,
+        -0.9063077870366499,
+        0.507763637905565
+      ],
+      [
+        0.0,
+        -0.9063077870366499,
+        0.42261826174069944,
+        0.46191885448785386
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "look_from",
+    "target_id": "r06",
+    "images": {
+      "rgb": "04_agent/views/r06/a090_e-25_rgb.png",
+      "depth": "04_agent/views/r06/a090_e-25_depth.npz",
+      "alpha": "04_agent/views/r06/a090_e-25_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 90.0,
+    "elevation_deg": -25.0,
+    "radius_factor": 1.6,
+    "distance": 0.8355358566091436,
+    "geometry_visibility": 0.5555555555555556,
+    "target_centre_px": [
+      320.0,
+      240.00000000000003
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.56 >= 0.50"
+  },
+  {
+    "id": "r06_zoom01",
+    "pose": [
+      [
+        -0.9960306067393764,
+        -0.05525682415907995,
+        -0.06978333484609611,
+        0.11466823076832347
+      ],
+      [
+        0.08901140622633626,
+        -0.6183194988933363,
+        -0.7808700063710372,
+        0.507763637905565
+      ],
+      [
+        0.0,
+        -0.7839819389961392,
+        0.6207836332635179,
+        0.46191885448785386
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "zoom",
+    "target_id": "r06",
+    "images": {
+      "rgb": "04_agent/views/r06/zoom01_rgb.png",
+      "depth": "04_agent/views/r06/zoom01_depth.npz",
+      "alpha": "04_agent/views/r06/zoom01_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 90.0,
+    "elevation_deg": -25.0,
+    "radius_factor": null,
+    "distance": 0.8355358566091436,
+    "geometry_visibility": 0.0,
+    "target_centre_px": [
+      235.59871103676107,
+      479.6525567392797
+    ],
+    "zoom_of": "r06_a090_e-25",
+    "zoom_bbox": [
+      180,
+      20,
+      520,
+      260
+    ],
+    "zoom_required_fov_deg": 50.23331790202686,
+    "target_visible": null,
+    "visible_basis": "zoom",
+    "note": "Re-rendered from region [180, 20, 520, 260] of r06_a090_e-25, fov 75 deg -> 35 deg"
+  },
+  {
+    "id": "o77_a045_e+30",
+    "pose": [
+      [
+        -0.7071067811865475,
+        0.3535533905932738,
+        -0.6123724356957946,
+        -0.029957260414740228
+      ],
+      [
+        0.7071067811865477,
+        0.3535533905932737,
+        -0.6123724356957945,
+        -0.057557732481163526
+      ],
+      [
+        0.0,
+        -0.8660254037844387,
+        -0.49999999999999994,
+        0.370278265305263
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "look_from",
+    "target_id": "o77",
+    "images": {
+      "rgb": "04_agent/views/o77/a045_e+30_rgb.png",
+      "depth": "04_agent/views/o77/a045_e+30_depth.npz",
+      "alpha": "04_agent/views/o77/a045_e+30_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 45.0,
+    "elevation_deg": 30.0,
+    "radius_factor": 3.5,
+    "distance": 0.4984898681745211,
+    "geometry_visibility": 0.7777777777777778,
+    "target_centre_px": [
+      320.0,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.78 >= 0.50"
+  },
+  {
+    "id": "o77_v01_e+25",
+    "pose": [
+      [
+        -0.7071067811865475,
+        0.2988362387301199,
+        -0.6408563820557885,
+        -0.015758301748656667
+      ],
+      [
+        0.7071067811865476,
+        0.29883623873011983,
+        -0.6408563820557884,
+        -0.043358773815079965
+      ],
+      [
+        0.0,
+        -0.9063077870366498,
+        -0.4226182617406995,
+        0.33170425280126903
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "orbit",
+    "target_id": "o77",
+    "images": {
+      "rgb": "04_agent/views/o77/v01_e+25_rgb.png",
+      "depth": "04_agent/views/o77/v01_e+25_depth.npz",
+      "alpha": "04_agent/views/o77/v01_e+25_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 45.0,
+    "elevation_deg": 25.0,
+    "radius_factor": 3.5,
+    "distance": 0.4984898681745211,
+    "geometry_visibility": 0.7777777777777778,
+    "target_centre_px": [
+      320.0,
+      239.99999999999997
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.78 >= 0.50"
+  },
+  {
+    "id": "o77_zoom01",
+    "pose": [
+      [
+        -0.6268983555417379,
+        0.3610555864046711,
+        -0.6903892491522763,
+        -0.015758301748656667
+      ],
+      [
+        0.779101053663172,
+        0.29052091806578634,
+        -0.5555170063527739,
+        -0.043358773815079965
+      ],
+      [
+        0.0,
+        -0.8861356892102877,
+        -0.4634258735847711,
+        0.33170425280126903
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "zoom",
+    "target_id": "o77",
+    "images": {
+      "rgb": "04_agent/views/o77/zoom01_rgb.png",
+      "depth": "04_agent/views/o77/zoom01_depth.npz",
+      "alpha": "04_agent/views/o77/zoom01_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 44.99999999999999,
+    "elevation_deg": 25.000000000000004,
+    "radius_factor": null,
+    "distance": 0.4984898681745211,
+    "geometry_visibility": 0.5555555555555556,
+    "target_centre_px": [
+      220.43799238896474,
+      196.0373558891423
+    ],
+    "zoom_of": "o77_v01_e+25",
+    "zoom_bbox": [
+      250,
+      190,
+      470,
+      330
+    ],
+    "zoom_required_fov_deg": 33.74866378131112,
+    "target_visible": null,
+    "visible_basis": "zoom",
+    "note": "Re-rendered from region [250, 190, 470, 330] of o77_v01_e+25, fov 75 deg -> 35 deg"
+  },
+  {
+    "id": "o77_a045_e+15",
+    "pose": [
+      [
+        -0.7071067811865475,
+        0.18301270189221933,
+        -0.6830127018922194,
+        0.005256196569328686
+      ],
+      [
+        0.7071067811865476,
+        0.1830127018922193,
+        -0.6830127018922193,
+        -0.022344275497094612
+      ],
+      [
+        0.0,
+        -0.9659258262890683,
+        -0.25881904510252074,
+        0.25005200289221347
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "look_from",
+    "target_id": "o77",
+    "images": {
+      "rgb": "04_agent/views/o77/a045_e+15_rgb.png",
+      "depth": "04_agent/views/o77/a045_e+15_depth.npz",
+      "alpha": "04_agent/views/o77/a045_e+15_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 45.0,
+    "elevation_deg": 15.0,
+    "radius_factor": 3.5,
+    "distance": 0.4984898681745211,
+    "geometry_visibility": 0.5555555555555556,
+    "target_centre_px": [
+      320.0,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.56 >= 0.50"
+  },
+  {
+    "id": "o77_a045_e+40",
+    "pose": [
+      [
+        -0.7071067811865476,
+        0.45451947767204376,
+        -0.541675220419702,
+        -0.06519910593802541
+      ],
+      [
+        0.7071067811865476,
+        0.45451947767204376,
+        -0.541675220419702,
+        -0.09279957800444866
+      ],
+      [
+        0.0,
+        -0.7660444431189782,
+        -0.6427876096865394,
+        0.44145644203486095
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "look_from",
+    "target_id": "o77",
+    "images": {
+      "rgb": "04_agent/views/o77/a045_e+40_rgb.png",
+      "depth": "04_agent/views/o77/a045_e+40_depth.npz",
+      "alpha": "04_agent/views/o77/a045_e+40_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 45.0,
+    "elevation_deg": 40.0,
+    "radius_factor": 3.5,
+    "distance": 0.4984898681745211,
+    "geometry_visibility": 0.7777777777777778,
+    "target_centre_px": [
+      320.0,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.78 >= 0.50"
+  },
+  {
+    "id": "r20_zoom01",
+    "pose": [
+      [
+        -1.0,
+        -5.590399168426396e-17,
+        -1.3713976547018646e-16,
+        0.3396682307683214
+      ],
+      [
+        1.4809649408224356e-16,
+        -0.3774835591531179,
+        -0.9260162863411715,
+        0.0006678999001956676
+      ],
+      [
+        0.0,
+        -0.9260162863411715,
+        0.3774835591531179,
+        0.55
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "zoom",
+    "target_id": "r20",
+    "images": {
+      "rgb": "04_agent/views/r20/zoom01_rgb.png",
+      "depth": "04_agent/views/r20/zoom01_depth.npz",
+      "alpha": "04_agent/views/r20/zoom01_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 89.99999999999999,
+    "elevation_deg": -22.647559048721238,
+    "radius_factor": null,
+    "distance": 0.957521720607569,
+    "geometry_visibility": 0.1111111111111111,
+    "target_centre_px": [
+      320.00000000000006,
+      231.68041340428255
+    ],
+    "zoom_of": "s03_v06",
+    "zoom_bbox": [
+      0,
+      0,
+      640,
+      140
+    ],
+    "zoom_required_fov_deg": 82.85204058158179,
+    "target_visible": null,
+    "visible_basis": "zoom",
+    "note": "Re-rendered from region [0, 0, 640, 140] of s03_v06, fov 75 deg -> 35 deg"
+  },
+  {
+    "id": "r27_zoom01",
+    "pose": [
+      [
+        -0.8464999436661419,
+        0.17092998591593878,
+        0.5042031190780115,
+        -0.010331769231676446
+      ],
+      [
+        -0.5323888103381009,
+        -0.2717792347228481,
+        -0.8016846026962503,
+        0.07566789990019585
+      ],
+      [
+        0.0,
+        -0.9470580697550917,
+        0.32106231873541313,
+        0.55
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "zoom",
+    "target_id": "r27",
+    "images": {
+      "rgb": "04_agent/views/r27/zoom01_rgb.png",
+      "depth": "04_agent/views/r27/zoom01_depth.npz",
+      "alpha": "04_agent/views/r27/zoom01_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 113.35425162481273,
+    "elevation_deg": -19.399756080643282,
+    "radius_factor": null,
+    "distance": 1.0630291540632908,
+    "geometry_visibility": 0.1111111111111111,
+    "target_centre_px": [
+      468.2354501509011,
+      224.2913987456633
+    ],
+    "zoom_of": "s06_v07",
+    "zoom_bbox": [
+      325,
+      20,
+      505,
+      170
+    ],
+    "zoom_required_fov_deg": 30.833254777412385,
+    "target_visible": null,
+    "visible_basis": "zoom",
+    "note": "Re-rendered from region [325, 20, 505, 170] of s06_v07, fov 75 deg -> 35 deg"
+  },
+  {
+    "pose": [
+      [
+        -0.8464999436661419,
+        0.17092998591593878,
+        0.5042031190780115,
+        -0.010331769231676446
+      ],
+      [
+        -0.5323888103381009,
+        -0.2717792347228481,
+        -0.8016846026962503,
+        0.07566789990019585
+      ],
+      [
+        0.0,
+        -0.9470580697550917,
+        0.32106231873541313,
+        0.55
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "depth",
+    "target_id": "r27",
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 113.35425162481273,
+    "elevation_deg": -19.399756080643282,
+    "id": "r27_zoom01_depth",
+    "images": {
+      "rgb": "04_agent/views/depth/depth03_r27_zoom01_depth.png"
+    }
+  },
+  {
+    "pose": [
+      [
+        -0.8464999436661419,
+        0.17092998591593878,
+        0.5042031190780115,
+        -0.010331769231676446
+      ],
+      [
+        -0.5323888103381009,
+        -0.2717792347228481,
+        -0.8016846026962503,
+        0.07566789990019585
+      ],
+      [
+        0.0,
+        -0.9470580697550917,
+        0.32106231873541313,
+        0.55
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "depth",
+    "target_id": "r27",
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 113.35425162481273,
+    "elevation_deg": -19.399756080643282,
+    "id": "r27_zoom01_alpha",
+    "images": {
+      "rgb": "04_agent/views/depth/depth03_r27_zoom01_alpha.png"
+    }
+  },
+  {
+    "id": "o87_v01_e+30",
+    "pose": [
+      [
+        -0.7071067811865475,
+        0.3535533905932738,
+        -0.6123724356957946,
+        -0.120358334943021
+      ],
+      [
+        0.7071067811865477,
+        0.3535533905932737,
+        -0.6123724356957945,
+        -0.14176211535899721
+      ],
+      [
+        0.0,
+        -0.8660254037844387,
+        -0.49999999999999994,
+        0.2643470353737283
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "orbit",
+    "target_id": "o87",
+    "images": {
+      "rgb": "04_agent/views/o87/v01_e+30_rgb.png",
+      "depth": "04_agent/views/o87/v01_e+30_depth.npz",
+      "alpha": "04_agent/views/o87/v01_e+30_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 45.0,
+    "elevation_deg": 30.0,
+    "radius_factor": 3.0,
+    "distance": 0.34497776590671453,
+    "geometry_visibility": 0.7777777777777778,
+    "target_centre_px": [
+      319.99999999999994,
+      239.99999999999997
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.78 >= 0.50"
+  },
+  {
+    "id": "o87_a045_e+10",
+    "pose": [
+      [
+        -0.7071067811865475,
+        0.12278780396897285,
+        -0.696364240320019,
+        -0.09138302982928281
+      ],
+      [
+        0.7071067811865476,
+        0.12278780396897282,
+        -0.6963642403200189,
+        -0.11278681024525902
+      ],
+      [
+        0.0,
+        -0.984807753012208,
+        -0.17364817766693033,
+        0.1517629128056809
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "look_from",
+    "target_id": "o87",
+    "images": {
+      "rgb": "04_agent/views/o87/a045_e+10_rgb.png",
+      "depth": "04_agent/views/o87/a045_e+10_depth.npz",
+      "alpha": "04_agent/views/o87/a045_e+10_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 45.0,
+    "elevation_deg": 10.0,
+    "radius_factor": 3.0,
+    "distance": 0.34497776590671453,
+    "geometry_visibility": 0.5555555555555556,
+    "target_centre_px": [
+      320.0,
+      240.0
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.56 >= 0.50"
+  },
+  {
+    "id": "o87_a030_e+30",
+    "pose": [
+      [
+        -0.4999999999999999,
+        0.43301270189221924,
+        -0.7500000000000001,
+        -0.07287988528217348
+      ],
+      [
+        0.8660254037844386,
+        0.24999999999999992,
+        -0.4330127018922193,
+        -0.2036372356201776
+      ],
+      [
+        0.0,
+        -0.8660254037844386,
+        -0.49999999999999994,
+        0.2643470353737283
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 75.0,
+    "purpose": "look_from",
+    "target_id": "o87",
+    "images": {
+      "rgb": "04_agent/views/o87/a030_e+30_rgb.png",
+      "depth": "04_agent/views/o87/a030_e+30_depth.npz",
+      "alpha": "04_agent/views/o87/a030_e+30_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 30.0,
+    "elevation_deg": 30.0,
+    "radius_factor": 3.0,
+    "distance": 0.34497776590671453,
+    "geometry_visibility": 0.6666666666666666,
+    "target_centre_px": [
+      320.0,
+      239.99999999999997
+    ],
+    "target_visible": true,
+    "visible_basis": "geometry",
+    "note": "geometry visibility 0.67 >= 0.50"
+  },
+  {
+    "id": "o87_zoom01",
+    "pose": [
+      [
+        -0.6539447518243318,
+        0.11318176690763558,
+        -0.7480281740690512,
+        -0.09138302982928281
+      ],
+      [
+        0.7565423065245017,
+        0.09783276074998463,
+        -0.6465852529733593,
+        -0.11278681024525902
+      ],
+      [
+        0.0,
+        -0.9887459929444478,
+        -0.14960401544175908,
+        0.1517629128056809
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "zoom",
+    "target_id": "o87",
+    "images": {
+      "rgb": "04_agent/views/o87/zoom01_rgb.png",
+      "depth": "04_agent/views/o87/zoom01_depth.npz",
+      "alpha": "04_agent/views/o87/zoom01_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 45.0,
+    "elevation_deg": 10.0,
+    "radius_factor": null,
+    "distance": 0.34497776590671453,
+    "geometry_visibility": 0.3333333333333333,
+    "target_centre_px": [
+      247.28129304237893,
+      265.1921292627386
+    ],
+    "zoom_of": "o87_a045_e+10",
+    "zoom_bbox": [
+      240,
+      140,
+      460,
+      320
+    ],
+    "zoom_required_fov_deg": 36.619767606281705,
+    "target_visible": null,
+    "visible_basis": "zoom",
+    "note": "Re-rendered from region [240, 140, 460, 320] of o87_a045_e+10, fov 75 deg -> 35 deg"
+  },
+  {
+    "pose": [
+      [
+        -0.6539447518243318,
+        0.11318176690763558,
+        -0.7480281740690512,
+        -0.09138302982928281
+      ],
+      [
+        0.7565423065245017,
+        0.09783276074998463,
+        -0.6465852529733593,
+        -0.11278681024525902
+      ],
+      [
+        0.0,
+        -0.9887459929444478,
+        -0.14960401544175908,
+        0.1517629128056809
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "depth",
+    "target_id": "o87",
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 45.0,
+    "elevation_deg": 10.0,
+    "id": "o87_zoom01_depth",
+    "images": {
+      "rgb": "04_agent/views/depth/depth03_o87_zoom01_depth.png"
+    }
+  },
+  {
+    "pose": [
+      [
+        -0.6539447518243318,
+        0.11318176690763558,
+        -0.7480281740690512,
+        -0.09138302982928281
+      ],
+      [
+        0.7565423065245017,
+        0.09783276074998463,
+        -0.6465852529733593,
+        -0.11278681024525902
+      ],
+      [
+        0.0,
+        -0.9887459929444478,
+        -0.14960401544175908,
+        0.1517629128056809
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "depth",
+    "target_id": "o87",
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 45.0,
+    "elevation_deg": 10.0,
+    "id": "o87_zoom01_alpha",
+    "images": {
+      "rgb": "04_agent/views/depth/depth03_o87_zoom01_alpha.png"
+    }
+  },
+  {
+    "id": "o89_zoom01",
+    "pose": [
+      [
+        -0.9934886863137452,
+        -0.09650019785485389,
+        0.060563536724359344,
+        0.3396682307683214
+      ],
+      [
+        -0.11393081306911125,
+        0.8414918862878538,
+        -0.5281204172772731,
+        0.0006678999001956676
+      ],
+      [
+        0.0,
+        -0.5315817125576122,
+        -0.8470070146547289,
+        0.55
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 20.0,
+    "purpose": "zoom",
+    "target_id": "o89",
+    "images": {
+      "rgb": "04_agent/views/o89/zoom01_rgb.png",
+      "depth": "04_agent/views/o89/zoom01_depth.npz",
+      "alpha": "04_agent/views/o89/zoom01_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 96.4088174825461,
+    "elevation_deg": 57.77768012469613,
+    "radius_factor": null,
+    "distance": 0.3116774707005262,
+    "geometry_visibility": 1.0,
+    "target_centre_px": [
+      322.248642791201,
+      236.52015280020106
+    ],
+    "zoom_of": "s03_v11",
+    "zoom_bbox": [
+      235,
+      380,
+      350,
+      455
+    ],
+    "zoom_required_fov_deg": 18.019728585211357,
+    "target_visible": null,
+    "visible_basis": "zoom",
+    "note": "Re-rendered from region [235, 380, 350, 455] of s03_v11, fov 75 deg -> 20 deg"
+  },
+  {
+    "id": "o89_zoom03",
+    "pose": [
+      [
+        -0.9810270144834623,
+        -0.17052574588509214,
+        0.09223321985053706,
+        0.3396682307683214
+      ],
+      [
+        -0.19387108307755577,
+        0.8628948718014591,
+        -0.46671880545471783,
+        0.0006678999001956676
+      ],
+      [
+        0.0,
+        -0.47574511054668367,
+        -0.8795831909438263,
+        0.55
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 20.0,
+    "purpose": "zoom",
+    "target_id": "o89",
+    "images": {
+      "rgb": "04_agent/views/o89/zoom03_rgb.png",
+      "depth": "04_agent/views/o89/zoom03_depth.npz",
+      "alpha": "04_agent/views/o89/zoom03_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 96.4088174825461,
+    "elevation_deg": 57.77768012469613,
+    "radius_factor": null,
+    "distance": 0.3116774707005262,
+    "geometry_visibility": 0.8888888888888888,
+    "target_centre_px": [
+      400.71656443282853,
+      121.85126459661657
+    ],
+    "zoom_of": "o89_zoom01",
+    "zoom_bbox": [
+      80,
+      290,
+      420,
+      430
+    ],
+    "zoom_required_fov_deg": 12.296927973838143,
+    "target_visible": null,
+    "visible_basis": "zoom",
+    "note": "Re-rendered from region [80, 290, 420, 430] of o89_zoom01, fov 20 deg -> 20 deg"
+  },
+  {
+    "pose": [
+      [
+        -0.9810270144834623,
+        -0.17052574588509214,
+        0.09223321985053706,
+        0.3396682307683214
+      ],
+      [
+        -0.19387108307755577,
+        0.8628948718014591,
+        -0.46671880545471783,
+        0.0006678999001956676
+      ],
+      [
+        0.0,
+        -0.47574511054668367,
+        -0.8795831909438263,
+        0.55
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 20.0,
+    "purpose": "depth",
+    "target_id": "o89",
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 96.4088174825461,
+    "elevation_deg": 57.77768012469613,
+    "id": "o89_zoom03_depth",
+    "images": {
+      "rgb": "04_agent/views/depth/depth04_o89_zoom03_depth.png"
+    }
+  },
+  {
+    "pose": [
+      [
+        -0.9810270144834623,
+        -0.17052574588509214,
+        0.09223321985053706,
+        0.3396682307683214
+      ],
+      [
+        -0.19387108307755577,
+        0.8628948718014591,
+        -0.46671880545471783,
+        0.0006678999001956676
+      ],
+      [
+        0.0,
+        -0.47574511054668367,
+        -0.8795831909438263,
+        0.55
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 20.0,
+    "purpose": "depth",
+    "target_id": "o89",
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 96.4088174825461,
+    "elevation_deg": 57.77768012469613,
+    "id": "o89_zoom03_alpha",
+    "images": {
+      "rgb": "04_agent/views/depth/depth04_o89_zoom03_alpha.png"
+    }
+  },
+  {
+    "id": "r26_zoom01",
+    "pose": [
+      [
+        -1.0,
+        -6.776840301940853e-17,
+        -1.702506068276082e-16,
+        -0.010331769231676446
+      ],
+      [
+        1.8324253210695874e-16,
+        -0.3698290033443332,
+        -0.92909983763067,
+        0.07566789990019585
+      ],
+      [
+        0.0,
+        -0.92909983763067,
+        0.3698290033443332,
+        0.55
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "zoom",
+    "target_id": "r26",
+    "images": {
+      "rgb": "04_agent/views/r26/zoom01_rgb.png",
+      "depth": "04_agent/views/r26/zoom01_depth.npz",
+      "alpha": "04_agent/views/r26/zoom01_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": 89.99999999999999,
+    "elevation_deg": -21.705071865817306,
+    "radius_factor": null,
+    "distance": 1.0929099568099352,
+    "geometry_visibility": 0.0,
+    "target_centre_px": [
+      320.0,
+      240.00000000000009
+    ],
+    "zoom_of": "s06_v06",
+    "zoom_bbox": [
+      0,
+      0,
+      640,
+      148
+    ],
+    "zoom_required_fov_deg": 82.85204058158179,
+    "target_visible": null,
+    "visible_basis": "zoom",
+    "note": "Re-rendered from region [0, 0, 640, 148] of s06_v06, fov 75 deg -> 35 deg"
+  },
+  {
+    "id": "r17_zoom01",
+    "pose": [
+      [
+        0.7071067811865476,
+        -0.2867332998611015,
+        -0.6463621390140079,
+        0.3396682307683214
+      ],
+      [
+        0.7071067811865475,
+        0.2867332998611015,
+        0.646362139014008,
+        0.0006678999001956676
+      ],
+      [
+        -0.0,
+        -0.9140941031980938,
+        0.40550212144756126,
+        0.55
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "zoom",
+    "target_id": "r17",
+    "images": {
+      "rgb": "04_agent/views/r17/zoom01_rgb.png",
+      "depth": "04_agent/views/r17/zoom01_depth.npz",
+      "alpha": "04_agent/views/r17/zoom01_alpha.png"
+    },
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": -45.00000000000001,
+    "elevation_deg": -24.15178416870838,
+    "radius_factor": null,
+    "distance": 1.1317959400893303,
+    "geometry_visibility": 0.1111111111111111,
+    "target_centre_px": [
+      319.99999999999994,
+      235.940256025897
+    ],
+    "zoom_of": "s03_v03",
+    "zoom_bbox": [
+      0,
+      0,
+      640,
+      110
+    ],
+    "zoom_required_fov_deg": 82.85204058158179,
+    "target_visible": null,
+    "visible_basis": "zoom",
+    "note": "Re-rendered from region [0, 0, 640, 110] of s03_v03, fov 75 deg -> 35 deg"
+  },
+  {
+    "pose": [
+      [
+        0.7071067811865476,
+        -0.2867332998611015,
+        -0.6463621390140079,
+        0.3396682307683214
+      ],
+      [
+        0.7071067811865475,
+        0.2867332998611015,
+        0.646362139014008,
+        0.0006678999001956676
+      ],
+      [
+        -0.0,
+        -0.9140941031980938,
+        0.40550212144756126,
+        0.55
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "depth",
+    "target_id": "r17",
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": -45.00000000000001,
+    "elevation_deg": -24.15178416870838,
+    "id": "r17_zoom01_depth",
+    "images": {
+      "rgb": "04_agent/views/depth/depth03_r17_zoom01_depth.png"
+    }
+  },
+  {
+    "pose": [
+      [
+        0.7071067811865476,
+        -0.2867332998611015,
+        -0.6463621390140079,
+        0.3396682307683214
+      ],
+      [
+        0.7071067811865475,
+        0.2867332998611015,
+        0.646362139014008,
+        0.0006678999001956676
+      ],
+      [
+        -0.0,
+        -0.9140941031980938,
+        0.40550212144756126,
+        0.55
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov": 35.0,
+    "purpose": "depth",
+    "target_id": "r17",
+    "width": 640,
+    "height": 480,
+    "azimuth_deg": -45.00000000000001,
+    "elevation_deg": -24.15178416870838,
+    "id": "r17_zoom01_alpha",
+    "images": {
+      "rgb": "04_agent/views/depth/depth03_r17_zoom01_alpha.png"
+    }
+  }
+]

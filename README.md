@@ -34,40 +34,46 @@ flowchart TD
 Each stage reads the previous stage's run directory and writes its own, so a
 single stage can be re-run without repeating earlier work.
 
-## Example walkthrough (every stage saved)
+## Real-scene example: room
 
-A complete example run is committed under
-[`examples/walkthrough/example_run/`](examples/walkthrough/example_run/). It
-uses a small synthetic room (`examples/example_scene/example.ply`, 7,226
-Gaussians) and a deterministic offline VLM stub, so it needs **no API key**.
-Reproduce it with:
+A complete run on a real indoor scene is saved under
+[`examples/room/`](examples/room/). It uses the **room** living room from
+Mip-NeRF 360 (2,389,186 Gaussians, 538 MB PLY) placed at `data/room.ply`. The
+PLY itself is not committed; the saved run, artifacts and preview figures are
+in `examples/room/`. See
+[`examples/room/README.md`](examples/room/README.md) for provenance and
+[`examples/room/run_example.sh`](examples/room/run_example.sh) for the command
+sequence.
 
-```bash
-python examples/build_walkthrough.py
-```
+Run summary (DeepSeek `deepseek-flash`, temperature 0):
 
-The run contains 8 targets: three objects (`red box`, `table`, `blue chair`)
-and five surfaces (four walls and the floor). The agent records one suspected
-finding (`F001`, blur) and marks one object unreachable. The sections below
-show real artifacts from this run.
+| Stage | Result |
+|---|---|
+| 0 Normalize | manual up `[-0.0181, -0.1208, 0.9925]`, `H = 1.2344`, `floor_t = -0.1796`, 55,083 occupied voxels, 581 free cells |
+| 1 Survey | 6 stations, 72 views, 1 rejected `too_close` attempt |
+| 2 Inventory | 538 valid entries → 108 objects, 27 regions, 2 surfaces; 65/72 views covered |
+| 3 Baseline | 135 object targets, 21,343 depth tiles, 29 accepted cross-view pairs |
+| 4 Agent | 62 queued targets inspected: 17 pass, 21 defect, 3 suspected, 13 unreachable, 8 not inspected (500/500 API-call budget); 38 findings (23 confirmed, 15 suspected) |
+| 5 Report | standalone offline `report.html` (7.4 MB) with embedded evidence images |
+
+The sections below show real artifacts from this saved room run.
 
 ### Step 0 — Normalize
 
 Detect the up direction, floor, scale `H` and canonical frame; build occupancy
-and free space. `overview.png` shows the top-down layout (stations in red,
-occupied voxels dark, free space green). `strip.png` shows candidate up
-directions for manual fallback when automatic detection fails.
+and free space. The example uses the manual up vector recorded in
+`configs/scenes.yaml`, chosen from the candidate strip below.
 
 <p>
-  <img src="examples/walkthrough/example_run/00_normalize/overview.png" width="46%" alt="Normalized top-down occupancy and free-space map">
-  <img src="examples/walkthrough/example_run/00_normalize/strip.png" width="40%" alt="Candidate up-direction strip">
+  <img src="examples/room/figures/stage0_overview_crop.png" width="42%" alt="Room top-down occupancy and free-space map (cropped to the room region)">
+  <img src="examples/room/example_run/00_normalize/strip.png" width="46%" alt="Candidate up-direction strip">
 </p>
 
-Artifacts: [`00_normalize/frame.json`](examples/walkthrough/example_run/00_normalize/frame.json)
-(`decision: auto`, `up_source: auto`, `H ≈ 1.0`),
-[`overview.png`](examples/walkthrough/example_run/00_normalize/overview.png),
-[`strip.png`](examples/walkthrough/example_run/00_normalize/strip.png),
-[`occupancy.npz`](examples/walkthrough/example_run/00_normalize/occupancy.npz).
+Artifacts: [`00_normalize/frame.json`](examples/room/example_run/00_normalize/frame.json),
+[`overview.png`](examples/room/example_run/00_normalize/overview.png) (full extent),
+[`strip.png`](examples/room/example_run/00_normalize/strip.png),
+[`occupancy.npz`](examples/room/example_run/00_normalize/occupancy.npz).
+The preview figure is cropped to the room region for readability.
 
 ### Step 1 — Survey
 
@@ -75,34 +81,33 @@ Pick survey stations in free space and render 12 views per station (8
 horizontal + 4 downward). Each view has RGB, depth and alpha.
 
 <p>
-  <img src="examples/walkthrough/example_run/01_survey/contact_sheets/s01.png" width="48%" alt="Survey contact sheet station s01">
-  <img src="examples/walkthrough/example_run/01_survey/contact_sheets/s02.png" width="48%" alt="Survey contact sheet station s02">
+  <img src="examples/room/example_run/01_survey/contact_sheets/s01.png" width="48%" alt="Survey contact sheet station s01">
+  <img src="examples/room/example_run/01_survey/contact_sheets/s02.png" width="48%" alt="Survey contact sheet station s02">
 </p>
 
-Artifacts: [`01_survey/stations.json`](examples/walkthrough/example_run/01_survey/stations.json),
-[`01_survey/views.json`](examples/walkthrough/example_run/01_survey/views.json),
-[`01_survey/contact_sheets/`](examples/walkthrough/example_run/01_survey/contact_sheets/),
-and all 24 view RGB/depth/alpha files under
-[`01_survey/views/`](examples/walkthrough/example_run/01_survey/views/).
+Artifacts: [`01_survey/stations.json`](examples/room/example_run/01_survey/stations.json),
+[`01_survey/views.json`](examples/room/example_run/01_survey/views.json) and all
+six contact sheets under
+[`01_survey/contact_sheets/`](examples/room/example_run/01_survey/contact_sheets/).
 
 ### Step 2 — Inventory
 
-The VLM lists objects, walls, floor and regions per station; boxes are lifted to
-3D, merged and scored for risk. In the example, the stub reports `red box`,
-`table` and `blue chair` (plus wall/floor observations), which reconstruct to
-three object targets and five surface targets.
+The VLM lists objects, anomalies, walls and floor per station; boxes are lifted
+to 3D, merged and scored for risk. The 72 survey views yield 538 valid entries
+(108 objects, 27 regions, 2 surfaces). Below are a cropped top-down view of the
+inventory and an example bbox overlay.
 
 <p>
-  <img src="examples/walkthrough/example_run/02_inventory/annotated_overview.png" width="48%" alt="Inventory targets on the top-down map">
-  <img src="examples/walkthrough/example_run/02_inventory/bbox_overlay/s01/s01_v04.png" width="48%" alt="Inventory bbox overlay">
+  <img src="examples/room/figures/stage2_inventory_crop.png" width="42%" alt="Inventory targets on the room top-down map">
+  <img src="examples/room/example_run/02_inventory/bbox_overlay/s01/s01_v06.png" width="54%" alt="Inventory bbox overlay for survey view s01_v06">
 </p>
 
-Artifacts: [`02_inventory/inventory.json`](examples/walkthrough/example_run/02_inventory/inventory.json),
-[`entries.json`](examples/walkthrough/example_run/02_inventory/entries.json),
-[`risk_table.json`](examples/walkthrough/example_run/02_inventory/risk_table.json),
-[`annotated_overview.png`](examples/walkthrough/example_run/02_inventory/annotated_overview.png),
-[`bbox_overlay/`](examples/walkthrough/example_run/02_inventory/bbox_overlay/), and raw VLM replies in
-[`02_inventory/raw/`](examples/walkthrough/example_run/02_inventory/raw/).
+Artifacts: [`02_inventory/inventory.json`](examples/room/example_run/02_inventory/inventory.json),
+[`entries.json`](examples/room/example_run/02_inventory/entries.json),
+[`risk_table.json`](examples/room/example_run/02_inventory/risk_table.json),
+[`annotated_overview.png`](examples/room/example_run/02_inventory/annotated_overview.png),
+[`bbox_overlay/`](examples/room/example_run/02_inventory/bbox_overlay/) and raw
+VLM replies in [`02_inventory/raw/`](examples/room/example_run/02_inventory/raw/).
 
 ### Step 3 — Baseline
 
@@ -110,58 +115,64 @@ Compute scene-level statistics without calling the VLM: object primitive
 statistics, depth-spread tiles and cross-view consistency pairs. Tools use
 these percentiles to calibrate abnormal flags.
 
-![Scene baseline summary](examples/walkthrough/figures/stage3_baseline.png)
+![Scene baseline summary](examples/room/figures/stage3_baseline.png)
 
-Artifact: [`04_agent/scene_baseline.json`](examples/walkthrough/example_run/04_agent/scene_baseline.json)
-(1,836 depth-spread tiles, 21 accepted cross-view pairs in the example).
+Artifact: [`04_agent/scene_baseline.json`](examples/room/example_run/04_agent/scene_baseline.json)
+(135 object targets, 21,343 depth-spread tiles, 29 accepted cross-view pairs).
 
 ### Step 4 — Agent inspection
 
 Consolidate inventory targets, build a risk-ordered queue and inspect each
-target in its own tool-calling conversation. For `o01` (red box) the example
-agent calls `orbit` → `show_depth` (measurement `m01`) → `record_finding`
-(suspected blur) → `close_target`. Surface targets call `planarity`; other
-objects call `orbit` and close with a pass or unreachable verdict.
+target in its own tool-calling conversation. In the example, 62 targets were
+queued (33 objects, 27 regions, 2 surfaces). The featured finding `F007` is a
+confirmed `floater` on region `r21`: the survey context marks the artifact
+region, the agent zooms in, and `depth_layers` reports `multi_layer` and
+`diffuse_depth` flags supporting the confirmed status.
 
-![Agent workflow](examples/walkthrough/figures/stage4_agent_workflow.png)
+![Agent workflow](examples/room/figures/stage4_agent_workflow.png)
 
 Example finding record:
 
 ```json
 {
-  "id": "F001",
-  "target_id": "o01",
-  "type": "blur",
-  "severity": "medium",
-  "status": "suspected",
-  "evidence_views": ["o01_v00_e+00"],
+  "id": "F007",
+  "target_id": "r21",
+  "type": "floater",
+  "severity": "high",
+  "status": "confirmed",
+  "evidence_views": ["r21_zoom01"],
   "measurements": ["m01"],
-  "hypothesis": "The region appears locally blurred; Gaussian density may be low near the surface.",
-  "location_basis": "target_center"
+  "measurement_flags": ["multi_layer", "diffuse_depth"],
+  "hypothesis": "This patch near the wall corner has no coherent surface: ~40% of rays carry multiple depth layers with large depth spread, so a cluster of low-opacity Gaussians floats in mid-air in front of the corner, likely residual from poor observation/featureless corner geometry during capture.",
+  "location_basis": "bbox_backprojection"
 }
 ```
 
-Artifacts: [`04_agent/inventory_merged.json`](examples/walkthrough/example_run/04_agent/inventory_merged.json),
-[`queue.json`](examples/walkthrough/example_run/04_agent/queue.json),
-[`findings.json`](examples/walkthrough/example_run/04_agent/findings.json),
-[`target_states.json`](examples/walkthrough/example_run/04_agent/target_states.json),
-[`budget.json`](examples/walkthrough/example_run/04_agent/budget.json),
-[`run_summary.json`](examples/walkthrough/example_run/04_agent/run_summary.json),
-[`target_logs/`](examples/walkthrough/example_run/04_agent/target_logs/) and rendered
-[`04_agent/views/`](examples/walkthrough/example_run/04_agent/views/).
+This run registered 38 findings: 33 regular findings (23 confirmed, 10
+suspected) plus 5 `suspected_unobserved_region` entries. Types across all 38
+findings: 12 floater, 8 blur, 5 ghosting, 5 suspected unobserved region,
+4 needle artifact, 4 hole. The agent used 500/500 scene API calls.
+
+Artifacts: [`04_agent/inventory_merged.json`](examples/room/example_run/04_agent/inventory_merged.json),
+[`queue.json`](examples/room/example_run/04_agent/queue.json),
+[`findings.json`](examples/room/example_run/04_agent/findings.json),
+[`target_states.json`](examples/room/example_run/04_agent/target_states.json),
+[`budget.json`](examples/room/example_run/04_agent/budget.json),
+[`run_summary.json`](examples/room/example_run/04_agent/run_summary.json),
+[`target_logs/`](examples/room/example_run/04_agent/target_logs/) and
+[`views.json`](examples/room/example_run/04_agent/views.json).
+Large raw agent view arrays are not committed; `report.html` embeds the
+evidence images.
 
 ### Step 5 — Report
 
 Generate the standalone offline HTML report with embedded evidence images,
 checklist, finding cards, surface checks, coverage notes and call statistics.
 
-![Report preview](examples/walkthrough/figures/stage5_report_preview.png)
+![Report preview](examples/room/figures/stage5_report_preview.png)
 
 Open the complete example report:
-[`examples/walkthrough/example_run/05_report/report.html`](examples/walkthrough/example_run/05_report/report.html).
-
-Artifacts: [`05_report/report.html`](examples/walkthrough/example_run/05_report/report.html)
-and embedded assets under [`05_report/assets/`](examples/walkthrough/example_run/05_report/assets/).
+[`examples/room/example_run/05_report/report.html`](examples/room/example_run/05_report/report.html).
 
 ## Installation
 
@@ -186,26 +197,25 @@ python scripts/check_vlm.py          # should print result: PASS
 
 ## Quickstart
 
-### Run the example scene
+### Run the room example
 
-The example scene is already included at `examples/example_scene/example.ply`
-and configured in `configs/scenes.yaml` with compact settings (2 stations,
-320×240 renders):
+Place a standard 3DGS PLY for the room scene at `data/room.ply`. The scene
+entry is already configured in `configs/scenes.yaml` (including the manual up
+vector used in the saved run):
 
 ```bash
-python scripts/run_normalize.py --scene example
-# Note the RUN_DIR printed at the end, e.g. data/runs/example/<timestamp>
+# full pipeline
+bash examples/room/run_example.sh
 
+# or run the stages manually:
+python scripts/run_normalize.py --scene room
+# Note the RUN_DIR printed at the end, e.g. data/runs/room/<timestamp>
 python scripts/run_survey.py --run <RUN_DIR>
 python scripts/run_inventory.py --run <RUN_DIR>
 python scripts/run_baseline.py --run <RUN_DIR>
 python scripts/run_agent.py --run <RUN_DIR>
 python scripts/run_report.py --run <RUN_DIR>
 ```
-
-`examples/run_example.sh` runs the non-VLM stages (normalize + survey)
-automatically. To regenerate the committed example artifacts without an API
-key, run `python examples/build_walkthrough.py`.
 
 ### Use your own scene
 
@@ -287,9 +297,8 @@ python -m pytest -q -m "not gpu and not realdata"   # CPU-only
 python -m pytest -q                                 # includes GPU/real-data tests
 ```
 
-Markers: `gpu` (needs CUDA/gsplat), `realdata` (needs the example scene or a
-generated run directory), `slow`. Tests skip automatically when data are
-missing.
+Markers: `gpu` (needs CUDA/gsplat), `realdata` (needs `data/room.ply` or a
+generated room run), `slow`. Tests skip automatically when data are missing.
 
 ## Project layout
 
@@ -308,7 +317,7 @@ src/gsinspect/
   state.py     inspection map records (View, Target, Finding, Budget)
 configs/       default.yaml, scenes.yaml, env example
 scripts/       stage entry points (run_normalize.py ... run_report.py)
-examples/      toy scene, offline walkthrough builder, saved artifacts
+examples/      room example run, figures, runner script
 docs/          architecture notes (English / Chinese)
 tests/         unit and integration tests
 ```

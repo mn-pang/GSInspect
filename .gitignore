@@ -1,7 +1,6 @@
 # Data and run outputs
 data/
 *.ply
-!examples/example_scene/example.ply
 *.tar.gz
 
 # Secrets

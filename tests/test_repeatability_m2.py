@@ -29,21 +29,19 @@ def _example_run() -> Path | None:
     if configured:
         path = Path(configured)
         return path if path.exists() else None
-    root = ROOT / "data" / "runs" / "example"
-    if root.exists():
-        runs = sorted(path for path in root.iterdir() if path.is_dir())
-        if runs:
-            return runs[-1]
-    committed = ROOT / "examples" / "walkthrough" / "example_run"
-    return committed if committed.exists() else None
+    root = ROOT / "data" / "runs" / "room"
+    if not root.exists():
+        return None
+    runs = sorted(path for path in root.iterdir() if path.is_dir())
+    return runs[-1] if runs else None
 
 
 @pytest.mark.realdata
 @pytest.mark.slow
 def test_inventory_json_is_repeatable(monkeypatch, tmp_path):
     run = _example_run()
-    if run is None or not (ROOT / "examples/example_scene/example.ply").exists():
-        pytest.skip("example run/data not available; run the quickstart first")
+    if run is None or not (ROOT / "data" / "room.ply").exists():
+        pytest.skip("room run/data not available; run the room example first")
     monkeypatch.setenv("DEEPSEEK_API_KEY", "sk-test")
 
     def fake_chat(self, messages, *, schema=None, meta=None):
@@ -54,7 +52,7 @@ def test_inventory_json_is_repeatable(monkeypatch, tmp_path):
                            latency_s=0.0)
 
     monkeypatch.setattr(DeepSeekVLM, "chat", fake_chat)
-    cfg = load_scene_config("example")
+    cfg = load_scene_config("room")
     out1, out2 = tmp_path / "inv1", tmp_path / "inv2"
     run_inventory(run, cfg, station_filter=["s01"], output_dir=out1)
     run_inventory(run, cfg, station_filter=["s01"], output_dir=out2)
@@ -82,9 +80,9 @@ def test_orbit_plan_is_repeatable():
     from gsinspect.scene.ply import read_ply
 
     run = _example_run()
-    if run is None or not (ROOT / "examples/example_scene/example.ply").exists():
-        pytest.skip("example run/data not available; run the quickstart first")
-    cfg = load_scene_config("example")
+    if run is None or not (ROOT / "data" / "room.ply").exists():
+        pytest.skip("room run/data not available; run the room example first")
+    cfg = load_scene_config("room")
     frame_doc = json.loads(
         (run / "00_normalize/frame.json").read_text(encoding="utf-8"))
     frame = Frame.from_dict(frame_doc["frame"])
@@ -98,7 +96,7 @@ def test_orbit_plan_is_repeatable():
                      voxel_size=float(data["voxel_size"]))
     inventory_path = run / "02_inventory/inventory.json"
     if not inventory_path.exists():
-        pytest.skip("inventory not available for this example run")
+        pytest.skip("inventory not available for this room run")
     inventory = read_inventory(inventory_path)
     objects = [t for t in inventory["targets"] if t.get("kind") == "object"]
     if not objects:

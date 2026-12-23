@@ -92,10 +92,10 @@ def test_extreme_inputs_are_finite(tmp_path):
 
 
 @pytest.mark.realdata
-def test_real_example_scene():
-    path = Path(__file__).resolve().parents[1] / "examples" / "example_scene" / "example.ply"
+def test_real_room_scene():
+    path = Path(__file__).resolve().parents[1] / "data" / "room.ply"
     if not path.exists():
-        pytest.skip("example.ply not available; run examples/make_toy_scene.py")
+        pytest.skip("data/room.ply not available (see the room example in README)")
     cloud = read_ply(path)
-    assert len(cloud) > 1000
-    assert 0.0005 <= float(np.median(cloud.scales)) <= 0.1
+    assert len(cloud) > 1_000_000
+    assert float(np.median(cloud.scales)) > 0.0

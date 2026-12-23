@@ -25,115 +25,128 @@ flowchart TD
 
 每个阶段读取上一阶段的运行目录并写出自己的产物，单个阶段可以单独重跑。
 
-## 完整示例（保存每一步产物）
+## 真实场景示例：room
 
-完整示例运行结果保存在
-[`examples/walkthrough/example_run/`](examples/walkthrough/example_run/)。示例使用
-一个小型合成房间（`examples/example_scene/example.ply`，7,226 个高斯）和一个
-确定性的离线 VLM 桩（stub），因此**不需要 API key** 即可复现。生成命令：
+一个真实室内场景的完整运行结果保存在
+[`examples/room/`](examples/room/)。示例使用 Mip-NeRF 360 的 **room**
+客厅场景（2,389,186 个高斯，538 MB PLY），模型放在 `data/room.ply`。
+PLY 本身不提交到仓库；保存的运行结果、产物和示意图位于 `examples/room/`。
+来源说明和运行方式见
+[`examples/room/README.md`](examples/room/README.md) 和
+[`examples/room/run_example.sh`](examples/room/run_example.sh)。
 
-```bash
-python examples/build_walkthrough.py
-```
+本次运行摘要（DeepSeek `deepseek-flash`，温度 0）：
 
-示例中共有 8 个目标：3 个物体（`red box`、`table`、`blue chair`）和 5 个表面（四面墙和地面）。Agent 登记了 1 条疑似发现（`F001`，模糊），1 个物体因不可达被标记为 unreachable。下面的图片都来自这次真实运行。
+| 阶段 | 结果 |
+|---|---|
+| 0 规范化 | 手动上方向 `[-0.0181, -0.1208, 0.9925]`，`H = 1.2344`，`floor_t = -0.1796`，55,083 个占据体素，581 个自由单元格 |
+| 1 通览 | 6 个站位，72 个视图，1 次 `too_close` 无效尝试 |
+| 2 清单 | 538 条有效条目 → 108 个物体、27 个区域、2 个表面；覆盖 65/72 视图 |
+| 3 基线 | 135 个物体目标，21,343 个深度分块，接受 29 对跨视角视图 |
+| 4 Agent | 队列 62 个目标：通过 17、缺陷 21、疑似 3、无法到达 13、未查 8（场景调用预算 500/500 耗尽）；发现 38 条（23 条已确认，15 条疑似） |
+| 5 报告 | 可离线打开的单文件 `report.html`（7.4 MB），内嵌证据图片 |
+
+下面的图片都来自这次保存的 room 运行结果。
 
 ### 步骤 0 — 规范化（Normalize）
 
-估计上方向、地面、尺度 `H` 与标准坐标系，并构建占据栅格和自由空间。`overview.png` 是俯视图（红点为站位，深色为占据体素，绿色为自由空间）；`strip.png` 是自动定向失败时的候选朝向图。
+估计上方向、地面、尺度 `H` 与标准坐标系，并构建占据栅格和自由空间。示例使用 `configs/scenes.yaml` 中记录的手动上方向，该方向选自下面的候选朝向图。
 
 <p>
-  <img src="examples/walkthrough/example_run/00_normalize/overview.png" width="46%" alt="规范化俯视图">
-  <img src="examples/walkthrough/example_run/00_normalize/strip.png" width="40%" alt="候选上方向图">
+  <img src="examples/room/figures/stage0_overview_crop.png" width="42%" alt="room 俯视占据与自由空间图（裁切到房间区域）">
+  <img src="examples/room/example_run/00_normalize/strip.png" width="46%" alt="候选上方向图">
 </p>
 
-产物：[`00_normalize/frame.json`](examples/walkthrough/example_run/00_normalize/frame.json)
-（`decision: auto`、`up_source: auto`、`H ≈ 1.0`）、
-[`overview.png`](examples/walkthrough/example_run/00_normalize/overview.png)、
-[`strip.png`](examples/walkthrough/example_run/00_normalize/strip.png)、
-[`occupancy.npz`](examples/walkthrough/example_run/00_normalize/occupancy.npz)。
+产物：[`00_normalize/frame.json`](examples/room/example_run/00_normalize/frame.json)、
+[`overview.png`](examples/room/example_run/00_normalize/overview.png)（完整范围）、
+[`strip.png`](examples/room/example_run/00_normalize/strip.png)、
+[`occupancy.npz`](examples/room/example_run/00_normalize/occupancy.npz)。
+预览图为便于阅读裁切到了房间区域。
 
 ### 步骤 1 — 通览（Survey）
 
 在自由空间中选择站位，每个站位渲染 12 张视图（8 个水平方向 + 4 个向下方向），每张视图包含 RGB、深度和不透明度。
 
 <p>
-  <img src="examples/walkthrough/example_run/01_survey/contact_sheets/s01.png" width="48%" alt="站位 s01 联络图">
-  <img src="examples/walkthrough/example_run/01_survey/contact_sheets/s02.png" width="48%" alt="站位 s02 联络图">
+  <img src="examples/room/example_run/01_survey/contact_sheets/s01.png" width="48%" alt="站位 s01 联络图">
+  <img src="examples/room/example_run/01_survey/contact_sheets/s02.png" width="48%" alt="站位 s02 联络图">
 </p>
 
-产物：[`01_survey/stations.json`](examples/walkthrough/example_run/01_survey/stations.json)、
-[`01_survey/views.json`](examples/walkthrough/example_run/01_survey/views.json)、
-[`01_survey/contact_sheets/`](examples/walkthrough/example_run/01_survey/contact_sheets/)，
-以及 [`01_survey/views/`](examples/walkthrough/example_run/01_survey/views/) 下的 24 组 RGB/深度/不透明度文件。
+产物：[`01_survey/stations.json`](examples/room/example_run/01_survey/stations.json)、
+[`01_survey/views.json`](examples/room/example_run/01_survey/views.json)，
+以及 [`01_survey/contact_sheets/`](examples/room/example_run/01_survey/contact_sheets/)
+下的 6 张联络图。
 
 ### 步骤 2 — 清单（Inventory）
 
-VLM 逐站位列出物体、墙面、地面和异常区域；脚本把二维框抬升到三维，合并并计算风险评分。示例中桩模型返回了 `red box`、`table`、`blue chair`（以及 wall/floor 观测），最终得到 3 个物体目标和 5 个表面目标。
+VLM 逐站位列出物体、异常区域、墙面和地面；脚本把二维框抬升到三维，合并并计算风险评分。72 张通览视图共得到 538 条有效条目（108 个物体、27 个区域、2 个表面）。下面是裁切后的清单俯视图和一张二维框叠加示例。
 
 <p>
-  <img src="examples/walkthrough/example_run/02_inventory/annotated_overview.png" width="48%" alt="清单目标俯视图">
-  <img src="examples/walkthrough/example_run/02_inventory/bbox_overlay/s01/s01_v04.png" width="48%" alt="二维框叠加图">
+  <img src="examples/room/figures/stage2_inventory_crop.png" width="42%" alt="清单目标俯视图">
+  <img src="examples/room/example_run/02_inventory/bbox_overlay/s01/s01_v06.png" width="54%" alt="通览视图 s01_v06 的二维框叠加图">
 </p>
 
-产物：[`02_inventory/inventory.json`](examples/walkthrough/example_run/02_inventory/inventory.json)、
-[`entries.json`](examples/walkthrough/example_run/02_inventory/entries.json)、
-[`risk_table.json`](examples/walkthrough/example_run/02_inventory/risk_table.json)、
-[`annotated_overview.png`](examples/walkthrough/example_run/02_inventory/annotated_overview.png)、
-[`bbox_overlay/`](examples/walkthrough/example_run/02_inventory/bbox_overlay/) 和
-[`raw/`](examples/walkthrough/example_run/02_inventory/raw/) 中的原始 VLM 回复。
+产物：[`02_inventory/inventory.json`](examples/room/example_run/02_inventory/inventory.json)、
+[`entries.json`](examples/room/example_run/02_inventory/entries.json)、
+[`risk_table.json`](examples/room/example_run/02_inventory/risk_table.json)、
+[`annotated_overview.png`](examples/room/example_run/02_inventory/annotated_overview.png)、
+[`bbox_overlay/`](examples/room/example_run/02_inventory/bbox_overlay/) 和
+[`raw/`](examples/room/example_run/02_inventory/raw/) 中的原始 VLM 回复。
 
 ### 步骤 3 — 基线（Baseline）
 
 不调用 VLM，计算场景级统计量：物体基元统计、深度展布分块和跨视角一致性。工具使用这些分位数来校准异常标记。
 
-![场景基线统计](examples/walkthrough/figures/stage3_baseline.png)
+![场景基线统计](examples/room/figures/stage3_baseline.png)
 
-产物：[`04_agent/scene_baseline.json`](examples/walkthrough/example_run/04_agent/scene_baseline.json)
-（示例中统计了 1,836 个深度展布分块，接受了 21 对跨视角视图）。
+产物：[`04_agent/scene_baseline.json`](examples/room/example_run/04_agent/scene_baseline.json)
+（135 个物体目标、21,343 个深度分块、29 对接受的跨视角视图）。
 
 ### 步骤 4 — Agent 细查
 
-合并清单目标，按风险生成队列，然后对每个目标使用独立的工具调用对话。对 `o01`（red box），示例 agent 依次调用 `orbit` → `show_depth`（测量 `m01`）→ `record_finding`（疑似模糊）→ `close_target`；表面目标调用 `planarity`，其他物体调用 `orbit` 后给出 pass 或 unreachable。
+合并清单目标，按风险生成队列，然后对每个目标使用独立的工具调用对话。示例中队列共 62 个目标（33 个物体、27 个区域、2 个表面）。代表性发现 `F007` 是区域 `r21` 上已确认的 `floater`：通览上下文标出异常区域，agent 放大后调用 `depth_layers`，返回 `multi_layer` 和 `diffuse_depth` 标记支撑“已确认”状态。
 
-![Agent 工具流程](examples/walkthrough/figures/stage4_agent_workflow.png)
+![Agent 工具流程](examples/room/figures/stage4_agent_workflow.png)
 
 示例发现记录：
 
 ```json
 {
-  "id": "F001",
-  "target_id": "o01",
-  "type": "blur",
-  "severity": "medium",
-  "status": "suspected",
-  "evidence_views": ["o01_v00_e+00"],
+  "id": "F007",
+  "target_id": "r21",
+  "type": "floater",
+  "severity": "high",
+  "status": "confirmed",
+  "evidence_views": ["r21_zoom01"],
   "measurements": ["m01"],
-  "hypothesis": "The region appears locally blurred; Gaussian density may be low near the surface.",
-  "location_basis": "target_center"
+  "measurement_flags": ["multi_layer", "diffuse_depth"],
+  "hypothesis": "This patch near the wall corner has no coherent surface: ~40% of rays carry multiple depth layers with large depth spread, so a cluster of low-opacity Gaussians floats in mid-air in front of the corner, likely residual from poor observation/featureless corner geometry during capture.",
+  "location_basis": "bbox_backprojection"
 }
 ```
 
-产物：[`04_agent/inventory_merged.json`](examples/walkthrough/example_run/04_agent/inventory_merged.json)、
-[`queue.json`](examples/walkthrough/example_run/04_agent/queue.json)、
-[`findings.json`](examples/walkthrough/example_run/04_agent/findings.json)、
-[`target_states.json`](examples/walkthrough/example_run/04_agent/target_states.json)、
-[`budget.json`](examples/walkthrough/example_run/04_agent/budget.json)、
-[`run_summary.json`](examples/walkthrough/example_run/04_agent/run_summary.json)、
-[`target_logs/`](examples/walkthrough/example_run/04_agent/target_logs/) 和渲染得到的
-[`04_agent/views/`](examples/walkthrough/example_run/04_agent/views/)。
+本次运行共登记 38 条发现：33 条常规发现（23 条已确认、10 条疑似），另有 5 条
+`suspected_unobserved_region`。全部 38 条的类型分布：floater 12、blur 8、ghosting 5、
+suspected unobserved region 5、needle artifact 4、hole 4。Agent 使用了 500/500 次场景调用预算。
+
+产物：[`04_agent/inventory_merged.json`](examples/room/example_run/04_agent/inventory_merged.json)、
+[`queue.json`](examples/room/example_run/04_agent/queue.json)、
+[`findings.json`](examples/room/example_run/04_agent/findings.json)、
+[`target_states.json`](examples/room/example_run/04_agent/target_states.json)、
+[`budget.json`](examples/room/example_run/04_agent/budget.json)、
+[`run_summary.json`](examples/room/example_run/04_agent/run_summary.json)、
+[`target_logs/`](examples/room/example_run/04_agent/target_logs/) 和
+[`views.json`](examples/room/example_run/04_agent/views.json)。
+体积较大的原始 agent 视图数组未提交；证据图片已内嵌在 `report.html` 中。
 
 ### 步骤 5 — 报告（Report）
 
 生成可离线打开的单文件 HTML 报告，内嵌证据图片、检查清单、发现卡片、表面检查、覆盖说明和调用统计。
 
-![报告预览](examples/walkthrough/figures/stage5_report_preview.png)
+![报告预览](examples/room/figures/stage5_report_preview.png)
 
 打开完整示例报告：
-[`examples/walkthrough/example_run/05_report/report.html`](examples/walkthrough/example_run/05_report/report.html)。
-
-产物：[`05_report/report.html`](examples/walkthrough/example_run/05_report/report.html)
-和 [`05_report/assets/`](examples/walkthrough/example_run/05_report/assets/) 下的内嵌资源。
+[`examples/room/example_run/05_report/report.html`](examples/room/example_run/05_report/report.html)。
 
 ## 安装
 
@@ -158,23 +171,24 @@ python scripts/check_vlm.py          # 应输出 result: PASS
 
 ## 快速开始
 
-### 运行示例场景
+### 运行 room 示例
 
-示例场景已包含在 `examples/example_scene/example.ply`，并在
-`configs/scenes.yaml` 中配置了紧凑参数（2 个站位，320×240 渲染）：
+将 room 场景的标准 3DGS PLY 放到 `data/room.ply`。`configs/scenes.yaml`
+已配置好场景条目（包括保存的运行中使用的手动上方向）：
 
 ```bash
-python scripts/run_normalize.py --scene example
-# 记下输出的 RUN_DIR，例如 data/runs/example/<timestamp>
+# 完整流水线
+bash examples/room/run_example.sh
 
+# 或手动分阶段运行：
+python scripts/run_normalize.py --scene room
+# 记下输出的 RUN_DIR，例如 data/runs/room/<timestamp>
 python scripts/run_survey.py --run <RUN_DIR>
 python scripts/run_inventory.py --run <RUN_DIR>
 python scripts/run_baseline.py --run <RUN_DIR>
 python scripts/run_agent.py --run <RUN_DIR>
 python scripts/run_report.py --run <RUN_DIR>
 ```
-
-`examples/run_example.sh` 会自动运行不依赖 VLM 的阶段（normalize + survey）。如果不需要 API key 重新生成仓库中保存的示例产物，运行 `python examples/build_walkthrough.py`。
 
 ### 使用自己的场景
 
@@ -252,7 +266,7 @@ python -m pytest -q -m "not gpu and not realdata"   # 仅 CPU
 python -m pytest -q                                 # 包含 GPU/真实数据测试
 ```
 
-测试标记：`gpu`（需要 CUDA/gsplat）、`realdata`（需要示例场景或已生成的运行目录）、`slow`。缺少数据时相应测试会自动跳过。
+测试标记：`gpu`（需要 CUDA/gsplat）、`realdata`（需要 `data/room.ply` 或已生成的 room 运行目录）、`slow`。缺少数据时相应测试会自动跳过。
 
 ## 项目结构
 
@@ -271,7 +285,7 @@ src/gsinspect/
   state.py     检查地图记录（View、Target、Finding、Budget）
 configs/       default.yaml、scenes.yaml、env 示例
 scripts/       阶段入口（run_normalize.py ... run_report.py）
-examples/      合成场景、离线 walkthrough 生成脚本与保存的产物
+examples/      room 示例运行结果、示意图与运行脚本
 docs/          架构说明（英文 / 中文）
 tests/         单元与集成测试
 ```
