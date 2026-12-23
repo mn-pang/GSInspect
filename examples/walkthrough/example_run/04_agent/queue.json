@@ -1,0 +1,303 @@
+{
+  "scene": "example",
+  "settings": {
+    "max_objects": 30,
+    "coverage_bonus": 0.1,
+    "min_views_for_bonus": 2,
+    "family_cap": 3,
+    "force_include_surfaces": true,
+    "force_include_regions": true,
+    "max_views_per_target": 10,
+    "max_api_calls_per_target": 14,
+    "max_scene_api_calls": 500
+  },
+  "counts": {
+    "targets_total": 8,
+    "objects_total": 3,
+    "objects_selected": 3,
+    "regions_selected": 0,
+    "surfaces_selected": 5,
+    "excluded_total": 0,
+    "family_cap_skipped": 0,
+    "below_top30": 0,
+    "must_check_selected": 0,
+    "families_capped": []
+  },
+  "items": [
+    {
+      "id": "o03",
+      "name": "blue chair",
+      "kind": "object",
+      "family": "bluechair",
+      "center": [
+        -0.7398779766890113,
+        -1.003749820409916,
+        0.2542148421016006
+      ],
+      "extent": [
+        1.0285232106611804,
+        0.6041012821407183,
+        0.670082374610278
+      ],
+      "seen_in": [
+        "s02_v04",
+        "s02_v10"
+      ],
+      "adjusted_score": 0.5233333333333333,
+      "score": {
+        "risk_total": 0.42333333333333334,
+        "semantic": 0.1,
+        "primitive": 0.5416666666666666,
+        "coverage": 1.0,
+        "coverage_bonus": 0.1
+      },
+      "reasons": [
+        "risk_top",
+        "coverage_bonus"
+      ],
+      "initial_budget": {
+        "max_views": 10,
+        "max_api_calls": 14
+      }
+    },
+    {
+      "id": "o02",
+      "name": "table",
+      "kind": "object",
+      "family": "table",
+      "center": [
+        0.00013854827556035996,
+        -0.30453934158620743,
+        0.4525535606492674
+      ],
+      "extent": [
+        0.7820752476169794,
+        0.10198845469086526,
+        0.10198845469086526
+      ],
+      "seen_in": [
+        "s02_v02",
+        "s02_v09"
+      ],
+      "adjusted_score": 0.41666666666666674,
+      "score": {
+        "risk_total": 0.3166666666666667,
+        "semantic": 0.0,
+        "primitive": 0.625,
+        "coverage": 0.33333333333333337,
+        "coverage_bonus": 0.1
+      },
+      "reasons": [
+        "risk_top",
+        "coverage_bonus"
+      ],
+      "initial_budget": {
+        "max_views": 10,
+        "max_api_calls": 14
+      }
+    },
+    {
+      "id": "o01",
+      "name": "red box",
+      "kind": "object",
+      "family": "redbox",
+      "center": [
+        0.131542580567312,
+        0.10861761395085995,
+        0.514937797811911
+      ],
+      "extent": [
+        0.16298209862096152,
+        0.14939547019272748,
+        0.13106111231742457
+      ],
+      "seen_in": [
+        "s01_v03",
+        "s01_v04"
+      ],
+      "adjusted_score": 0.3566666666666667,
+      "score": {
+        "risk_total": 0.25666666666666665,
+        "semantic": 0.1,
+        "primitive": 0.375,
+        "coverage": 0.33333333333333337,
+        "coverage_bonus": 0.1
+      },
+      "reasons": [
+        "risk_top",
+        "coverage_bonus"
+      ],
+      "initial_budget": {
+        "max_views": 10,
+        "max_api_calls": 14
+      }
+    },
+    {
+      "id": "w02",
+      "name": "wall",
+      "kind": "surface",
+      "family": "",
+      "center": [
+        1.0004391629625806,
+        -0.42489937272496625,
+        0.5576778563591263
+      ],
+      "extent": [
+        0.05,
+        0.4,
+        0.4
+      ],
+      "seen_in": [
+        "s01_v00",
+        "s02_v00"
+      ],
+      "adjusted_score": 0.1,
+      "score": {
+        "risk_total": 0.0,
+        "semantic": 0.0,
+        "primitive": 0.0,
+        "coverage": 0.0,
+        "coverage_bonus": 0.1
+      },
+      "reasons": [
+        "surface_forced",
+        "coverage_bonus"
+      ],
+      "initial_budget": {
+        "max_views": 10,
+        "max_api_calls": 14
+      }
+    },
+    {
+      "id": "floor",
+      "name": "floor",
+      "kind": "surface",
+      "family": "",
+      "center": [
+        0.6390665344368752,
+        -0.8748995511606203,
+        0.0
+      ],
+      "extent": [
+        0.4,
+        0.4,
+        0.02
+      ],
+      "seen_in": [
+        "s02_v08"
+      ],
+      "adjusted_score": 0.0,
+      "score": {
+        "risk_total": 0.0,
+        "semantic": 0.0,
+        "primitive": 0.0,
+        "coverage": 0.0,
+        "coverage_bonus": 0.0
+      },
+      "reasons": [
+        "surface_forced"
+      ],
+      "initial_budget": {
+        "max_views": 10,
+        "max_api_calls": 14
+      }
+    },
+    {
+      "id": "w01",
+      "name": "wall",
+      "kind": "surface",
+      "family": "",
+      "center": [
+        -1.000206825847908,
+        0.018637903783745857,
+        0.4999117117617593
+      ],
+      "extent": [
+        0.05,
+        0.4,
+        0.4
+      ],
+      "seen_in": [],
+      "adjusted_score": 0.0,
+      "score": {
+        "risk_total": 0.0,
+        "semantic": 0.0,
+        "primitive": 0.0,
+        "coverage": 0.0,
+        "coverage_bonus": 0.0
+      },
+      "reasons": [
+        "surface_forced"
+      ],
+      "initial_budget": {
+        "max_views": 10,
+        "max_api_calls": 14
+      }
+    },
+    {
+      "id": "w03",
+      "name": "wall",
+      "kind": "surface",
+      "family": "",
+      "center": [
+        0.007673868598023475,
+        -1.5005393075513214,
+        0.49943608102509895
+      ],
+      "extent": [
+        0.4,
+        0.05,
+        0.4
+      ],
+      "seen_in": [],
+      "adjusted_score": 0.0,
+      "score": {
+        "risk_total": 0.0,
+        "semantic": 0.0,
+        "primitive": 0.0,
+        "coverage": 0.0,
+        "coverage_bonus": 0.0
+      },
+      "reasons": [
+        "surface_forced"
+      ],
+      "initial_budget": {
+        "max_views": 10,
+        "max_api_calls": 14
+      }
+    },
+    {
+      "id": "w04",
+      "name": "wall",
+      "kind": "surface",
+      "family": "",
+      "center": [
+        0.007696621168281065,
+        1.500211682946481,
+        0.49868535352612264
+      ],
+      "extent": [
+        0.4,
+        0.05,
+        0.4
+      ],
+      "seen_in": [],
+      "adjusted_score": 0.0,
+      "score": {
+        "risk_total": 0.0,
+        "semantic": 0.0,
+        "primitive": 0.0,
+        "coverage": 0.0,
+        "coverage_bonus": 0.0
+      },
+      "reasons": [
+        "surface_forced"
+      ],
+      "initial_budget": {
+        "max_views": 10,
+        "max_api_calls": 14
+      }
+    }
+  ],
+  "excluded": []
+}

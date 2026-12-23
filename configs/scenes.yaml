@@ -1,0 +1,21 @@
+scenes:
+  example:
+    ply: examples/example_scene/example.ply
+    render:
+      resolution: [320, 240]
+    survey:
+      stations_min: 2
+      stations_max: 2
+      area_per_station_h2: 3.5
+      contact_sheet:
+        cell: [160, 120]
+        cols: 4
+        rows: 3
+    strip:
+      resolution: [160, 120]
+    report:
+      image_max_width: 320
+  # Add your own scenes here:
+  # my_scene:
+  #   ply: data/my_scene.ply
+  #   up: [0.0, 0.0, 1.0]   # optional manual up vector in the reconstruction frame

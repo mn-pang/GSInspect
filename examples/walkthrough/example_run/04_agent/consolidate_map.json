@@ -1,0 +1,60 @@
+{
+  "scene": "example",
+  "object_prefix": "o",
+  "map": {
+    "o01": "o01",
+    "o02": "o02",
+    "o03": "o03",
+    "o04": "o03",
+    "w01": "w01",
+    "w02": "w02",
+    "w03": "w03",
+    "w04": "w04",
+    "floor": "floor"
+  },
+  "groups": [
+    {
+      "new_id": "o01",
+      "old_ids": [
+        "o01"
+      ],
+      "names": [
+        "red box"
+      ],
+      "merged": false,
+      "family": "redbox"
+    },
+    {
+      "new_id": "o02",
+      "old_ids": [
+        "o02"
+      ],
+      "names": [
+        "table"
+      ],
+      "merged": false,
+      "family": "table"
+    },
+    {
+      "new_id": "o03",
+      "old_ids": [
+        "o03",
+        "o04"
+      ],
+      "names": [
+        "blue chair"
+      ],
+      "merged": true,
+      "family": "bluechair"
+    }
+  ],
+  "edges": [
+    {
+      "a": "o03",
+      "b": "o04",
+      "distance_h": 0.22637800895950042,
+      "aabb_iou": 0.36351275212058237
+    }
+  ],
+  "unmapped_old_ids": []
+}

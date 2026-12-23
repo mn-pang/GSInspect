@@ -1,0 +1,119 @@
+{
+  "station": "s02",
+  "model": "scripted-demo-vlm",
+  "text": "{\"objects\": [{\"station\": \"s02\", \"view_id\": \"s02_v02\", \"name\": \"table\", \"bbox\": [19, 138, 304, 174], \"materials\": [\"wood\"], \"kind_hint\": \"object\", \"anomaly\": null, \"confidence\": 0.9}, {\"station\": \"s02\", \"view_id\": \"s02_v09\", \"name\": \"table\", \"bbox\": [5, 0, 318, 42], \"materials\": [\"wood\"], \"kind_hint\": \"object\", \"anomaly\": null, \"confidence\": 0.9}, {\"station\": \"s02\", \"view_id\": \"s02_v10\", \"name\": \"blue chair\", \"bbox\": [0, 0, 277, 187], \"materials\": [\"fabric\", \"wood\"], \"kind_hint\": \"object\", \"anomaly\": null, \"confidence\": 0.9}, {\"station\": \"s02\", \"view_id\": \"s02_v04\", \"name\": \"blue chair\", \"bbox\": [0, 94, 247, 240], \"materials\": [\"fabric\", \"wood\"], \"kind_hint\": \"object\", \"anomaly\": null, \"confidence\": 0.9}, {\"view_id\": \"s02_v00\", \"name\": \"wall\", \"bbox\": [0, 8, 320, 228], \"materials\": [\"textureless\"], \"kind_hint\": \"wall\", \"anomaly\": null, \"confidence\": 0.8}, {\"view_id\": \"s02_v08\", \"name\": \"floor\", \"bbox\": [12, 16, 308, 232], \"materials\": [\"textureless\"], \"kind_hint\": \"floor\", \"anomaly\": null, \"confidence\": 0.8}]}",
+  "data": {
+    "objects": [
+      {
+        "station": "s02",
+        "view_id": "s02_v02",
+        "name": "table",
+        "bbox": [
+          19,
+          138,
+          304,
+          174
+        ],
+        "materials": [
+          "wood"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.9
+      },
+      {
+        "station": "s02",
+        "view_id": "s02_v09",
+        "name": "table",
+        "bbox": [
+          5,
+          0,
+          318,
+          42
+        ],
+        "materials": [
+          "wood"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.9
+      },
+      {
+        "station": "s02",
+        "view_id": "s02_v10",
+        "name": "blue chair",
+        "bbox": [
+          0,
+          0,
+          277,
+          187
+        ],
+        "materials": [
+          "fabric",
+          "wood"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.9
+      },
+      {
+        "station": "s02",
+        "view_id": "s02_v04",
+        "name": "blue chair",
+        "bbox": [
+          0,
+          94,
+          247,
+          240
+        ],
+        "materials": [
+          "fabric",
+          "wood"
+        ],
+        "kind_hint": "object",
+        "anomaly": null,
+        "confidence": 0.9
+      },
+      {
+        "view_id": "s02_v00",
+        "name": "wall",
+        "bbox": [
+          0,
+          8,
+          320,
+          228
+        ],
+        "materials": [
+          "textureless"
+        ],
+        "kind_hint": "wall",
+        "anomaly": null,
+        "confidence": 0.8
+      },
+      {
+        "view_id": "s02_v08",
+        "name": "floor",
+        "bbox": [
+          12,
+          16,
+          308,
+          232
+        ],
+        "materials": [
+          "textureless"
+        ],
+        "kind_hint": "floor",
+        "anomaly": null,
+        "confidence": 0.8
+      }
+    ]
+  },
+  "usage": {
+    "prompt_tokens": 1200,
+    "completion_tokens": 180,
+    "total_tokens": 1380
+  },
+  "latency_s": 0.0,
+  "cached": false,
+  "n_requests": 1
+}

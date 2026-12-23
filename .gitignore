@@ -1,0 +1,20 @@
+# Data and run outputs
+data/
+*.ply
+!examples/example_scene/example.ply
+*.tar.gz
+
+# Secrets
+configs/deepseek.env
+.env
+*.local.yaml
+*.local.yml
+assets_paths.local.json
+
+# Python caches and build artifacts
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+build/
+dist/

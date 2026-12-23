@@ -1,0 +1,50 @@
+defect_types:
+  floater: "A floating patch or haze in mid-air"
+  hole: "Background shows through a surface or a piece is missing"
+  blur: "Local texture smeared into a blur"
+  needle_artifact: "Thin spikes or streaks"
+  ghosting: "Contours repeat or misalign from some viewpoints"
+  surface_unevenness: "A wall or floor that should be flat is wavy"
+  cross_view_jump: "Color or brightness jumps unreasonably between viewpoints"
+  implausible_object: "Incomplete or structurally implausible shape"
+  suspected_unobserved_region: "Large blurry area with sparse Gaussians, usually under or behind furniture; listed separately and not counted as a defect"
+
+severities:
+  low: "Minor; does not affect overall appearance"
+  medium: "Clearly visible; affects local appearance"
+  high: "Severe; destroys recognizability of the object or space"
+
+finding_status:
+  suspected: "Visual evidence only"
+  confirmed: "Visual evidence + tool measurement"
+
+target_status:
+  pass: "Inspected; no issue found"
+  defect: "At least one confirmed finding"
+  suspected: "At least one suspected finding, or agent verdict is suspected"
+  unreachable: "Planner could not find a usable view"
+  not_inspected: "Not run, or budget exhausted / not in queue"
+  error: "Inspection interrupted by API or tool error"
+
+verdict_status:
+  pass: pass
+  defect: defect
+  suspected: suspected
+  unreachable: unreachable
+  error: error
+
+termination_reasons:
+  close_target: "Agent closed the target explicitly"
+  max_rounds: "Reached the tool-call round limit"
+  budget_exhausted: "View or API-call budget exhausted"
+  consecutive_errors: "Two consecutive tool-error rounds"
+  api_error: "VLM API error"
+  no_tool_call: "Model did not call a tool as required"
+  skipped: "Not run"
+  queue_out: "Not in the inspection queue"
+
+directions:
+  full: "Full orbit"
+  partial: "Partial orbit"
+  half: "Half orbit or less"
+  none: "No directions recorded"

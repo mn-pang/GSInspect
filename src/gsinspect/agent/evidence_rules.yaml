@@ -1,0 +1,27 @@
+version: v1
+description: >
+  A finding may be registered as "confirmed" only when at least one measurement
+  from the same target carries an abnormal flag that supports the claimed
+  defect type. Suspected findings are not restricted.
+
+types:
+  floater: [depth_inconsistent, multi_layer]
+  hole: [alpha_hole]
+  blur: [oversize_abnormal, sparse]
+  needle_artifact: [needle_abnormal]
+  ghosting: [multi_layer, depth_inconsistent]
+  surface_unevenness: [nonplanar]
+  cross_view_jump: [color_inconsistent]
+  implausible_object: []
+  suspected_unobserved_region: []
+
+suggestions:
+  floater: "Use depth_layers or cross_view_check to test for multiple layers or see-through at this spot."
+  hole: "Use show_depth with a bbox and check alpha_hole."
+  blur: "Use primitive_stats with view_id/bbox for local statistics and check oversize_abnormal or sparse."
+  needle_artifact: "Use primitive_stats with view_id/bbox and check needle_abnormal (long needle)."
+  ghosting: "Use depth_layers or cross_view_check to check for multiple layers / depth inconsistency."
+  surface_unevenness: "Use planarity on surface objects only and check nonplanar."
+  cross_view_jump: "Use cross_view_check and check color_inconsistent."
+  implausible_object: "This type may only be registered as suspected; tool measurements cannot prove it."
+  suspected_unobserved_region: "This type is listed separately and not counted as a defect; register it as suspected only, and cite sparse if available."

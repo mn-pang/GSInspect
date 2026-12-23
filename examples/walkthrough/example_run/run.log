@@ -1,0 +1,24 @@
+2026-12-23 15:28:56,681 INFO run_normalize: scene=example ply=examples/example_scene/example.ply
+2026-12-23 15:28:56,682 INFO run_normalize: run dir: examples/walkthrough/example_run
+2026-12-23 15:28:56,698 INFO run_normalize: loaded 7226 gaussians in 0.01s
+2026-12-23 15:28:58,543 INFO gsinspect.scene.normalize: normalization sample: 7226 gaussians
+2026-12-23 15:28:58,619 INFO gsinspect.scene.normalize: fitted 7 planes (threshold 0.02007)
+2026-12-23 15:28:59,608 INFO gsinspect.scene.normalize: up=[0.0, -0.0003, 1.0] source=auto floor_t=-0.0019 H=0.9997 ceiling=False
+2026-12-23 15:28:59,609 INFO run_normalize: normalization finished in 1.07s (decision=auto)
+2026-12-23 15:28:59,613 INFO run_normalize: occupancy + free space in 0.00s: 6950 occupied voxels, 6381 free cells, 0 cells discarded
+2026-12-23 15:29:00,229 INFO run_normalize: up=[0.0, -0.0003, 1.0] source=auto H=0.9997 floor_t=-0.0019 ceiling_found=False strip=examples/walkthrough/example_run/00_normalize/strip.png
+2026-12-23 15:29:00,229 INFO run_normalize: cuda max memory: 15.7 MiB
+2026-12-23 15:29:01,716 INFO run_survey: scene=example run=examples/walkthrough/example_run H=0.9997
+2026-12-23 15:29:01,724 INFO run_survey: loaded 7226 gaussians in 0.01s
+2026-12-23 15:29:03,717 INFO gsinspect.survey.survey: station candidates=10, target=2
+2026-12-23 15:29:04,816 INFO gsinspect.survey.survey: station s01 accepted at order 0 (transparent=0.111, median=0.690 H)
+2026-12-23 15:29:04,852 INFO gsinspect.survey.survey: station attempt 2 invalid (too_close, transparent=0.000, median=0.036 H)
+2026-12-23 15:29:04,884 INFO gsinspect.survey.survey: station attempt 3 invalid (too_close, transparent=0.000, median=0.034 H)
+2026-12-23 15:29:04,911 INFO gsinspect.survey.survey: station attempt 4 invalid (too_close, transparent=0.000, median=0.036 H)
+2026-12-23 15:29:04,935 INFO gsinspect.survey.survey: station attempt 5 invalid (too_close, transparent=0.000, median=0.035 H)
+2026-12-23 15:29:04,954 INFO gsinspect.survey.survey: station attempt 6 invalid (too_close, transparent=0.032, median=0.051 H)
+2026-12-23 15:29:05,364 INFO gsinspect.survey.survey: station s02 accepted at order 6 (transparent=0.072, median=0.832 H)
+2026-12-23 15:29:05,973 INFO gsinspect.survey.survey: survey done: 2 stations accepted, 5 invalid attempts, 24 views
+2026-12-23 15:29:05,973 INFO run_survey: survey finished in 2.26s
+2026-12-23 15:29:05,973 INFO run_survey: cuda max memory: 48.2 MiB
+2026-12-23 15:29:14,935 INFO run_baseline: baseline written: examples/walkthrough/example_run/04_agent/scene_baseline.json (elapsed 4.9s)

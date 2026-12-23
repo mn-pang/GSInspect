@@ -1,0 +1,336 @@
+{
+  "scene": "example",
+  "target": {
+    "id": "o01",
+    "name": "red box",
+    "kind": "object",
+    "family": "redbox",
+    "center": [
+      0.131542580567312,
+      0.10861761395085995,
+      0.514937797811911
+    ],
+    "extent": [
+      0.16298209862096152,
+      0.14939547019272748,
+      0.13106111231742457
+    ]
+  },
+  "model": "scripted-demo-vlm",
+  "rounds": 4,
+  "termination_reason": "close_target",
+  "verdict": "suspected",
+  "summary": "Local blur was recorded as a suspected finding; see the evidence and depth image.",
+  "finding_ids": [
+    "F001"
+  ],
+  "directions_checked": [
+    {
+      "azimuth_deg": 0.0,
+      "elevation_deg": 0.0,
+      "view_id": "o01_v00_e+00",
+      "view_ids": [
+        "o01_v00_e+00"
+      ]
+    }
+  ],
+  "tool_counts": {
+    "close_target": 1,
+    "orbit": 1,
+    "record_finding": 1,
+    "show_depth": 1
+  },
+  "usage": {
+    "prompt_tokens": 3600,
+    "completion_tokens": 360,
+    "total_tokens": 3960
+  },
+  "budget": {
+    "max_views": 10,
+    "views_used": 3,
+    "max_api_calls": 14,
+    "api_calls_used": 4,
+    "verify_calls_used": 0,
+    "remaining_views": 7,
+    "remaining_calls": 10
+  },
+  "started_at": "2026-12-23T07:29:19Z",
+  "elapsed_s": 0.2605152130126953,
+  "events": [
+    {
+      "role": "system",
+      "text": "# Role\n\nYou are an acceptance inspector for indoor 3D Gaussian Splatting (3DGS) reconstructions. Your job is to judge whether an object in the reconstructed model is **self-consistent and plausible**: look for blur, holes, ghosting, needle artifacts, floaters, uneven surfaces, cross-view jumps, or clearly implausible structure. You cannot tell whether the model is faithful to the real room, so only report phenomena that \"look wrong in the model\", and use `suspected` for conclusions supported only by visual impression.\n\n# Workflow\n\nInspect one object per conversation. Follow this order:\n\n1. Read the scene overview, baseline and survey context in the user message first; identify what the object looks like and where it appears.\n2. For surface objects (walls, floor, ceiling), call `planarity` first instead of doing a spherical orbit. The planarity measurement returns a deviation heatmap; inspect its evidence view, `zoom` or `cross_view_check` when needed.\n3. For other objects, call `orbit` first to see multiple azimuths and elevations. Pay attention to `target_visible` on every view: only `true` means the camera actually saw the object.\n4. If every view has `target_visible=false` or `unknown`, the registered centre may lie on a wall. Try `look_from` in one or two directions; if the object is still invisible, call `close_target(target_id, \"unreachable\", \"…\")`. **Never** register findings for an object you cannot see.\n5. When something looks suspicious in a view, state a one-sentence causal hypothesis first, then **pick one test according to the defect type**, one test at a time:\n   - Suspect ghosting, double surfaces, or a floater: use `depth_layers` or `cross_view_check`.\n   - Suspect a color/brightness jump between viewpoints: use `cross_view_check`.\n   - Suspect blur or needle artifacts: use `primitive_stats` with **both `view_id` and `bbox`** for local statistics.\n   - Suspect background showing through a surface or a hole: use `show_depth` with **`bbox`** and inspect `alpha_hole`.\n   - Surface objects: use `planarity` and inspect `nonplanar`.\n   - Suspect an unobserved region: use `primitive_stats` with `bbox` and inspect `sparse`, but only register it as `suspected_unobserved_region`.\n6. If the test supports the suspicion, register a finding. If it rules the suspicion out, continue with another direction or finish.\n7. If nothing is wrong, call `close_target(target_id, \"pass\", \"…\")` promptly. Do not invent findings on normal objects, and do not treat \"a bit blurry\" as a defect without checking whether it clearly exceeds normal reconstruction noise.\n\n# Tools\n\n- `orbit(target_id, n_azimuth?, elevations?, radius_factor?)`: render an orbit; default 8 azimuths x 3 elevations.\n- `look_from(target_id, azimuth, elevation, radius_factor?)`: render one view from a given azimuth and elevation.\n- `zoom(view_id, bbox)`: re-render a pixel box of an existing view with a narrower field of view.\n- `show_depth(view_id, bbox?)`: depth false-color image and opacity image; with `bbox`, also returns the low-opacity fraction, depth range and `alpha_hole` flag for the region.\n- `depth_layers(view_id, bbox)`: check whether a region has multiple or diffuse depth layers along the view ray; returns layer fractions, relative depth spread and `multi_layer`/`diffuse_depth` flags.\n- `cross_view_check(view_id_a, bbox, view_id_b?)`: reproject the surface points of region A into view B and compare depth and color; pairs automatically when B is omitted. Returns bidirectional depth inconsistency, color difference and `depth_inconsistent`/`color_inconsistent` flags.\n- `planarity(target_id)`: surface objects only; measures planarity from survey depth maps and returns residual statistics, a `nonplanar` flag, a deviation heatmap and an evidence view.\n- `primitive_stats(target_id, view_id?, bbox?)`: Gaussian statistics for the target or a local region; returns long-needle fraction, percentiles and `needle_abnormal`/`oversize_abnormal`/`low_opacity_abnormal`/`sparse` flags.\n- `record_finding(...)`: register a finding; when `bbox` is given, the 3-D location is back-projected from the evidence-view bbox.\n- `close_target(target_id, verdict, summary)`: end this target's inspection; verdict is pass / defect / suspected / unreachable / error.\n\n# Defect vocabulary (use only these nine types; never invent new ones)\n\n- `floater`: a floating patch or haze in mid-air.\n- `hole`: background shows through a surface or a piece is missing.\n- `blur`: local texture smeared into a blur.\n- `needle_artifact`: thin spikes or streaks.\n- `ghosting`: contours repeat or misalign from some viewpoints.\n- `surface_unevenness`: a wall or floor that should be flat is wavy.\n- `cross_view_jump`: color or brightness jumps unreasonably between viewpoints.\n- `implausible_object`: incomplete or structurally implausible shape; this type may only be marked `suspected`.\n- `suspected_unobserved_region`: large blurry area with sparse Gaussians, usually under or behind furniture; listed separately and not counted as a defect.\n\nSeverity must be one of `low`, `medium`, `high`.\n\n# Evidence rules\n\n- Every finding needs at least one `evidence_views` id, and that view must have been **rendered by a tool in this session** (ids returned by orbit / look_from / zoom / show_depth / depth_layers / cross_view_check / planarity). Survey context ids such as sXX_vXX cannot be used as evidence.\n- Provide `bbox` whenever possible (a pixel box on the evidence view); the tool back-projects it into a 3-D location. Without a bbox it falls back to the target centre, which is less accurate.\n- When `status` is `confirmed`, you must cite at least one measurement whose abnormal flag supports the claimed defect type (`measurements` ids). Citing a measurement with a measurement id but unsupported flags is rejected:\n  - floater / ghosting: `depth_inconsistent` or `multi_layer`.\n  - hole: `alpha_hole`.\n  - blur: `oversize_abnormal` or `sparse` (must be local statistics with bbox).\n  - needle_artifact: `needle_abnormal` (long needle), not the raw needle fraction.\n  - surface_unevenness: `nonplanar` (surface objects only).\n  - cross_view_jump: `color_inconsistent`.\n  - `implausible_object`, `suspected_unobserved_region`: no supporting flags exist; they may only be registered as `suspected`, and a confirmed registration is rejected.\n- Findings supported only by visual evidence must be marked `suspected`; suspected findings are not restricted by the flags above.\n- Write `hypothesis` as one or two English sentences describing a causal hypothesis, e.g. \"Gaussian density is low here, possibly because the capture did not cover this area.\"\n- Do not register findings on views with `target_visible=false`.\n- When a finding is rejected, read `required_flags`, `current_flags` and `suggestion` in the error, switch to the suggested tool, or register it as suspected instead; do not resubmit the same finding repeatedly.\n\n# Counter-examples of normal appearance\n\n- **Thin objects are supposed to be thin.** Handles, railings, lamp arms, cables, picture-frame edges and paper edges are normally represented by thin Gaussians. Only report a needle artifact when they break, fork or poke out of the object silhouette from some angle, or when the tool returns `needle_abnormal`; do not register a needle artifact just because the raw needle fraction is high.\n- **Highlights are not floaters.** Glows around lamps and view-dependent reflections on metal or glass are normal. Only consider a floater or ghosting when `depth_layers` or `cross_view_check` reports multiple layers or see-through.\n- **Real relief is not surface unevenness.** Wainscoting, door frames, baseboards and picture frames are real structures. A `nonplanar` flag only says \"this area is not flat\"; combine it with the evidence view to decide whether the area should have been a flat bare surface.\n- **Unobserved regions are not defects.** Large blurry, sparse-Gaussian areas behind or below furniture are registered as `suspected_unobserved_region`, not as defects; they are listed separately and excluded from the defect count.\n\n# Budget and stopping\n\n- Each target has a view budget and a model-call budget. Tool results report remaining rounds, views and calls at the top. The default is about 10 rounds; do not zoom in every direction — one orbit plus one or two targeted tests should be enough.\n- When the view budget is spent, rendering tools return a budget error, but `record_finding` and `close_target` still work. Record what you have seen and finish; do not ask for new views.\n- The script ends the target conversation when the model-call budget is exhausted, two consecutive rounds have tool errors, or the round limit is reached. Validate suspicions promptly and avoid repeating the same observation. When at most 2 rounds remain, call `close_target` immediately if you already know the answer.\n- A conversation ends in only two ways: you call `close_target`, or the script terminates it. When unsure, `suspected` is more honest than forcing `defect`.\n\n# Output language\n\nAll natural language (summary, hypothesis, note, and the sentence before a tool call) must be in English. Even if your internal reasoning is in another language, the final output must be English. Call exactly one tool per round, with JSON arguments.\n"
+    },
+    {
+      "role": "user",
+      "text": "Scene: example (canonical frame: z up, floor at z=0, length unit H; for this scene H = 1.00 reconstruction units).\n\nTarget entry:\n```json\n{\n  \"id\": \"o01\",\n  \"name\": \"red box\",\n  \"aliases\": [\n    {\n      \"id\": \"o01\",\n      \"name\": \"red box\"\n    }\n  ],\n  \"family\": \"redbox\",\n  \"kind\": \"object\",\n  \"center\": [\n    0.131542580567312,\n    0.10861761395085995,\n    0.514937797811911\n  ],\n  \"extent\": [\n    0.16298209862096152,\n    0.14939547019272748,\n    0.13106111231742457\n  ],\n  \"tags\": [\n    \"plastic\"\n  ],\n  \"risk\": {\n    \"semantic\": 0.1,\n    \"primitive\": 0.375,\n    \"coverage\": 0.33333333333333337,\n    \"total\": 0.25666666666666665,\n    \"stats\": {\n      \"count\": 7,\n      \"low_opacity_frac\": 0.0,\n      \"scale_median\": 0.05338538810610771,\n      \"anisotropy_p95\": 1.750000238418579,\n      \"needle_frac\": 0.0,\n      \"long_needle_frac\": null,\n      \"oversize_frac\": 0.0,\n      \"density\": 2193.5465512281294,\n      \"volume\": 0.003191179141414081,\n      \"opacity_weight\": 6.9300007820129395,\n      \"density_rel\": 1.28237619250978\n    }\n  },\n  \"position_confidence\": \"high\",\n  \"seen_in\": [\n    \"s01_v03\",\n    \"s01_v04\"\n  ],\n  \"anomaly\": []\n}\n```\n\nRisk: total 0.257 (semantic 0.100, primitive 0.375, coverage 0.333); position confidence high; seen in 2 survey views.\n\nScene baseline: depth spread p90=0.3293; cross-view depth inconsistency p90=1.0000. Tool flags are calibrated against this scene baseline.\n\nBudget: this target allows at most 10 views and 14 model calls (including existence verification and this conversation).\n\nSurvey context: up to 2 images below come from the survey stage; the red box marks this target. 2 views observed this object.\n\nUse orbit first to identify the object, then choose a test based on the suspicion.\n\nFirst confirm what the object looks like, then choose the first tool according to the system prompt: surface objects start with `planarity`, other objects start with `orbit`.\n\nScene top-down map (stations and free space):\nSurvey view s01_v03 target=red box: The red box marks red box; yaw=135 deg, pitch=0 deg.\nSurvey view s01_v04 target=red box: The red box marks red box; yaw=180 deg, pitch=0 deg.",
+      "images": [
+        {
+          "path": "04_agent/views/context/o01/overview.png",
+          "caption": "scene top-down map"
+        },
+        {
+          "path": "04_agent/views/context/o01/s01_v03.png",
+          "caption": "survey view s01_v03 (red box = target)"
+        },
+        {
+          "path": "04_agent/views/context/o01/s01_v04.png",
+          "caption": "survey view s01_v04 (red box = target)"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "round": 0,
+      "text": "",
+      "reasoning": null,
+      "tool_calls": [
+        {
+          "id": "o01_r0_orbit",
+          "name": "orbit",
+          "arguments": "{\"target_id\": \"o01\", \"n_azimuth\": 4, \"elevations\": [0.0]}"
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "round": 0,
+      "name": "orbit",
+      "arguments": {
+        "target_id": "o01",
+        "n_azimuth": 4,
+        "elevations": [
+          0.0
+        ]
+      },
+      "ok": true,
+      "result": {
+        "ok": true,
+        "target_id": "o01",
+        "target_name": "red box",
+        "views": [
+          {
+            "id": "o01_v00_e+00",
+            "azimuth_deg": 0.0,
+            "elevation_deg": 0.0,
+            "radius_factor": 2.0,
+            "geometry_visibility": 0.7777777777777778,
+            "target_visible": true,
+            "visible_basis": "geometry",
+            "note": "geometry visibility 0.78 >= 0.50",
+            "image": "04_agent/views/o01/v00_e+00_rgb.png"
+          }
+        ],
+        "counts": {
+          "accepted": 1,
+          "unreachable_freespace": 2,
+          "unreachable_z": 0,
+          "occluded": 1
+        },
+        "rejections": [
+          {
+            "azimuth_deg": 90.0,
+            "elevation_deg": 0.0,
+            "radius_factor": 3.5,
+            "reason": "occluded",
+            "visibility": 0.4444444444444444
+          },
+          {
+            "azimuth_deg": 180.0,
+            "elevation_deg": 0.0,
+            "radius_factor": 3.5,
+            "reason": "unreachable_freespace",
+            "visibility": null
+          },
+          {
+            "azimuth_deg": 270.0,
+            "elevation_deg": 0.0,
+            "radius_factor": 3.5,
+            "reason": "unreachable_freespace",
+            "visibility": null
+          }
+        ],
+        "truncated": false,
+        "warning": null,
+        "remaining_views": 9
+      },
+      "hint": "[Progress] completed round 1/12; remaining rounds 11, remaining views 10, remaining calls 13.",
+      "images": [
+        "04_agent/views/o01/v00_e+00_rgb.png"
+      ]
+    },
+    {
+      "role": "assistant",
+      "round": 1,
+      "text": "",
+      "reasoning": null,
+      "tool_calls": [
+        {
+          "id": "o01_r1_depth",
+          "name": "show_depth",
+          "arguments": "{\"view_id\": \"o01_v00_e+00\", \"bbox\": [80, 50, 240, 190]}"
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "round": 1,
+      "name": "show_depth",
+      "arguments": {
+        "view_id": "o01_v00_e+00",
+        "bbox": [
+          80,
+          50,
+          240,
+          190
+        ]
+      },
+      "ok": true,
+      "result": {
+        "ok": true,
+        "message": "Returned pseudo-color depth and opacity images for o01_v00_e+00; measurement id m01. Low-opacity pixels in the region: 13.5%, depth range [0.3611150085926056, 1.3905686140060425].",
+        "views": [
+          {
+            "id": "o01_v00_e+00_depth",
+            "kind": "depth",
+            "image": "04_agent/views/depth/depth01_o01_v00_e+00_depth.png"
+          },
+          {
+            "id": "o01_v00_e+00_alpha",
+            "kind": "alpha",
+            "image": "04_agent/views/depth/depth01_o01_v00_e+00_alpha.png"
+          }
+        ],
+        "measurement_id": "m01",
+        "measurement": {
+          "valid_fraction": 0.8615201822916667,
+          "depth_min_h": 0.12556974589824677,
+          "depth_p10_h": 0.13013356029987336,
+          "depth_median_h": 0.25635844469070435,
+          "depth_p90_h": 1.3851629972457886,
+          "depth_max_h": 1.3920488357543945,
+          "alpha_mean": 0.8381697535514832,
+          "alpha_low_fraction": 0.14332356770833332,
+          "source_view": "o01_v00_e+00",
+          "region": {
+            "bbox": [
+              80,
+              50,
+              240,
+              190
+            ],
+            "alpha_low_fraction": 0.13495535714285714,
+            "alpha_mean": 0.8099873661994934,
+            "depth_range_h": [
+              0.3611150085926056,
+              1.3905686140060425
+            ],
+            "depth_median_h": 1.3801629543304443,
+            "valid_fraction": 0.8814732142857142,
+            "alpha_hole_threshold": 0.2
+          },
+          "flags": []
+        },
+        "remaining_views": 7
+      },
+      "hint": "[Progress] completed round 2/12; remaining rounds 10, remaining views 9, remaining calls 12.",
+      "images": [
+        "04_agent/views/depth/depth01_o01_v00_e+00_depth.png",
+        "04_agent/views/depth/depth01_o01_v00_e+00_alpha.png"
+      ]
+    },
+    {
+      "role": "assistant",
+      "round": 2,
+      "text": "",
+      "reasoning": null,
+      "tool_calls": [
+        {
+          "id": "o01_r2_finding",
+          "name": "record_finding",
+          "arguments": "{\"target_id\": \"o01\", \"type\": \"blur\", \"severity\": \"medium\", \"status\": \"suspected\", \"evidence_views\": [\"o01_v00_e+00\"], \"hypothesis\": \"The region appears locally blurred; Gaussian density may be low near the surface.\", \"measurements\": [\"m01\"]}"
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "round": 2,
+      "name": "record_finding",
+      "arguments": {
+        "target_id": "o01",
+        "type": "blur",
+        "severity": "medium",
+        "status": "suspected",
+        "evidence_views": [
+          "o01_v00_e+00"
+        ],
+        "hypothesis": "The region appears locally blurred; Gaussian density may be low near the surface.",
+        "measurements": [
+          "m01"
+        ]
+      },
+      "ok": true,
+      "result": {
+        "ok": true,
+        "finding_id": "F001",
+        "message": "Finding F001 registered (blur, medium, suspected).",
+        "n_findings": 1,
+        "location": [
+          0.131542580567312,
+          0.10861761395085995,
+          0.514937797811911
+        ],
+        "location_basis": "target_center",
+        "measurement_flags": []
+      },
+      "hint": "[Progress] completed round 3/12; remaining rounds 9, remaining views 7, remaining calls 11.",
+      "images": []
+    },
+    {
+      "role": "assistant",
+      "round": 3,
+      "text": "",
+      "reasoning": null,
+      "tool_calls": [
+        {
+          "id": "o01_r3_close",
+          "name": "close_target",
+          "arguments": "{\"target_id\": \"o01\", \"verdict\": \"suspected\", \"summary\": \"Local blur was recorded as a suspected finding; see the evidence and depth image.\"}"
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "round": 3,
+      "name": "close_target",
+      "arguments": {
+        "target_id": "o01",
+        "verdict": "suspected",
+        "summary": "Local blur was recorded as a suspected finding; see the evidence and depth image."
+      },
+      "ok": true,
+      "result": {
+        "ok": true,
+        "target_id": "o01",
+        "verdict": "suspected",
+        "summary": "Local blur was recorded as a suspected finding; see the evidence and depth image.",
+        "finding_ids": [
+          "F001"
+        ],
+        "remaining_views": 7,
+        "remaining_calls": 10,
+        "next_targets": [
+          "w02",
+          "floor",
+          "w01",
+          "w03",
+          "w04"
+        ],
+        "warning": null,
+        "message": "Inspection closed."
+      },
+      "hint": "[Progress] completed round 4/12; remaining rounds 8, remaining views 7, remaining calls 10.",
+      "images": []
+    }
+  ]
+}
